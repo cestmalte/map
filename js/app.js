@@ -103,6 +103,9 @@
     state.k = ev.transform.k;
     g.attr("transform", ev.transform);
     sizeDots();
+    // keep hatch stripes the same on-screen size at any zoom
+    const inv = 1 / ev.transform.k;
+    defs.selectAll("pattern").attr("patternTransform", `rotate(45) scale(${inv})`);
   });
   svg.call(zoom).on("dblclick.zoom", null);
   document.getElementById("zoom-in").onclick = () => svg.transition().call(zoom.scaleBy, 1.6);
@@ -190,7 +193,20 @@
   svg.on("click", ev => { if (ev.target === svg.node() || ev.target.classList.contains("sphere")) select(null); });
 
   // Mode picker
-  modeSelect.innerHTML = MODES.map(m => `<option value="${m.id}">${Card.esc(m.label)}</option>`).join("");
+  const GROUPS = [
+    ["Me", ["visited"]],
+    ["Entry & safety", ["visa-de", "visa-pl", "risk"]],
+    ["Money", ["fx", "budget", "tipping"]],
+    ["Health", ["vaccines", "malaria"]],
+    ["Practical", ["plugs", "drive"]],
+    ["People & culture", ["langfamily", "religion", "friendly"]],
+    ["Economy & population", ["gdp", "population", "inflation"]],
+  ];
+  const byId = new Map(MODES.map(m => [m.id, m]));
+  const grouped = new Set(GROUPS.flatMap(g => g[1]));
+  modeSelect.innerHTML = GROUPS.map(([g, ids]) => `<optgroup label="${g}">${ids.filter(i => byId.has(i))
+    .map(i => `<option value="${i}">${Card.esc(byId.get(i).label)}</option>`).join("")}</optgroup>`).join("") +
+    MODES.filter(m => !grouped.has(m.id)).map(m => `<option value="${m.id}">${Card.esc(m.label)}</option>`).join("");
   modeSelect.onchange = () => setMode(modeSelect.value);
   function setMode(id) {
     state.mode = MODES.find(m => m.id === id) || MODES[0];

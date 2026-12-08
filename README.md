@@ -11,6 +11,18 @@ Colour the world by visa needs, risk, budget and more; click a country for its c
 |---|---|
 | `build_geo.py` | `data/world.topo.json`, `data/entities.json` (198 countries) |
 | `build_visited.py` | `data/visited.json` from `data/input/my-countries.txt` |
+| `build_visa.py` | Visa for German + Polish passports (Passport Index; corrections in `data/input/visa-overrides.csv`) |
+| `build_risk.py` | Auswärtiges Amt travel warnings (open data API) |
+| `build_basics.py` | Capital, currency, flag, languages (mledoze/countries) + World Bank economy/population snapshot (`--refresh-wb`) |
+| `build_money.py` | Exchange rate vs. long-run average (`data/input/exchange-snapshot.csv`) |
+| `build_practical.py` | Plug types, voltage, driving side |
+| `build_research.py` | Researched estimates: language family, religion, daily budget, tipping, friendliness (`data/input/research.csv`) |
+| `build_health.py` | Vaccines and malaria (CDC destination pages, `data/input/cdc-vaccines.txt`) |
+| `merge.py` | Combines `data/parts/*.json` into `data/countries.json`, which the site loads |
+
+Yearly refresh (optional): run the scripts above in order, then `merge.py`. Inputs that come from
+pages without an API (exchange rates, CDC vaccines, World Bank snapshot) are stored in `data/input/`
+with a header saying where they came from, so they can be refreshed by hand.
 
 To update the countries you've visited, edit `data/input/my-countries.txt` and run `python3 scripts/build_visited.py`.
 
