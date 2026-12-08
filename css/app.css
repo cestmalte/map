@@ -133,3 +133,11 @@ input[type="search"] { width: 220px; }
 }
 .wonder-note strong { font: 700 13px var(--serif); }
 .wonder-note span { display: block; color: var(--muted); margin-top: 2px; }
+#month { min-width: 0; } .control[hidden] { display: none; }
+/* Weather table on the card */
+.climate { table-layout: fixed; border-collapse: collapse; font-size: 11px; margin-bottom: 4px; width: 100%; }
+.climate th { text-align: left; font-weight: 400; color: var(--muted); padding-right: 4px; white-space: nowrap; }
+.climate td { text-align: center; padding: 1px 0; font-variant-numeric: tabular-nums; }
+.climate td.now { background: var(--rule); font-weight: 600; border-radius: 2px; }
+.kv dd:has(table.climate) { grid-column: 1 / -1; margin-left: 0; }
+.climate th { width: 62px; }

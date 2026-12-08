@@ -24,13 +24,29 @@ window.Card = (() => {
       return rows;
     } },
     { title: "Safety", rows: c => {
-      if (!c.risk || c.risk === "home") return [];
-      const r = RISK.info[c.risk];
-      const meta = (window.DATA_META?.sources || []).find(s => s.topic === "risk");
-      return [
-        ["Auswärtiges Amt", `${r.icon ? r.icon + " " : ""}${esc(r.long)}`],
-        ["Details", `<a href="${esc(meta?.note || "https://www.auswaertiges-amt.de")}" target="_blank" rel="noopener">Reise- und Sicherheitshinweise ↗</a>`],
-      ];
+      const rows = [];
+      if (c.risk && c.risk !== "home") {
+        const r = RISK.info[c.risk];
+        const meta = (window.DATA_META?.sources || []).find(s => s.topic === "risk");
+        rows.push(["Auswärtiges Amt", `${r.icon ? r.icon + " " : ""}${esc(r.long)}`]);
+        rows.push(["Details", `<a href="${esc(meta?.note || "https://www.auswaertiges-amt.de")}" target="_blank" rel="noopener">Reise- und Sicherheitshinweise ↗</a>`]);
+      }
+      if (c.gpi != null) rows.push(["Global Peace Index", `Rank ${c.gpi_rank} of 163 <span class="small">(score ${c.gpi.toFixed(2)}, 1 = most peaceful)</span>`]);
+      if (c.lgbt != null) rows.push(["LGBTQ+ equality", `${c.lgbt}/100 <span class="small">laws ${c.lgbt_legal}, opinion ${c.lgbt_opinion ?? "n/a"}${c.lgbt_borrowed ? ", Cyprus value" : ""}</span>`]);
+      return rows;
+    } },
+    { title: "Weather", rows: c => {
+      const k = c.climate;
+      if (!k || !k.temp) return [];
+      const m = window.MONTH;
+      const days = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+      const cell = (v, i) => `<td class="${i === m ? "now" : ""}">${v}</td>`;
+      const row = (label, arr, f) => arr ? `<tr><th>${label}</th>${arr.map((v, i) => cell(f(v, i), i)).join("")}</tr>` : "";
+      const t = `<table class="climate"><tr><th></th>${"JFMAMJJASOND".split("").map((x, i) => cell(x, i)).join("")}</tr>` +
+        row("°C", k.temp, v => Math.round(v)) + row("Rain mm", k.rain, v => Math.round(v)) +
+        row("Sun h/day", k.sun, (v, i) => (v / days[i]).toFixed(0)) + `</table>`;
+      const where = [k.city, k.sun_city && "sun: " + k.sun_city, k.borrowed && "nearby country's data"].filter(Boolean).join(" · ");
+      return [["", t + `<span class="small">${esc(where.replace(/\.$/, ""))}. Monthly averages; ${MONTHS[m]} highlighted.</span>`]];
     } },
     { title: "Money", rows: c => {
       const cur = (c.currencies || []).map(x => `${esc(x.name)} (${esc(x.code)}${x.symbol ? ", " + esc(x.symbol) : ""})`).join("<br>");
@@ -68,6 +84,11 @@ window.Card = (() => {
           (low ? `<br><span class="small">⚠ Low voltage: check your device says 100–240 V</span>` : "")]);
       }
       if (c.drive) rows.push(["Driving", `On the ${c.drive}`]);
+      if (c.utc_jan != null) {
+        const summer = c.utc_jul !== c.utc_jan ? ` <span class="small">(summer ${TZ.utc(c.utc_jul)})</span>` : "";
+        rows.push(["Time zone", `${TZ.utc(c.utc_jan)}${summer}<div class="estimate-note">${TZ.diff(c.utc_jan, 1, "Germany")} (winter) · ${TZ.diff(c.utc_jan, 7, "Bangkok")}` +
+          `${c.tz_count > 1 ? ` · country spans ${c.tz_count} time zones (capital shown)` : ""}</div>`]);
+      }
       if (c.moto) rows.push(["Small motorbike", esc(MOTO.text[c.moto]) + ' <span class="estimate">Estimate</span>' +
         `<div class="estimate-note">${c.moto_note ? esc(c.moto_note) + " " : ""}Without the right licence, insurance usually won't pay.</div>`]);
       return rows;
@@ -81,6 +102,7 @@ window.Card = (() => {
         ["Official languages", shown ? esc(shown) : null],
         ["Language family", c.lang_family ? esc(c.lang_family) + (c.lang_branch && c.lang_branch !== c.lang_family ? ` <span class="small">(${esc(c.lang_branch)})</span>` : "") : null],
         ["Religion", c.religion ? `${esc(c.religion)} <span class="small">~${c.religion_pct}%</span>` : null],
+        ["English", c.english ? esc(ENGLISH[c.english]) + (c.english_score ? ` <span class="small">EF score ${c.english_score}</span>` : c.english_official ? ` <span class="small">official language</span>` : "") : null],
         ["Friendliness", c.friendly ? `<span title="${c.friendly} of 5">${dots(c.friendly)}</span><span class="estimate">Estimate</span>` : null],
       ];
     } },

@@ -1,0 +1,1606 @@
+{
+ "countries": {
+  "AFG": {
+   "english": "verylow",
+   "english_score": 446,
+   "gpi": 3.106,
+   "gpi_rank": 157,
+   "lgbt": 1,
+   "lgbt_legal": 0,
+   "lgbt_opinion": 2
+  },
+  "AGO": {
+   "english": "verylow",
+   "english_score": 413,
+   "gpi": 1.955,
+   "gpi_rank": 78,
+   "lgbt": 42,
+   "lgbt_legal": 50,
+   "lgbt_opinion": 35
+  },
+  "ALB": {
+   "english": "moderate",
+   "english_score": 532,
+   "gpi": 1.725,
+   "gpi_rank": 36,
+   "lgbt": 48,
+   "lgbt_legal": 68,
+   "lgbt_opinion": 28
+  },
+  "AND": {
+   "lgbt": 80,
+   "lgbt_legal": 86,
+   "lgbt_opinion": 74
+  },
+  "ARE": {
+   "english": "low",
+   "english_score": 487,
+   "gpi": 1.927,
+   "gpi_rank": 73,
+   "lgbt": 12,
+   "lgbt_legal": 2,
+   "lgbt_opinion": 23
+  },
+  "ARG": {
+   "english": "high",
+   "english_score": 575,
+   "gpi": 1.922,
+   "gpi_rank": 72,
+   "lgbt": 75,
+   "lgbt_legal": 89,
+   "lgbt_opinion": 60
+  },
+  "ARM": {
+   "english": "moderate",
+   "english_score": 515,
+   "gpi": 1.825,
+   "gpi_rank": 51,
+   "lgbt": 26,
+   "lgbt_legal": 46,
+   "lgbt_opinion": 5
+  },
+  "ATG": {
+   "english": "native",
+   "lgbt": 39,
+   "lgbt_legal": 60,
+   "lgbt_opinion": 17
+  },
+  "AUS": {
+   "english": "native",
+   "gpi": 1.602,
+   "gpi_rank": 20,
+   "lgbt": 78,
+   "lgbt_legal": 95,
+   "lgbt_opinion": 60
+  },
+  "AUT": {
+   "english": "veryhigh",
+   "english_score": 616,
+   "gpi": 1.421,
+   "gpi_rank": 6,
+   "lgbt": 74,
+   "lgbt_legal": 88,
+   "lgbt_opinion": 60
+  },
+  "AZE": {
+   "english": "low",
+   "english_score": 454,
+   "gpi": 2.142,
+   "gpi_rank": 110,
+   "lgbt": 19,
+   "lgbt_legal": 34,
+   "lgbt_opinion": 5
+  },
+  "BDI": {
+   "gpi": 2.417,
+   "gpi_rank": 129,
+   "lgbt": 11,
+   "lgbt_legal": 11,
+   "lgbt_opinion": 10
+  },
+  "BEL": {
+   "english": "veryhigh",
+   "english_score": 608,
+   "gpi": 1.608,
+   "gpi_rank": 21,
+   "lgbt": 77,
+   "lgbt_legal": 95,
+   "lgbt_opinion": 59
+  },
+  "BEN": {
+   "english": "verylow",
+   "english_score": 406,
+   "gpi": 2.293,
+   "gpi_rank": 122,
+   "lgbt": 29,
+   "lgbt_legal": 41,
+   "lgbt_opinion": 16
+  },
+  "BFA": {
+   "gpi": 2.882,
+   "gpi_rank": 149,
+   "lgbt": 10,
+   "lgbt_legal": 10,
+   "lgbt_opinion": 10
+  },
+  "BGD": {
+   "english": "moderate",
+   "english_score": 506,
+   "gpi": 2.226,
+   "gpi_rank": 117,
+   "lgbt": 26,
+   "lgbt_legal": 18,
+   "lgbt_opinion": 33
+  },
+  "BGR": {
+   "english": "high",
+   "english_score": 594,
+   "gpi": 1.628,
+   "gpi_rank": 26,
+   "lgbt": 44,
+   "lgbt_legal": 62,
+   "lgbt_opinion": 27
+  },
+  "BHR": {
+   "gpi": 2.131,
+   "gpi_rank": 108,
+   "lgbt": 37,
+   "lgbt_legal": 32,
+   "lgbt_opinion": 42
+  },
+  "BHS": {
+   "english": "native",
+   "lgbt": 30,
+   "lgbt_legal": 44,
+   "lgbt_opinion": 16
+  },
+  "BIH": {
+   "english": "high",
+   "english_score": 591,
+   "gpi": 1.81,
+   "gpi_rank": 48,
+   "lgbt": 51,
+   "lgbt_legal": 65,
+   "lgbt_opinion": 38
+  },
+  "BLR": {
+   "english": "moderate",
+   "english_score": 533,
+   "gpi": 2.216,
+   "gpi_rank": 115,
+   "lgbt": 26,
+   "lgbt_legal": 36,
+   "lgbt_opinion": 16
+  },
+  "BLZ": {
+   "english": "native",
+   "lgbt": 50,
+   "lgbt_legal": 56,
+   "lgbt_opinion": 44
+  },
+  "BOL": {
+   "english": "moderate",
+   "english_score": 521,
+   "gpi": 2.054,
+   "gpi_rank": 92,
+   "lgbt": 63,
+   "lgbt_legal": 87,
+   "lgbt_opinion": 38
+  },
+  "BRA": {
+   "english": "low",
+   "english_score": 482,
+   "gpi": 2.333,
+   "gpi_rank": 124,
+   "lgbt": 76,
+   "lgbt_legal": 96,
+   "lgbt_opinion": 56
+  },
+  "BRB": {
+   "english": "native",
+   "lgbt": 55,
+   "lgbt_legal": 40,
+   "lgbt_opinion": 71
+  },
+  "BRN": {
+   "lgbt": 4,
+   "lgbt_legal": 4
+  },
+  "BTN": {
+   "english": "low",
+   "english_score": 473,
+   "gpi": 1.546,
+   "gpi_rank": 16,
+   "lgbt": 51,
+   "lgbt_legal": 52,
+   "lgbt_opinion": 50
+  },
+  "BWA": {
+   "english": "native",
+   "english_official": true,
+   "gpi": 1.823,
+   "gpi_rank": 50,
+   "lgbt": 53,
+   "lgbt_legal": 55,
+   "lgbt_opinion": 51
+  },
+  "CAF": {
+   "gpi": 2.906,
+   "gpi_rank": 150,
+   "lgbt": 29,
+   "lgbt_legal": 29
+  },
+  "CAN": {
+   "english": "native",
+   "gpi": 1.525,
+   "gpi_rank": 14,
+   "lgbt": 78,
+   "lgbt_legal": 94,
+   "lgbt_opinion": 61
+  },
+  "CHE": {
+   "english": "high",
+   "english_score": 564,
+   "gpi": 1.363,
+   "gpi_rank": 3,
+   "lgbt": 70,
+   "lgbt_legal": 76,
+   "lgbt_opinion": 64
+  },
+  "CHL": {
+   "english": "moderate",
+   "english_score": 517,
+   "gpi": 1.826,
+   "gpi_rank": 52,
+   "lgbt": 79,
+   "lgbt_legal": 100,
+   "lgbt_opinion": 58
+  },
+  "CHN": {
+   "english": "low",
+   "english_score": 464,
+   "gpi": 2.231,
+   "gpi_rank": 118,
+   "lgbt": 56,
+   "lgbt_legal": 47,
+   "lgbt_opinion": 66
+  },
+  "CIV": {
+   "english": "verylow",
+   "english_score": 393,
+   "gpi": 2.061,
+   "gpi_rank": 93,
+   "lgbt": 23,
+   "lgbt_legal": 32,
+   "lgbt_opinion": 14
+  },
+  "CMR": {
+   "english": "verylow",
+   "english_score": 445,
+   "gpi": 2.634,
+   "gpi_rank": 137,
+   "lgbt": 11,
+   "lgbt_legal": 11,
+   "lgbt_opinion": 11
+  },
+  "COD": {
+   "english": "verylow",
+   "english_score": 400,
+   "gpi": 3.189,
+   "gpi_rank": 161,
+   "lgbt": 22,
+   "lgbt_legal": 36,
+   "lgbt_opinion": 8
+  },
+  "COG": {
+   "gpi": 2.256,
+   "gpi_rank": 120,
+   "lgbt": 28,
+   "lgbt_legal": 40,
+   "lgbt_opinion": 17
+  },
+  "COL": {
+   "english": "low",
+   "english_score": 480,
+   "gpi": 2.735,
+   "gpi_rank": 141,
+   "lgbt": 70,
+   "lgbt_legal": 92,
+   "lgbt_opinion": 49
+  },
+  "COM": {
+   "lgbt": 19,
+   "lgbt_legal": 18,
+   "lgbt_opinion": 19
+  },
+  "CPV": {
+   "lgbt": 68,
+   "lgbt_legal": 56,
+   "lgbt_opinion": 80
+  },
+  "CRI": {
+   "english": "moderate",
+   "english_score": 516,
+   "gpi": 1.86,
+   "gpi_rank": 62,
+   "lgbt": 69,
+   "lgbt_legal": 85,
+   "lgbt_opinion": 54
+  },
+  "CUB": {
+   "english": "moderate",
+   "english_score": 515,
+   "gpi": 2.139,
+   "gpi_rank": 109,
+   "lgbt": 79,
+   "lgbt_legal": 91,
+   "lgbt_opinion": 66
+  },
+  "CYN": {
+   "lgbt": 51,
+   "lgbt_borrowed": "CYP",
+   "lgbt_legal": 66,
+   "lgbt_opinion": 36
+  },
+  "CYP": {
+   "english": "moderate",
+   "english_score": 537,
+   "gpi": 1.967,
+   "gpi_rank": 80,
+   "lgbt": 51,
+   "lgbt_legal": 66,
+   "lgbt_opinion": 36
+  },
+  "CZE": {
+   "english": "high",
+   "english_score": 582,
+   "gpi": 1.517,
+   "gpi_rank": 13,
+   "lgbt": 72,
+   "lgbt_legal": 81,
+   "lgbt_opinion": 64
+  },
+  "DEU": {
+   "english": "veryhigh",
+   "english_score": 615,
+   "gpi": 1.657,
+   "gpi_rank": 28,
+   "lgbt": 79,
+   "lgbt_legal": 99,
+   "lgbt_opinion": 60
+  },
+  "DJI": {
+   "gpi": 2.098,
+   "gpi_rank": 105,
+   "lgbt": 33,
+   "lgbt_legal": 33
+  },
+  "DMA": {
+   "english": "native",
+   "lgbt": 32,
+   "lgbt_legal": 50,
+   "lgbt_opinion": 14
+  },
+  "DNK": {
+   "english": "veryhigh",
+   "english_score": 611,
+   "gpi": 1.504,
+   "gpi_rank": 11,
+   "lgbt": 82,
+   "lgbt_legal": 94,
+   "lgbt_opinion": 69
+  },
+  "DOM": {
+   "english": "moderate",
+   "english_score": 503,
+   "gpi": 2.038,
+   "gpi_rank": 89,
+   "lgbt": 37,
+   "lgbt_legal": 42,
+   "lgbt_opinion": 33
+  },
+  "DZA": {
+   "english": "low",
+   "english_score": 468,
+   "gpi": 2.053,
+   "gpi_rank": 91,
+   "lgbt": 13,
+   "lgbt_legal": 7,
+   "lgbt_opinion": 19
+  },
+  "ECU": {
+   "english": "low",
+   "english_score": 466,
+   "gpi": 2.539,
+   "gpi_rank": 135,
+   "lgbt": 64,
+   "lgbt_legal": 86,
+   "lgbt_opinion": 42
+  },
+  "EGY": {
+   "english": "low",
+   "english_score": 459,
+   "gpi": 2.186,
+   "gpi_rank": 113,
+   "lgbt": 10,
+   "lgbt_legal": 4,
+   "lgbt_opinion": 15
+  },
+  "ERI": {
+   "english": "native",
+   "english_official": true,
+   "gpi": 2.412,
+   "gpi_rank": 128,
+   "lgbt": 11,
+   "lgbt_legal": 11
+  },
+  "ESP": {
+   "english": "moderate",
+   "english_score": 540,
+   "gpi": 1.654,
+   "gpi_rank": 27,
+   "lgbt": 83,
+   "lgbt_legal": 100,
+   "lgbt_opinion": 66
+  },
+  "EST": {
+   "english": "high",
+   "english_score": 561,
+   "gpi": 1.623,
+   "gpi_rank": 25,
+   "lgbt": 58,
+   "lgbt_legal": 72,
+   "lgbt_opinion": 44
+  },
+  "ETH": {
+   "english": "low",
+   "english_score": 499,
+   "gpi": 2.648,
+   "gpi_rank": 138,
+   "lgbt": 12,
+   "lgbt_legal": 12,
+   "lgbt_opinion": 13
+  },
+  "FIN": {
+   "english": "veryhigh",
+   "english_score": 603,
+   "gpi": 1.478,
+   "gpi_rank": 9,
+   "lgbt": 76,
+   "lgbt_legal": 87,
+   "lgbt_opinion": 66
+  },
+  "FJI": {
+   "english": "native",
+   "lgbt": 52,
+   "lgbt_legal": 52
+  },
+  "FRA": {
+   "english": "moderate",
+   "english_score": 539,
+   "gpi": 2.083,
+   "gpi_rank": 99,
+   "lgbt": 74,
+   "lgbt_legal": 90,
+   "lgbt_opinion": 58
+  },
+  "FSM": {
+   "english": "native",
+   "lgbt": 44,
+   "lgbt_legal": 44
+  },
+  "GAB": {
+   "gpi": 2.086,
+   "gpi_rank": 100,
+   "lgbt": 24,
+   "lgbt_legal": 35,
+   "lgbt_opinion": 13
+  },
+  "GBR": {
+   "english": "native",
+   "gpi": 1.73,
+   "gpi_rank": 39,
+   "lgbt": 64,
+   "lgbt_legal": 74,
+   "lgbt_opinion": 54
+  },
+  "GEO": {
+   "english": "moderate",
+   "english_score": 541,
+   "gpi": 2.066,
+   "gpi_rank": 94,
+   "lgbt": 30,
+   "lgbt_legal": 46,
+   "lgbt_opinion": 13
+  },
+  "GHA": {
+   "english": "native",
+   "gpi": 1.943,
+   "gpi_rank": 76,
+   "lgbt": 15,
+   "lgbt_legal": 13,
+   "lgbt_opinion": 18
+  },
+  "GIN": {
+   "gpi": 2.22,
+   "gpi_rank": 116,
+   "lgbt": 17,
+   "lgbt_legal": 19,
+   "lgbt_opinion": 14
+  },
+  "GMB": {
+   "english": "native",
+   "gpi": 1.837,
+   "gpi_rank": 56,
+   "lgbt": 4,
+   "lgbt_legal": 5,
+   "lgbt_opinion": 4
+  },
+  "GNB": {
+   "gpi": 2.012,
+   "gpi_rank": 85,
+   "lgbt": 38,
+   "lgbt_legal": 40,
+   "lgbt_opinion": 37
+  },
+  "GNQ": {
+   "gpi": 1.729,
+   "gpi_rank": 38,
+   "lgbt": 39,
+   "lgbt_legal": 39
+  },
+  "GRC": {
+   "english": "high",
+   "english_score": 592,
+   "gpi": 1.828,
+   "gpi_rank": 53,
+   "lgbt": 66,
+   "lgbt_legal": 91,
+   "lgbt_opinion": 40
+  },
+  "GRD": {
+   "english": "native",
+   "lgbt": 25,
+   "lgbt_legal": 33,
+   "lgbt_opinion": 17
+  },
+  "GTM": {
+   "english": "moderate",
+   "english_score": 510,
+   "gpi": 2.025,
+   "gpi_rank": 88,
+   "lgbt": 36,
+   "lgbt_legal": 40,
+   "lgbt_opinion": 31
+  },
+  "GUY": {
+   "english": "native",
+   "gpi": 2.093,
+   "gpi_rank": 103,
+   "lgbt": 39,
+   "lgbt_legal": 24,
+   "lgbt_opinion": 53
+  },
+  "HND": {
+   "english": "high",
+   "english_score": 553,
+   "gpi": 2.075,
+   "gpi_rank": 97,
+   "lgbt": 46,
+   "lgbt_legal": 58,
+   "lgbt_opinion": 33
+  },
+  "HRV": {
+   "english": "veryhigh",
+   "english_score": 617,
+   "gpi": 1.619,
+   "gpi_rank": 23,
+   "lgbt": 57,
+   "lgbt_legal": 81,
+   "lgbt_opinion": 33
+  },
+  "HTI": {
+   "english": "verylow",
+   "english_score": 444,
+   "gpi": 2.755,
+   "gpi_rank": 142,
+   "lgbt": 29,
+   "lgbt_legal": 46,
+   "lgbt_opinion": 11
+  },
+  "HUN": {
+   "english": "high",
+   "english_score": 590,
+   "gpi": 1.538,
+   "gpi_rank": 15,
+   "lgbt": 53,
+   "lgbt_legal": 64,
+   "lgbt_opinion": 41
+  },
+  "IDN": {
+   "english": "low",
+   "english_score": 471,
+   "gpi": 1.918,
+   "gpi_rank": 69,
+   "lgbt": 14,
+   "lgbt_legal": 16,
+   "lgbt_opinion": 11
+  },
+  "IND": {
+   "english": "low",
+   "english_score": 484,
+   "gpi": 2.409,
+   "gpi_rank": 127,
+   "lgbt": 52,
+   "lgbt_legal": 50,
+   "lgbt_opinion": 53
+  },
+  "IRL": {
+   "english": "native",
+   "gpi": 1.371,
+   "gpi_rank": 5,
+   "lgbt": 70,
+   "lgbt_legal": 81,
+   "lgbt_opinion": 60
+  },
+  "IRN": {
+   "english": "low",
+   "english_score": 492,
+   "gpi": 2.759,
+   "gpi_rank": 144,
+   "lgbt": 6,
+   "lgbt_legal": 9,
+   "lgbt_opinion": 3
+  },
+  "IRQ": {
+   "english": "verylow",
+   "english_score": 406,
+   "gpi": 2.662,
+   "gpi_rank": 140,
+   "lgbt": 12,
+   "lgbt_legal": 3,
+   "lgbt_opinion": 22
+  },
+  "ISL": {
+   "gpi": 1.161,
+   "gpi_rank": 1,
+   "lgbt": 93,
+   "lgbt_legal": 96,
+   "lgbt_opinion": 90
+  },
+  "ISR": {
+   "english": "moderate",
+   "english_score": 524,
+   "gpi": 3.124,
+   "gpi_rank": 159,
+   "lgbt": 62,
+   "lgbt_legal": 74,
+   "lgbt_opinion": 51
+  },
+  "ITA": {
+   "english": "moderate",
+   "english_score": 513,
+   "gpi": 1.712,
+   "gpi_rank": 35,
+   "lgbt": 67,
+   "lgbt_legal": 74,
+   "lgbt_opinion": 59
+  },
+  "JAM": {
+   "english": "native",
+   "gpi": 1.919,
+   "gpi_rank": 70,
+   "lgbt": 22,
+   "lgbt_legal": 26,
+   "lgbt_opinion": 18
+  },
+  "JOR": {
+   "english": "verylow",
+   "english_score": 426,
+   "gpi": 1.913,
+   "gpi_rank": 68,
+   "lgbt": 15,
+   "lgbt_legal": 24,
+   "lgbt_opinion": 6
+  },
+  "JPN": {
+   "english": "verylow",
+   "english_score": 446,
+   "gpi": 1.489,
+   "gpi_rank": 10,
+   "lgbt": 52,
+   "lgbt_legal": 57,
+   "lgbt_opinion": 47
+  },
+  "KAZ": {
+   "english": "verylow",
+   "english_score": 417,
+   "gpi": 1.771,
+   "gpi_rank": 44,
+   "lgbt": 23,
+   "lgbt_legal": 35,
+   "lgbt_opinion": 11
+  },
+  "KEN": {
+   "english": "high",
+   "english_score": 593,
+   "gpi": 2.447,
+   "gpi_rank": 132,
+   "lgbt": 28,
+   "lgbt_legal": 38,
+   "lgbt_opinion": 19
+  },
+  "KGZ": {
+   "english": "verylow",
+   "english_score": 443,
+   "gpi": 1.853,
+   "gpi_rank": 61,
+   "lgbt": 22,
+   "lgbt_legal": 34,
+   "lgbt_opinion": 10
+  },
+  "KHM": {
+   "english": "verylow",
+   "english_score": 390,
+   "gpi": 2.075,
+   "gpi_rank": 96,
+   "lgbt": 48,
+   "lgbt_legal": 45,
+   "lgbt_opinion": 51
+  },
+  "KIR": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 26,
+   "lgbt_legal": 26
+  },
+  "KNA": {
+   "english": "native",
+   "lgbt": 34,
+   "lgbt_legal": 52,
+   "lgbt_opinion": 15
+  },
+  "KOR": {
+   "english": "moderate",
+   "english_score": 522,
+   "gpi": 1.839,
+   "gpi_rank": 57,
+   "lgbt": 43,
+   "lgbt_legal": 48,
+   "lgbt_opinion": 38
+  },
+  "KWT": {
+   "english": "low",
+   "english_score": 455,
+   "gpi": 1.813,
+   "gpi_rank": 49,
+   "lgbt": 7,
+   "lgbt_legal": 9,
+   "lgbt_opinion": 6
+  },
+  "LAO": {
+   "english": "low",
+   "english_score": 461,
+   "gpi": 1.846,
+   "gpi_rank": 58,
+   "lgbt": 46,
+   "lgbt_legal": 43,
+   "lgbt_opinion": 50
+  },
+  "LBN": {
+   "english": "low",
+   "english_score": 477,
+   "gpi": 2.435,
+   "gpi_rank": 131,
+   "lgbt": 14,
+   "lgbt_legal": 13,
+   "lgbt_opinion": 15
+  },
+  "LBR": {
+   "english": "native",
+   "gpi": 2.024,
+   "gpi_rank": 87,
+   "lgbt": 17,
+   "lgbt_legal": 25,
+   "lgbt_opinion": 9
+  },
+  "LBY": {
+   "english": "verylow",
+   "english_score": 395,
+   "gpi": 2.361,
+   "gpi_rank": 125,
+   "lgbt": 13,
+   "lgbt_legal": 8,
+   "lgbt_opinion": 19
+  },
+  "LCA": {
+   "english": "native",
+   "lgbt": 35,
+   "lgbt_legal": 53,
+   "lgbt_opinion": 17
+  },
+  "LIE": {
+   "lgbt": 69,
+   "lgbt_legal": 70,
+   "lgbt_opinion": 68
+  },
+  "LKA": {
+   "english": "low",
+   "english_score": 486,
+   "gpi": 1.91,
+   "gpi_rank": 67,
+   "lgbt": 29,
+   "lgbt_legal": 24,
+   "lgbt_opinion": 34
+  },
+  "LSO": {
+   "english": "native",
+   "english_official": true,
+   "gpi": 2.016,
+   "gpi_rank": 86,
+   "lgbt": 44,
+   "lgbt_legal": 56,
+   "lgbt_opinion": 32
+  },
+  "LTU": {
+   "english": "moderate",
+   "english_score": 543,
+   "gpi": 1.62,
+   "gpi_rank": 24,
+   "lgbt": 47,
+   "lgbt_legal": 67,
+   "lgbt_opinion": 28
+  },
+  "LUX": {
+   "lgbt": 67,
+   "lgbt_legal": 82,
+   "lgbt_opinion": 52
+  },
+  "LVA": {
+   "english": "high",
+   "english_score": 599,
+   "gpi": 1.589,
+   "gpi_rank": 19,
+   "lgbt": 47,
+   "lgbt_legal": 60,
+   "lgbt_opinion": 35
+  },
+  "MAR": {
+   "english": "low",
+   "english_score": 492,
+   "gpi": 1.887,
+   "gpi_rank": 65,
+   "lgbt": 13,
+   "lgbt_legal": 12,
+   "lgbt_opinion": 15
+  },
+  "MCO": {
+   "lgbt": 55,
+   "lgbt_legal": 59,
+   "lgbt_opinion": 51
+  },
+  "MDA": {
+   "english": "moderate",
+   "english_score": 531,
+   "gpi": 1.836,
+   "gpi_rank": 55,
+   "lgbt": 38,
+   "lgbt_legal": 67,
+   "lgbt_opinion": 8
+  },
+  "MDG": {
+   "english": "low",
+   "english_score": 457,
+   "gpi": 1.849,
+   "gpi_rank": 59,
+   "lgbt": 29,
+   "lgbt_legal": 37,
+   "lgbt_opinion": 22
+  },
+  "MDV": {
+   "lgbt": 8,
+   "lgbt_legal": 8,
+   "lgbt_opinion": 8
+  },
+  "MEX": {
+   "english": "verylow",
+   "english_score": 440,
+   "gpi": 2.65,
+   "gpi_rank": 139,
+   "lgbt": 70,
+   "lgbt_legal": 86,
+   "lgbt_opinion": 55
+  },
+  "MHL": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 48,
+   "lgbt_legal": 48
+  },
+  "MKD": {
+   "english": "high",
+   "english_score": 595,
+   "gpi": 1.792,
+   "gpi_rank": 46,
+   "lgbt": 49,
+   "lgbt_legal": 66,
+   "lgbt_opinion": 33
+  },
+  "MLI": {
+   "english": "verylow",
+   "english_score": 408,
+   "gpi": 2.996,
+   "gpi_rank": 154,
+   "lgbt": 10,
+   "lgbt_legal": 10,
+   "lgbt_opinion": 9
+  },
+  "MLT": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 80,
+   "lgbt_legal": 100,
+   "lgbt_opinion": 61
+  },
+  "MMR": {
+   "english": "verylow",
+   "english_score": 444,
+   "gpi": 2.911,
+   "gpi_rank": 151,
+   "lgbt": 26,
+   "lgbt_legal": 15,
+   "lgbt_opinion": 38
+  },
+  "MNE": {
+   "gpi": 1.672,
+   "gpi_rank": 30,
+   "lgbt": 56,
+   "lgbt_legal": 77,
+   "lgbt_opinion": 35
+  },
+  "MNG": {
+   "english": "verylow",
+   "english_score": 447,
+   "gpi": 1.692,
+   "gpi_rank": 34,
+   "lgbt": 39,
+   "lgbt_legal": 60,
+   "lgbt_opinion": 17
+  },
+  "MOZ": {
+   "english": "low",
+   "english_score": 465,
+   "gpi": 2.383,
+   "gpi_rank": 126,
+   "lgbt": 48,
+   "lgbt_legal": 50,
+   "lgbt_opinion": 47
+  },
+  "MRT": {
+   "gpi": 2.184,
+   "gpi_rank": 112,
+   "lgbt": 10,
+   "lgbt_legal": 4,
+   "lgbt_opinion": 16
+  },
+  "MUS": {
+   "english": "native",
+   "english_official": true,
+   "gpi": 1.586,
+   "gpi_rank": 18,
+   "lgbt": 56,
+   "lgbt_legal": 61,
+   "lgbt_opinion": 52
+  },
+  "MWI": {
+   "english": "low",
+   "english_score": 465,
+   "gpi": 1.994,
+   "gpi_rank": 83,
+   "lgbt": 9,
+   "lgbt_legal": 13,
+   "lgbt_opinion": 5
+  },
+  "MYS": {
+   "english": "high",
+   "english_score": 581,
+   "gpi": 1.513,
+   "gpi_rank": 12,
+   "lgbt": 17,
+   "lgbt_legal": 7,
+   "lgbt_opinion": 27
+  },
+  "NAM": {
+   "english": "native",
+   "gpi": 1.872,
+   "gpi_rank": 63,
+   "lgbt": 42,
+   "lgbt_legal": 51,
+   "lgbt_opinion": 33
+  },
+  "NER": {
+   "gpi": 2.832,
+   "gpi_rank": 146,
+   "lgbt": 10,
+   "lgbt_legal": 9,
+   "lgbt_opinion": 12
+  },
+  "NGA": {
+   "english": "native",
+   "gpi": 2.755,
+   "gpi_rank": 142,
+   "lgbt": 11,
+   "lgbt_legal": 7,
+   "lgbt_opinion": 15
+  },
+  "NIC": {
+   "english": "moderate",
+   "english_score": 512,
+   "gpi": 2.107,
+   "gpi_rank": 106,
+   "lgbt": 44,
+   "lgbt_legal": 48,
+   "lgbt_opinion": 40
+  },
+  "NLD": {
+   "english": "veryhigh",
+   "english_score": 624,
+   "gpi": 1.566,
+   "gpi_rank": 17,
+   "lgbt": 76,
+   "lgbt_legal": 90,
+   "lgbt_opinion": 63
+  },
+  "NOR": {
+   "english": "veryhigh",
+   "english_score": 613,
+   "gpi": 1.688,
+   "gpi_rank": 33,
+   "lgbt": 89,
+   "lgbt_legal": 90,
+   "lgbt_opinion": 87
+  },
+  "NPL": {
+   "english": "moderate",
+   "english_score": 514,
+   "gpi": 2.143,
+   "gpi_rank": 111,
+   "lgbt": 71,
+   "lgbt_legal": 74,
+   "lgbt_opinion": 68
+  },
+  "NRU": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 40,
+   "lgbt_legal": 40
+  },
+  "NZL": {
+   "english": "native",
+   "gpi": 1.343,
+   "gpi_rank": 2,
+   "lgbt": 80,
+   "lgbt_legal": 95,
+   "lgbt_opinion": 65
+  },
+  "OMN": {
+   "english": "verylow",
+   "english_score": 407,
+   "gpi": 1.85,
+   "gpi_rank": 60,
+   "lgbt": 4,
+   "lgbt_legal": 4
+  },
+  "PAK": {
+   "english": "low",
+   "english_score": 493,
+   "gpi": 2.919,
+   "gpi_rank": 152,
+   "lgbt": 34,
+   "lgbt_legal": 36,
+   "lgbt_opinion": 31
+  },
+  "PAN": {
+   "english": "low",
+   "english_score": 491,
+   "gpi": 1.976,
+   "gpi_rank": 81,
+   "lgbt": 40,
+   "lgbt_legal": 45,
+   "lgbt_opinion": 34
+  },
+  "PER": {
+   "english": "moderate",
+   "english_score": 519,
+   "gpi": 2.12,
+   "gpi_rank": 107,
+   "lgbt": 53,
+   "lgbt_legal": 62,
+   "lgbt_opinion": 43
+  },
+  "PHL": {
+   "english": "high",
+   "english_score": 569,
+   "gpi": 2.092,
+   "gpi_rank": 102,
+   "lgbt": 54,
+   "lgbt_legal": 49,
+   "lgbt_opinion": 59
+  },
+  "PLW": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 29,
+   "lgbt_legal": 41,
+   "lgbt_opinion": 16
+  },
+  "PNG": {
+   "english": "native",
+   "english_official": true,
+   "gpi": 2.002,
+   "gpi_rank": 84,
+   "lgbt": 25,
+   "lgbt_legal": 25
+  },
+  "POL": {
+   "english": "veryhigh",
+   "english_score": 600,
+   "gpi": 1.615,
+   "gpi_rank": 22,
+   "lgbt": 50,
+   "lgbt_legal": 59,
+   "lgbt_opinion": 41
+  },
+  "PRK": {
+   "gpi": 2.845,
+   "gpi_rank": 147,
+   "lgbt": 37,
+   "lgbt_legal": 37
+  },
+  "PRT": {
+   "english": "veryhigh",
+   "english_score": 612,
+   "gpi": 1.427,
+   "gpi_rank": 7,
+   "lgbt": 77,
+   "lgbt_legal": 94,
+   "lgbt_opinion": 60
+  },
+  "PRY": {
+   "english": "moderate",
+   "english_score": 531,
+   "gpi": 1.882,
+   "gpi_rank": 64,
+   "lgbt": 35,
+   "lgbt_legal": 38,
+   "lgbt_opinion": 31
+  },
+  "PSE": {
+   "english": "low",
+   "english_score": 463,
+   "gpi": 2.877,
+   "gpi_rank": 148,
+   "lgbt": 18,
+   "lgbt_legal": 28,
+   "lgbt_opinion": 8
+  },
+  "QAT": {
+   "english": "low",
+   "english_score": 469,
+   "gpi": 1.676,
+   "gpi_rank": 31,
+   "lgbt": 7,
+   "lgbt_legal": 6,
+   "lgbt_opinion": 9
+  },
+  "ROU": {
+   "english": "veryhigh",
+   "english_score": 605,
+   "gpi": 1.788,
+   "gpi_rank": 45,
+   "lgbt": 46,
+   "lgbt_legal": 60,
+   "lgbt_opinion": 33
+  },
+  "RUS": {
+   "english": "moderate",
+   "english_score": 521,
+   "gpi": 3.367,
+   "gpi_rank": 163,
+   "lgbt": 27,
+   "lgbt_legal": 36,
+   "lgbt_opinion": 19
+  },
+  "RWA": {
+   "english": "verylow",
+   "english_score": 417,
+   "gpi": 2.2,
+   "gpi_rank": 114,
+   "lgbt": 35,
+   "lgbt_legal": 38,
+   "lgbt_opinion": 32
+  },
+  "SAU": {
+   "english": "verylow",
+   "english_score": 404,
+   "gpi": 2.067,
+   "gpi_rank": 95,
+   "lgbt": 13,
+   "lgbt_legal": 5,
+   "lgbt_opinion": 22
+  },
+  "SDN": {
+   "english": "verylow",
+   "english_score": 421,
+   "gpi": 3.195,
+   "gpi_rank": 162,
+   "lgbt": 13,
+   "lgbt_legal": 8,
+   "lgbt_opinion": 19
+  },
+  "SEN": {
+   "english": "verylow",
+   "english_score": 442,
+   "gpi": 1.939,
+   "gpi_rank": 75,
+   "lgbt": 5,
+   "lgbt_legal": 7,
+   "lgbt_opinion": 3
+  },
+  "SGP": {
+   "english": "native",
+   "gpi": 1.435,
+   "gpi_rank": 8,
+   "lgbt": 45,
+   "lgbt_legal": 40,
+   "lgbt_opinion": 50
+  },
+  "SLB": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 22,
+   "lgbt_legal": 22
+  },
+  "SLE": {
+   "english": "native",
+   "english_official": true,
+   "gpi": 1.937,
+   "gpi_rank": 74,
+   "lgbt": 16,
+   "lgbt_legal": 25,
+   "lgbt_opinion": 6
+  },
+  "SLV": {
+   "english": "moderate",
+   "english_score": 523,
+   "gpi": 2.264,
+   "gpi_rank": 121,
+   "lgbt": 43,
+   "lgbt_legal": 50,
+   "lgbt_opinion": 35
+  },
+  "SMR": {
+   "lgbt": 67,
+   "lgbt_legal": 63,
+   "lgbt_opinion": 71
+  },
+  "SOM": {
+   "english": "verylow",
+   "english_score": 399,
+   "gpi": 2.973,
+   "gpi_rank": 153,
+   "lgbt": 4,
+   "lgbt_legal": 4
+  },
+  "SRB": {
+   "english": "high",
+   "english_score": 579,
+   "gpi": 1.919,
+   "gpi_rank": 70,
+   "lgbt": 51,
+   "lgbt_legal": 68,
+   "lgbt_opinion": 33
+  },
+  "SSD": {
+   "english": "native",
+   "gpi": 3.116,
+   "gpi_rank": 158,
+   "lgbt": 11,
+   "lgbt_legal": 11
+  },
+  "STP": {
+   "lgbt": 45,
+   "lgbt_legal": 47,
+   "lgbt_opinion": 44
+  },
+  "SUR": {
+   "lgbt": 41,
+   "lgbt_legal": 60,
+   "lgbt_opinion": 23
+  },
+  "SVK": {
+   "english": "veryhigh",
+   "english_score": 606,
+   "gpi": 1.661,
+   "gpi_rank": 29,
+   "lgbt": 46,
+   "lgbt_legal": 58,
+   "lgbt_opinion": 33
+  },
+  "SVN": {
+   "gpi": 1.369,
+   "gpi_rank": 4,
+   "lgbt": 64,
+   "lgbt_legal": 80,
+   "lgbt_opinion": 48
+  },
+  "SWE": {
+   "english": "veryhigh",
+   "english_score": 609,
+   "gpi": 1.732,
+   "gpi_rank": 40,
+   "lgbt": 76,
+   "lgbt_legal": 89,
+   "lgbt_opinion": 64
+  },
+  "SWZ": {
+   "english": "native",
+   "english_official": true,
+   "gpi": 2.095,
+   "gpi_rank": 104,
+   "lgbt": 23,
+   "lgbt_legal": 19,
+   "lgbt_opinion": 27
+  },
+  "SYC": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 61,
+   "lgbt_legal": 55,
+   "lgbt_opinion": 66
+  },
+  "SYR": {
+   "english": "low",
+   "english_score": 456,
+   "gpi": 3.067,
+   "gpi_rank": 155,
+   "lgbt": 18,
+   "lgbt_legal": 9,
+   "lgbt_opinion": 27
+  },
+  "TCD": {
+   "gpi": 2.769,
+   "gpi_rank": 145,
+   "lgbt": 18,
+   "lgbt_legal": 21,
+   "lgbt_opinion": 14
+  },
+  "TGO": {
+   "english": "verylow",
+   "english_score": 397,
+   "gpi": 2.251,
+   "gpi_rank": 119,
+   "lgbt": 12,
+   "lgbt_legal": 12,
+   "lgbt_opinion": 12
+  },
+  "THA": {
+   "english": "verylow",
+   "english_score": 402,
+   "gpi": 2.089,
+   "gpi_rank": 101,
+   "lgbt": 66,
+   "lgbt_legal": 63,
+   "lgbt_opinion": 70
+  },
+  "TJK": {
+   "english": "verylow",
+   "english_score": 409,
+   "gpi": 1.799,
+   "gpi_rank": 47,
+   "lgbt": 40,
+   "lgbt_legal": 40
+  },
+  "TKM": {
+   "english": "low",
+   "english_score": 456,
+   "gpi": 1.903,
+   "gpi_rank": 66,
+   "lgbt": 11,
+   "lgbt_legal": 11
+  },
+  "TLS": {
+   "gpi": 1.681,
+   "gpi_rank": 32,
+   "lgbt": 55,
+   "lgbt_legal": 50,
+   "lgbt_opinion": 60
+  },
+  "TON": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 14,
+   "lgbt_legal": 14
+  },
+  "TTO": {
+   "english": "native",
+   "gpi": 1.959,
+   "gpi_rank": 79,
+   "lgbt": 36,
+   "lgbt_legal": 45,
+   "lgbt_opinion": 27
+  },
+  "TUN": {
+   "english": "low",
+   "english_score": 498,
+   "gpi": 1.947,
+   "gpi_rank": 77,
+   "lgbt": 14,
+   "lgbt_legal": 12,
+   "lgbt_opinion": 15
+  },
+  "TUR": {
+   "english": "low",
+   "english_score": 488,
+   "gpi": 2.605,
+   "gpi_rank": 136,
+   "lgbt": 33,
+   "lgbt_legal": 34,
+   "lgbt_opinion": 33
+  },
+  "TUV": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 23,
+   "lgbt_legal": 23
+  },
+  "TWN": {
+   "gpi": 1.751,
+   "gpi_rank": 42,
+   "lgbt": 60,
+   "lgbt_legal": 69,
+   "lgbt_opinion": 51
+  },
+  "TZA": {
+   "english": "low",
+   "english_score": 479,
+   "gpi": 2.08,
+   "gpi_rank": 98,
+   "lgbt": 15,
+   "lgbt_legal": 16,
+   "lgbt_opinion": 14
+  },
+  "UGA": {
+   "english": "native",
+   "gpi": 2.42,
+   "gpi_rank": 130,
+   "lgbt": 10,
+   "lgbt_legal": 3,
+   "lgbt_opinion": 18
+  },
+  "UKR": {
+   "english": "moderate",
+   "english_score": 526,
+   "gpi": 3.184,
+   "gpi_rank": 160,
+   "lgbt": 48,
+   "lgbt_legal": 57,
+   "lgbt_opinion": 39
+  },
+  "URY": {
+   "english": "moderate",
+   "english_score": 542,
+   "gpi": 1.754,
+   "gpi_rank": 43,
+   "lgbt": 87,
+   "lgbt_legal": 100,
+   "lgbt_opinion": 74
+  },
+  "USA": {
+   "english": "native",
+   "gpi": 2.535,
+   "gpi_rank": 134,
+   "lgbt": 65,
+   "lgbt_legal": 76,
+   "lgbt_opinion": 54
+  },
+  "UZB": {
+   "english": "verylow",
+   "english_score": 439,
+   "gpi": 1.726,
+   "gpi_rank": 37,
+   "lgbt": 19,
+   "lgbt_legal": 20,
+   "lgbt_opinion": 18
+  },
+  "VAT": {
+   "lgbt": 33,
+   "lgbt_legal": 33
+  },
+  "VCT": {
+   "english": "native",
+   "lgbt": 19,
+   "lgbt_legal": 30,
+   "lgbt_opinion": 8
+  },
+  "VEN": {
+   "english": "moderate",
+   "english_score": 520,
+   "gpi": 2.516,
+   "gpi_rank": 133,
+   "lgbt": 54,
+   "lgbt_legal": 52,
+   "lgbt_opinion": 56
+  },
+  "VNM": {
+   "english": "moderate",
+   "english_score": 500,
+   "gpi": 1.738,
+   "gpi_rank": 41,
+   "lgbt": 52,
+   "lgbt_legal": 51,
+   "lgbt_opinion": 53
+  },
+  "VUT": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 39,
+   "lgbt_legal": 45,
+   "lgbt_opinion": 34
+  },
+  "WSM": {
+   "english": "native",
+   "english_official": true,
+   "lgbt": 31,
+   "lgbt_legal": 31
+  },
+  "XKX": {
+   "gpi": 1.83,
+   "gpi_rank": 54,
+   "lgbt": 48,
+   "lgbt_legal": 67,
+   "lgbt_opinion": 30
+  },
+  "YEM": {
+   "english": "verylow",
+   "english_score": 402,
+   "gpi": 3.081,
+   "gpi_rank": 156,
+   "lgbt": 10,
+   "lgbt_legal": 4,
+   "lgbt_opinion": 17
+  },
+  "ZAF": {
+   "english": "veryhigh",
+   "english_score": 602,
+   "gpi": 2.308,
+   "gpi_rank": 123,
+   "lgbt": 67,
+   "lgbt_legal": 77,
+   "lgbt_opinion": 58
+  },
+  "ZMB": {
+   "english": "high",
+   "english_score": 573,
+   "gpi": 1.992,
+   "gpi_rank": 82,
+   "lgbt": 9,
+   "lgbt_legal": 10,
+   "lgbt_opinion": 8
+  },
+  "ZWE": {
+   "english": "veryhigh",
+   "english_score": 602,
+   "gpi": 2.051,
+   "gpi_rank": 90,
+   "lgbt": 13,
+   "lgbt_legal": 16,
+   "lgbt_opinion": 10
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-08",
+  "source": "EF EPI 2025; Global Peace Index 2026; Equaldex Equality Index",
+  "topic": "indices"
+ }
+}

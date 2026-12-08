@@ -329,3 +329,134 @@ MODES.push({
   classify: c => (c.vax_high || c.vax_rec ? (c.malaria || "no") : null),
   value: c => ({ all: "Malaria medicine advised everywhere", some: "Malaria medicine advised in some areas" }[c.malaria] || "No malaria medicine needed"),
 });
+
+/* ---- Round 3: weather by month, sun, English, safety, LGBTQ, time zone ---- */
+window.MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+window.MONTH = new Date().getMonth();  // changed by the month picker (app.js)
+const DAYS = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+window.CLIMATE = {
+  temp: c => c.climate?.temp?.[MONTH] ?? null,
+  sunDay: (c, m = MONTH) => (c.climate?.sun ? c.climate.sun[m] / DAYS[m] : null),
+};
+function cutIndex(v, cuts) { let i = 0; while (i < cuts.length && v >= cuts[i]) i++; return String(i); }
+
+MODES.push({
+  id: "weather", monthly: true,
+  label: "Weather by month (temperature)",
+  get title() { return `Average temperature · ${MONTHS[MONTH]}`; },
+  legend: [
+    { key: "0", label: "Below 0 °C", color: "var(--div-pos-3)" },
+    { key: "1", label: "0–10 °C", color: "var(--div-pos-2)" },
+    { key: "2", label: "10–18 °C", color: "var(--div-pos-1)" },
+    { key: "3", label: "18–24 °C", color: "var(--div-mid)" },
+    { key: "4", label: "24–28 °C", color: "var(--div-neg-1)" },
+    { key: "5", label: "Above 28 °C", color: "var(--div-neg-3)" },
+  ],
+  classify: c => { const t = CLIMATE.temp(c); return t == null ? null : cutIndex(t, [0, 10, 18, 24, 28]); },
+  value: c => { const t = CLIMATE.temp(c); return t == null ? null : `${t.toFixed(1)} °C in ${MONTHS[MONTH]} (${c.climate.city})`; },
+  filterable: true,
+  note: "Daily mean (day and night) in the capital or main city. Pick the month above. Rain and sun are on the card.",
+});
+MODES.push({
+  id: "sun", monthly: true,
+  label: "Sunshine by month",
+  get title() { return `Sunshine · ${MONTHS[MONTH]}`; },
+  legend: [
+    { key: "0", label: "Under 4 h a day", color: "var(--sun-1)" },
+    { key: "1", label: "4–6 h", color: "var(--sun-2)" },
+    { key: "2", label: "6–8 h", color: "var(--sun-3)" },
+    { key: "3", label: "8–10 h", color: "var(--sun-4)" },
+    { key: "4", label: "Over 10 h", color: "var(--sun-5)" },
+  ],
+  classify: c => { const s = CLIMATE.sunDay(c); return s == null ? null : cutIndex(s, [4, 6, 8, 10]); },
+  value: c => { const s = CLIMATE.sunDay(c); return s == null ? null : `${s.toFixed(1)} h of sun a day in ${MONTHS[MONTH]} (${c.climate.sun_city || c.climate.city})`; },
+  filterable: true,
+  note: "Average sunshine hours per day in the capital or main city.",
+});
+
+window.ENGLISH = {
+  native: "English-speaking country", veryhigh: "Very high", high: "High", moderate: "Moderate", low: "Low", verylow: "Very low",
+};
+MODES.push({
+  id: "english",
+  label: "English level",
+  title: "How well people speak English",
+  legend: [
+    { key: "native", label: ENGLISH.native, color: "var(--div-pos-3)" },
+    { key: "veryhigh", label: "Very high", color: "var(--div-pos-2)" },
+    { key: "high", label: "High", color: "var(--div-pos-1)" },
+    { key: "moderate", label: "Moderate", color: "var(--div-mid)" },
+    { key: "low", label: "Low", color: "var(--div-neg-1)" },
+    { key: "verylow", label: "Very low", color: "var(--div-neg-3)" },
+  ],
+  classify: c => c.english ?? null,
+  value: c => (c.english ? ENGLISH[c.english] + (c.english_score ? ` (EF score ${c.english_score})` : "") : null),
+  filterable: true,
+  note: "EF English Proficiency Index 2025 (adults who took the EF test, so city-biased). English-speaking = English is the main or an official language.",
+});
+
+MODES.push({
+  id: "peace",
+  label: "Safety (Global Peace Index)",
+  title: "How peaceful · Global Peace Index 2026",
+  legend: [
+    { key: "0", label: "Very peaceful (under 1.6)", color: "var(--div-pos-2)" },
+    { key: "1", label: "Peaceful (1.6–1.9)", color: "var(--div-pos-1)" },
+    { key: "2", label: "Medium (1.9–2.2)", color: "var(--div-mid)" },
+    { key: "3", label: "Low (2.2–2.6)", color: "var(--div-neg-1)" },
+    { key: "4", label: "Very low (over 2.6)", color: "var(--div-neg-3)" },
+  ],
+  classify: c => (c.gpi == null ? null : cutIndex(c.gpi, [1.6, 1.9, 2.2, 2.6])),
+  value: c => (c.gpi == null ? null : `Rank ${c.gpi_rank} of 163 · score ${c.gpi.toFixed(2)}`),
+  filterable: true,
+  note: "Institute for Economics & Peace: crime, violence, conflict and militarisation (1 = most peaceful). Not a travel warning: check the Auswärtiges Amt mode for that.",
+});
+
+MODES.push({
+  id: "lgbt",
+  label: "LGBTQ+ safety (Equaldex)",
+  title: "LGBTQ+ equality · Equaldex",
+  legend: [
+    { key: "0", label: "75–100: very equal", color: "var(--div-pos-2)" },
+    { key: "1", label: "55–74", color: "var(--div-pos-1)" },
+    { key: "2", label: "35–54", color: "var(--div-mid)" },
+    { key: "3", label: "15–34", color: "var(--div-neg-1)" },
+    { key: "4", label: "Under 15: hostile", color: "var(--div-neg-3)" },
+  ],
+  classify: c => (c.lgbt == null ? null : String(4 - Number(cutIndex(c.lgbt, [15, 35, 55, 75])))),
+  value: c => (c.lgbt == null ? null : `Equality index ${c.lgbt}/100 (laws ${c.lgbt_legal}, public opinion ${c.lgbt_opinion ?? "n/a"})`),
+  filterable: true,
+  note: "Equaldex Equality Index: average of laws (marriage, discrimination, criminalisation…) and public opinion surveys.",
+});
+
+window.TZ = {
+  fmt(h) { const s = h < 0 ? "−" : "+"; const a = Math.abs(h); return `${s}${Math.floor(a)}${a % 1 ? ":" + String(Math.round((a % 1) * 60)).padStart(2, "0") : ""}`; },
+  utc(h) { return "UTC" + (h === 0 ? "" : TZ.fmt(h)); },
+  diff(h, ref, name) {
+    const d = h - ref, a = TZ.fmt(Math.abs(d)).slice(1);
+    return d === 0 ? `same time as ${name}` : `${a} h ${d > 0 ? "ahead of" : "behind"} ${name}`;
+  },
+};
+MODES.push({
+  id: "timezone",
+  label: "Time difference to Germany",
+  title: "Time difference to Germany (winter)",
+  legend: [
+    { key: "0", label: "9 h or more behind", color: "var(--div-pos-3)" },
+    { key: "1", label: "4–8 h behind", color: "var(--div-pos-2)" },
+    { key: "2", label: "1–3 h behind", color: "var(--div-pos-1)" },
+    { key: "3", label: "Same time", color: "var(--div-mid)" },
+    { key: "4", label: "1–4 h ahead", color: "var(--div-neg-1)" },
+    { key: "5", label: "4.5–7 h ahead", color: "var(--div-neg-2)" },
+    { key: "6", label: "7.5 h or more ahead", color: "var(--div-neg-3)" },
+  ],
+  classify: c => {
+    if (c.utc_jan == null) return null;
+    const d = c.utc_jan - 1;
+    return d <= -9 ? "0" : d <= -4 ? "1" : d < 0 ? "2" : d === 0 ? "3" : d <= 4 ? "4" : d <= 7 ? "5" : "6";
+  },
+  value: c => (c.utc_jan == null ? null : `${TZ.utc(c.utc_jan)} · ${TZ.diff(c.utc_jan, 1, "Germany")}`),
+  filterable: true,
+  note: "Capital's time zone in January. Summer time shifts some countries by an hour (see the card).",
+});

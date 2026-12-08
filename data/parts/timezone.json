@@ -1,0 +1,1197 @@
+{
+ "countries": {
+  "AFG": {
+   "tz": "Asia/Kabul",
+   "tz_count": 1,
+   "utc_jan": 4.5,
+   "utc_jul": 4.5
+  },
+  "AGO": {
+   "tz": "Africa/Luanda",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "ALB": {
+   "tz": "Europe/Tirane",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "AND": {
+   "tz": "Europe/Andorra",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "ARE": {
+   "tz": "Asia/Dubai",
+   "tz_count": 1,
+   "utc_jan": 4.0,
+   "utc_jul": 4.0
+  },
+  "ARG": {
+   "tz": "America/Argentina/Buenos_Aires",
+   "tz_count": 1,
+   "utc_jan": -3.0,
+   "utc_jul": -3.0
+  },
+  "ARM": {
+   "tz": "Asia/Yerevan",
+   "tz_count": 1,
+   "utc_jan": 4.0,
+   "utc_jul": 4.0
+  },
+  "ATG": {
+   "tz": "America/Antigua",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "AUS": {
+   "tz": "Australia/Sydney",
+   "tz_count": 6,
+   "utc_jan": 11.0,
+   "utc_jul": 10.0
+  },
+  "AUT": {
+   "tz": "Europe/Vienna",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "AZE": {
+   "tz": "Asia/Baku",
+   "tz_count": 1,
+   "utc_jan": 4.0,
+   "utc_jul": 4.0
+  },
+  "BDI": {
+   "tz": "Africa/Bujumbura",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "BEL": {
+   "tz": "Europe/Brussels",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "BEN": {
+   "tz": "Africa/Porto-Novo",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "BFA": {
+   "tz": "Africa/Ouagadougou",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "BGD": {
+   "tz": "Asia/Dhaka",
+   "tz_count": 1,
+   "utc_jan": 6.0,
+   "utc_jul": 6.0
+  },
+  "BGR": {
+   "tz": "Europe/Sofia",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "BHR": {
+   "tz": "Asia/Bahrain",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "BHS": {
+   "tz": "America/Nassau",
+   "tz_count": 1,
+   "utc_jan": -5.0,
+   "utc_jul": -4.0
+  },
+  "BIH": {
+   "tz": "Europe/Sarajevo",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "BLR": {
+   "tz": "Europe/Minsk",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "BLZ": {
+   "tz": "America/Belize",
+   "tz_count": 1,
+   "utc_jan": -6.0,
+   "utc_jul": -6.0
+  },
+  "BOL": {
+   "tz": "America/La_Paz",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "BRA": {
+   "tz": "America/Sao_Paulo",
+   "tz_count": 4,
+   "utc_jan": -3.0,
+   "utc_jul": -3.0
+  },
+  "BRB": {
+   "tz": "America/Barbados",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "BRN": {
+   "tz": "Asia/Brunei",
+   "tz_count": 1,
+   "utc_jan": 8.0,
+   "utc_jul": 8.0
+  },
+  "BTN": {
+   "tz": "Asia/Thimphu",
+   "tz_count": 1,
+   "utc_jan": 6.0,
+   "utc_jul": 6.0
+  },
+  "BWA": {
+   "tz": "Africa/Gaborone",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "CAF": {
+   "tz": "Africa/Bangui",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "CAN": {
+   "tz": "America/Toronto",
+   "tz_count": 6,
+   "utc_jan": -5.0,
+   "utc_jul": -4.0
+  },
+  "CHE": {
+   "tz": "Europe/Zurich",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "CHL": {
+   "tz": "America/Santiago",
+   "tz_count": 2,
+   "utc_jan": -3.0,
+   "utc_jul": -4.0
+  },
+  "CHN": {
+   "tz": "Asia/Shanghai",
+   "tz_count": 2,
+   "utc_jan": 8.0,
+   "utc_jul": 8.0
+  },
+  "CIV": {
+   "tz": "Africa/Abidjan",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "CMR": {
+   "tz": "Africa/Douala",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "COD": {
+   "tz": "Africa/Kinshasa",
+   "tz_count": 2,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "COG": {
+   "tz": "Africa/Brazzaville",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "COL": {
+   "tz": "America/Bogota",
+   "tz_count": 1,
+   "utc_jan": -5.0,
+   "utc_jul": -5.0
+  },
+  "COM": {
+   "tz": "Indian/Comoro",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "CPV": {
+   "tz": "Atlantic/Cape_Verde",
+   "tz_count": 1,
+   "utc_jan": -1.0,
+   "utc_jul": -1.0
+  },
+  "CRI": {
+   "tz": "America/Costa_Rica",
+   "tz_count": 1,
+   "utc_jan": -6.0,
+   "utc_jul": -6.0
+  },
+  "CUB": {
+   "tz": "America/Havana",
+   "tz_count": 1,
+   "utc_jan": -5.0,
+   "utc_jul": -4.0
+  },
+  "CYN": {
+   "tz": "Asia/Nicosia",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "CYP": {
+   "tz": "Asia/Nicosia",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "CZE": {
+   "tz": "Europe/Prague",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "DEU": {
+   "tz": "Europe/Berlin",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "DJI": {
+   "tz": "Africa/Djibouti",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "DMA": {
+   "tz": "America/Dominica",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "DNK": {
+   "tz": "Europe/Copenhagen",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "DOM": {
+   "tz": "America/Santo_Domingo",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "DZA": {
+   "tz": "Africa/Algiers",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "ECU": {
+   "tz": "America/Guayaquil",
+   "tz_count": 2,
+   "utc_jan": -5.0,
+   "utc_jul": -5.0
+  },
+  "EGY": {
+   "tz": "Africa/Cairo",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "ERI": {
+   "tz": "Africa/Asmara",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "ESP": {
+   "tz": "Europe/Madrid",
+   "tz_count": 2,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "EST": {
+   "tz": "Europe/Tallinn",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "ETH": {
+   "tz": "Africa/Addis_Ababa",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "FIN": {
+   "tz": "Europe/Helsinki",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "FJI": {
+   "tz": "Pacific/Fiji",
+   "tz_count": 1,
+   "utc_jan": 12.0,
+   "utc_jul": 12.0
+  },
+  "FRA": {
+   "tz": "Europe/Paris",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "FSM": {
+   "tz": "Pacific/Pohnpei",
+   "tz_count": 2,
+   "utc_jan": 11.0,
+   "utc_jul": 11.0
+  },
+  "GAB": {
+   "tz": "Africa/Libreville",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "GBR": {
+   "tz": "Europe/London",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 1.0
+  },
+  "GEO": {
+   "tz": "Asia/Tbilisi",
+   "tz_count": 1,
+   "utc_jan": 4.0,
+   "utc_jul": 4.0
+  },
+  "GHA": {
+   "tz": "Africa/Accra",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "GIN": {
+   "tz": "Africa/Conakry",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "GMB": {
+   "tz": "Africa/Banjul",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "GNB": {
+   "tz": "Africa/Bissau",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "GNQ": {
+   "tz": "Africa/Malabo",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "GRC": {
+   "tz": "Europe/Athens",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "GRD": {
+   "tz": "America/Grenada",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "GTM": {
+   "tz": "America/Guatemala",
+   "tz_count": 1,
+   "utc_jan": -6.0,
+   "utc_jul": -6.0
+  },
+  "GUY": {
+   "tz": "America/Guyana",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "HND": {
+   "tz": "America/Tegucigalpa",
+   "tz_count": 1,
+   "utc_jan": -6.0,
+   "utc_jul": -6.0
+  },
+  "HRV": {
+   "tz": "Europe/Zagreb",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "HTI": {
+   "tz": "America/Port-au-Prince",
+   "tz_count": 1,
+   "utc_jan": -5.0,
+   "utc_jul": -4.0
+  },
+  "HUN": {
+   "tz": "Europe/Budapest",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "IDN": {
+   "tz": "Asia/Jakarta",
+   "tz_count": 3,
+   "utc_jan": 7.0,
+   "utc_jul": 7.0
+  },
+  "IND": {
+   "tz": "Asia/Kolkata",
+   "tz_count": 1,
+   "utc_jan": 5.5,
+   "utc_jul": 5.5
+  },
+  "IRL": {
+   "tz": "Europe/Dublin",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 1.0
+  },
+  "IRN": {
+   "tz": "Asia/Tehran",
+   "tz_count": 1,
+   "utc_jan": 3.5,
+   "utc_jul": 3.5
+  },
+  "IRQ": {
+   "tz": "Asia/Baghdad",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "ISL": {
+   "tz": "Atlantic/Reykjavik",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "ISR": {
+   "tz": "Asia/Jerusalem",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "ITA": {
+   "tz": "Europe/Rome",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "JAM": {
+   "tz": "America/Jamaica",
+   "tz_count": 1,
+   "utc_jan": -5.0,
+   "utc_jul": -5.0
+  },
+  "JOR": {
+   "tz": "Asia/Amman",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "JPN": {
+   "tz": "Asia/Tokyo",
+   "tz_count": 1,
+   "utc_jan": 9.0,
+   "utc_jul": 9.0
+  },
+  "KAZ": {
+   "tz": "Asia/Qostanay",
+   "tz_count": 1,
+   "utc_jan": 5.0,
+   "utc_jul": 5.0
+  },
+  "KEN": {
+   "tz": "Africa/Nairobi",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "KGZ": {
+   "tz": "Asia/Bishkek",
+   "tz_count": 1,
+   "utc_jan": 6.0,
+   "utc_jul": 6.0
+  },
+  "KHM": {
+   "tz": "Asia/Phnom_Penh",
+   "tz_count": 1,
+   "utc_jan": 7.0,
+   "utc_jul": 7.0
+  },
+  "KIR": {
+   "tz": "Pacific/Tarawa",
+   "tz_count": 3,
+   "utc_jan": 12.0,
+   "utc_jul": 12.0
+  },
+  "KNA": {
+   "tz": "America/St_Kitts",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "KOR": {
+   "tz": "Asia/Seoul",
+   "tz_count": 1,
+   "utc_jan": 9.0,
+   "utc_jul": 9.0
+  },
+  "KWT": {
+   "tz": "Asia/Kuwait",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "LAO": {
+   "tz": "Asia/Vientiane",
+   "tz_count": 1,
+   "utc_jan": 7.0,
+   "utc_jul": 7.0
+  },
+  "LBN": {
+   "tz": "Asia/Beirut",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "LBR": {
+   "tz": "Africa/Monrovia",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "LBY": {
+   "tz": "Africa/Tripoli",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "LCA": {
+   "tz": "America/St_Lucia",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "LIE": {
+   "tz": "Europe/Vaduz",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "LKA": {
+   "tz": "Asia/Colombo",
+   "tz_count": 1,
+   "utc_jan": 5.5,
+   "utc_jul": 5.5
+  },
+  "LSO": {
+   "tz": "Africa/Maseru",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "LTU": {
+   "tz": "Europe/Vilnius",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "LUX": {
+   "tz": "Europe/Luxembourg",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "LVA": {
+   "tz": "Europe/Riga",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "MAR": {
+   "tz": "Africa/Casablanca",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "MCO": {
+   "tz": "Europe/Monaco",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "MDA": {
+   "tz": "Europe/Chisinau",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "MDG": {
+   "tz": "Indian/Antananarivo",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "MDV": {
+   "tz": "Indian/Maldives",
+   "tz_count": 1,
+   "utc_jan": 5.0,
+   "utc_jul": 5.0
+  },
+  "MEX": {
+   "tz": "America/Mexico_City",
+   "tz_count": 4,
+   "utc_jan": -6.0,
+   "utc_jul": -6.0
+  },
+  "MHL": {
+   "tz": "Pacific/Majuro",
+   "tz_count": 1,
+   "utc_jan": 12.0,
+   "utc_jul": 12.0
+  },
+  "MKD": {
+   "tz": "Europe/Skopje",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "MLI": {
+   "tz": "Africa/Bamako",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "MLT": {
+   "tz": "Europe/Malta",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "MMR": {
+   "tz": "Asia/Yangon",
+   "tz_count": 1,
+   "utc_jan": 6.5,
+   "utc_jul": 6.5
+  },
+  "MNE": {
+   "tz": "Europe/Podgorica",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "MNG": {
+   "tz": "Asia/Ulaanbaatar",
+   "tz_count": 2,
+   "utc_jan": 8.0,
+   "utc_jul": 8.0
+  },
+  "MOZ": {
+   "tz": "Africa/Maputo",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "MRT": {
+   "tz": "Africa/Nouakchott",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "MUS": {
+   "tz": "Indian/Mauritius",
+   "tz_count": 1,
+   "utc_jan": 4.0,
+   "utc_jul": 4.0
+  },
+  "MWI": {
+   "tz": "Africa/Blantyre",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "MYS": {
+   "tz": "Asia/Kuala_Lumpur",
+   "tz_count": 1,
+   "utc_jan": 8.0,
+   "utc_jul": 8.0
+  },
+  "NAM": {
+   "tz": "Africa/Windhoek",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "NER": {
+   "tz": "Africa/Niamey",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "NGA": {
+   "tz": "Africa/Lagos",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "NIC": {
+   "tz": "America/Managua",
+   "tz_count": 1,
+   "utc_jan": -6.0,
+   "utc_jul": -6.0
+  },
+  "NLD": {
+   "tz": "Europe/Amsterdam",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "NOR": {
+   "tz": "Europe/Oslo",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "NPL": {
+   "tz": "Asia/Kathmandu",
+   "tz_count": 1,
+   "utc_jan": 5.75,
+   "utc_jul": 5.75
+  },
+  "NRU": {
+   "tz": "Pacific/Nauru",
+   "tz_count": 1,
+   "utc_jan": 12.0,
+   "utc_jul": 12.0
+  },
+  "NZL": {
+   "tz": "Pacific/Auckland",
+   "tz_count": 2,
+   "utc_jan": 13.0,
+   "utc_jul": 12.0
+  },
+  "OMN": {
+   "tz": "Asia/Muscat",
+   "tz_count": 1,
+   "utc_jan": 4.0,
+   "utc_jul": 4.0
+  },
+  "PAK": {
+   "tz": "Asia/Karachi",
+   "tz_count": 1,
+   "utc_jan": 5.0,
+   "utc_jul": 5.0
+  },
+  "PAN": {
+   "tz": "America/Panama",
+   "tz_count": 1,
+   "utc_jan": -5.0,
+   "utc_jul": -5.0
+  },
+  "PER": {
+   "tz": "America/Lima",
+   "tz_count": 1,
+   "utc_jan": -5.0,
+   "utc_jul": -5.0
+  },
+  "PHL": {
+   "tz": "Asia/Manila",
+   "tz_count": 1,
+   "utc_jan": 8.0,
+   "utc_jul": 8.0
+  },
+  "PLW": {
+   "tz": "Pacific/Palau",
+   "tz_count": 1,
+   "utc_jan": 9.0,
+   "utc_jul": 9.0
+  },
+  "PNG": {
+   "tz": "Pacific/Port_Moresby",
+   "tz_count": 2,
+   "utc_jan": 10.0,
+   "utc_jul": 10.0
+  },
+  "POL": {
+   "tz": "Europe/Warsaw",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "PRK": {
+   "tz": "Asia/Pyongyang",
+   "tz_count": 1,
+   "utc_jan": 9.0,
+   "utc_jul": 9.0
+  },
+  "PRT": {
+   "tz": "Europe/Lisbon",
+   "tz_count": 2,
+   "utc_jan": 0.0,
+   "utc_jul": 1.0
+  },
+  "PRY": {
+   "tz": "America/Asuncion",
+   "tz_count": 1,
+   "utc_jan": -3.0,
+   "utc_jul": -3.0
+  },
+  "PSE": {
+   "tz": "Asia/Hebron",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "QAT": {
+   "tz": "Asia/Qatar",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "ROU": {
+   "tz": "Europe/Bucharest",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "RUS": {
+   "tz": "Europe/Moscow",
+   "tz_count": 11,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "RWA": {
+   "tz": "Africa/Kigali",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "SAU": {
+   "tz": "Asia/Riyadh",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "SDN": {
+   "tz": "Africa/Khartoum",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "SEN": {
+   "tz": "Africa/Dakar",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "SGP": {
+   "tz": "Asia/Singapore",
+   "tz_count": 1,
+   "utc_jan": 8.0,
+   "utc_jul": 8.0
+  },
+  "SLB": {
+   "tz": "Pacific/Guadalcanal",
+   "tz_count": 1,
+   "utc_jan": 11.0,
+   "utc_jul": 11.0
+  },
+  "SLE": {
+   "tz": "Africa/Freetown",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "SLV": {
+   "tz": "America/El_Salvador",
+   "tz_count": 1,
+   "utc_jan": -6.0,
+   "utc_jul": -6.0
+  },
+  "SMR": {
+   "tz": "Europe/San_Marino",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "SOM": {
+   "tz": "Africa/Mogadishu",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "SRB": {
+   "tz": "Europe/Belgrade",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "SSD": {
+   "tz": "Africa/Juba",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "STP": {
+   "tz": "Africa/Sao_Tome",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "SUR": {
+   "tz": "America/Paramaribo",
+   "tz_count": 1,
+   "utc_jan": -3.0,
+   "utc_jul": -3.0
+  },
+  "SVK": {
+   "tz": "Europe/Bratislava",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "SVN": {
+   "tz": "Europe/Ljubljana",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "SWE": {
+   "tz": "Europe/Stockholm",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "SWZ": {
+   "tz": "Africa/Mbabane",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "SYC": {
+   "tz": "Indian/Mahe",
+   "tz_count": 1,
+   "utc_jan": 4.0,
+   "utc_jul": 4.0
+  },
+  "SYR": {
+   "tz": "Asia/Damascus",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "TCD": {
+   "tz": "Africa/Ndjamena",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "TGO": {
+   "tz": "Africa/Lome",
+   "tz_count": 1,
+   "utc_jan": 0.0,
+   "utc_jul": 0.0
+  },
+  "THA": {
+   "tz": "Asia/Bangkok",
+   "tz_count": 1,
+   "utc_jan": 7.0,
+   "utc_jul": 7.0
+  },
+  "TJK": {
+   "tz": "Asia/Dushanbe",
+   "tz_count": 1,
+   "utc_jan": 5.0,
+   "utc_jul": 5.0
+  },
+  "TKM": {
+   "tz": "Asia/Ashgabat",
+   "tz_count": 1,
+   "utc_jan": 5.0,
+   "utc_jul": 5.0
+  },
+  "TLS": {
+   "tz": "Asia/Dili",
+   "tz_count": 1,
+   "utc_jan": 9.0,
+   "utc_jul": 9.0
+  },
+  "TON": {
+   "tz": "Pacific/Tongatapu",
+   "tz_count": 1,
+   "utc_jan": 13.0,
+   "utc_jul": 13.0
+  },
+  "TTO": {
+   "tz": "America/Port_of_Spain",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "TUN": {
+   "tz": "Africa/Tunis",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 1.0
+  },
+  "TUR": {
+   "tz": "Europe/Istanbul",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "TUV": {
+   "tz": "Pacific/Funafuti",
+   "tz_count": 1,
+   "utc_jan": 12.0,
+   "utc_jul": 12.0
+  },
+  "TWN": {
+   "tz": "Asia/Taipei",
+   "tz_count": 1,
+   "utc_jan": 8.0,
+   "utc_jul": 8.0
+  },
+  "TZA": {
+   "tz": "Africa/Dar_es_Salaam",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "UGA": {
+   "tz": "Africa/Kampala",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "UKR": {
+   "tz": "Europe/Kyiv",
+   "tz_count": 2,
+   "utc_jan": 2.0,
+   "utc_jul": 3.0
+  },
+  "URY": {
+   "tz": "America/Montevideo",
+   "tz_count": 1,
+   "utc_jan": -3.0,
+   "utc_jul": -3.0
+  },
+  "USA": {
+   "tz": "America/New_York",
+   "tz_count": 6,
+   "utc_jan": -5.0,
+   "utc_jul": -4.0
+  },
+  "UZB": {
+   "tz": "Asia/Tashkent",
+   "tz_count": 1,
+   "utc_jan": 5.0,
+   "utc_jul": 5.0
+  },
+  "VAT": {
+   "tz": "Europe/Vatican",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "VCT": {
+   "tz": "America/St_Vincent",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "VEN": {
+   "tz": "America/Caracas",
+   "tz_count": 1,
+   "utc_jan": -4.0,
+   "utc_jul": -4.0
+  },
+  "VNM": {
+   "tz": "Asia/Ho_Chi_Minh",
+   "tz_count": 1,
+   "utc_jan": 7.0,
+   "utc_jul": 7.0
+  },
+  "VUT": {
+   "tz": "Pacific/Efate",
+   "tz_count": 1,
+   "utc_jan": 11.0,
+   "utc_jul": 11.0
+  },
+  "WSM": {
+   "tz": "Pacific/Apia",
+   "tz_count": 1,
+   "utc_jan": 13.0,
+   "utc_jul": 13.0
+  },
+  "XKX": {
+   "tz": "Europe/Belgrade",
+   "tz_count": 1,
+   "utc_jan": 1.0,
+   "utc_jul": 2.0
+  },
+  "YEM": {
+   "tz": "Asia/Aden",
+   "tz_count": 1,
+   "utc_jan": 3.0,
+   "utc_jul": 3.0
+  },
+  "ZAF": {
+   "tz": "Africa/Johannesburg",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "ZMB": {
+   "tz": "Africa/Lusaka",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  },
+  "ZWE": {
+   "tz": "Africa/Harare",
+   "tz_count": 1,
+   "utc_jan": 2.0,
+   "utc_jul": 2.0
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-08",
+  "source": "IANA time zone database (zone.tab), capital's zone",
+  "topic": "timezone"
+ }
+}

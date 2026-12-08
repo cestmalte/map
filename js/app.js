@@ -231,11 +231,12 @@
   // Mode picker
   const GROUPS = [
     ["Me", ["visited"]],
-    ["Entry & safety", ["visa-de", "visa-pl", "risk"]],
+    ["Entry & safety", ["visa-de", "visa-pl", "risk", "peace", "lgbt"]],
+    ["Weather", ["weather", "sun"]],
     ["Money", ["fx", "budget", "tipping"]],
     ["Health", ["vaccines", "malaria"]],
-    ["Practical", ["plugs", "drive", "moto"]],
-    ["People & culture", ["langfamily", "religion", "friendly"]],
+    ["Practical", ["plugs", "drive", "moto", "timezone"]],
+    ["People & culture", ["langfamily", "religion", "friendly", "english"]],
     ["Economy & population", ["gdp", "population", "inflation"]],
   ];
   const byId = new Map(MODES.map(m => [m.id, m]));
@@ -249,9 +250,21 @@
     state.highlight = null;
     modeSelect.value = state.mode.id;
     document.getElementById("visited-toggle-wrap").classList.toggle("disabled", state.mode.showVisitedToggle === false);
+    monthWrap.hidden = !state.mode.monthly;
     paint();
     writeHash();
   }
+  // Month picker for the weather modes
+  const monthWrap = document.getElementById("month-wrap");
+  const monthSelect = document.getElementById("month");
+  monthSelect.innerHTML = MONTHS.map((m, i) => `<option value="${i}">${m}</option>`).join("");
+  monthSelect.value = MONTH;
+  monthSelect.onchange = () => {
+    window.MONTH = Number(monthSelect.value);
+    paint();
+    if (state.selected) Card.render(cardEl, COUNTRIES[state.selected]);
+    writeHash();
+  };
   visitedToggle.onchange = () => { state.showVisited = visitedToggle.checked; paint(); };
 
   // Search
@@ -272,11 +285,14 @@
   function writeHash() {
     const p = new URLSearchParams();
     p.set("mode", state.mode.id);
+    if (state.mode.monthly) p.set("m", MONTH + 1);
     if (state.selected) p.set("c", state.selected);
     history.replaceState(null, "", "#" + p.toString());
   }
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
+    const m = Number(p.get("m"));
+    if (m >= 1 && m <= 12) { window.MONTH = m - 1; monthSelect.value = MONTH; }
     setMode(p.get("mode") || MODES[0].id);
     const c = p.get("c");
     select(COUNTRIES[c] ? c : null, { zoomIn: !!COUNTRIES[c] });

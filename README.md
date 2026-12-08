@@ -33,3 +33,8 @@ Researched estimate in `data/input/motorbike.csv` (overrides with notes); other 
 
 ### Plug rating
 `build_practical.py` rates German plugs as yes / mostly / hit / adapter from the socket types, corrected by `data/input/plug-overrides.csv` (which sockets actually dominate).
+
+### Round 3 data (`build_climate.py`, `build_indices.py`, `build_timezone.py`)
+- Climate: `data/input/climate-*.csv`, taken from Wikipedia climate tables (the cloud build box can't reach climate APIs). `climate-city.csv` (one city, all three series) wins over the list files. Small island states have no data.
+- English (EF EPI 2025), Global Peace Index 2026, Equaldex: snapshots in `data/input/`, refresh by replacing the CSVs. Names are matched by `scripts/names.py`.
+- Time zone: IANA `zone.tab` (system tzdata), the zone closest to the capital.

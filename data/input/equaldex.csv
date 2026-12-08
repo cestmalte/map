@@ -1,0 +1,200 @@
+# Equaldex LGBT Equality Index (0-100, higher = more equal), equaldex.com/equality-index, fetched 2026-12-08.
+# Equality = average of Legal (13 weighted laws) and Public opinion (surveys). "-" = no survey data; "*" = fewer than 3 surveys.
+# country|equality|legal|opinion
+Iceland|93|96|90
+Norway|89|90|87
+Uruguay|87|100|74
+Spain|83|100|66
+Denmark|82|94|69
+Malta|80|100|61
+New Zealand|80|95|65
+Andorra|80|86|74
+Germany|79|99|60
+Chile|79|100|58
+Cuba|79|91|66
+Australia|78|95|60
+Canada|78|94|61
+Portugal|77|94|60
+Belgium|77|95|59
+Sweden|76|89|64
+Finland|76|87|66
+Netherlands|76|90|63
+Brazil|76|96|56
+Argentina|75|89|60
+France|74|90|58
+Austria|74|88|60
+Czechia|72|81|64
+Nepal|71|74|68
+Ireland|70|81|60
+Colombia|70|92|49
+Switzerland|70|76|64
+Mexico|70|86|55
+Costa Rica|69|85|54
+Liechtenstein|69|70|68
+Cape Verde|68|56|80
+South Africa|67|77|58
+Luxembourg|67|82|52
+San Marino|67|63|71*
+Italy|67|74|59
+Thailand|66|63|70
+Greece|66|91|40
+United States|65|76|54
+Slovenia|64|80|48
+Ecuador|64|86|42
+United Kingdom|64|74|54
+Bolivia|63|87|38
+Israel|62|74|51
+Seychelles|61|55|66*
+Taiwan|60|69|51
+Estonia|58|72|44
+Croatia|57|81|33
+Mauritius|56|61|52
+China|56|47|66
+Montenegro|56|77|35
+Barbados|55|40|71
+Monaco|55|59|51*
+Timor-Leste|55|50|60
+Venezuela|54|52|56
+Philippines|54|49|59
+Botswana|53|55|51
+Peru|53|62|43
+Hungary|53|64|41
+Fiji|52|52|-
+Japan|52|57|47
+Vietnam|52|51|53
+India|52|50|53
+Cyprus|51|66|36
+Bosnia and Herzegovina|51|65|38
+Bhutan|51|52|50*
+Serbia|51|68|33
+Poland|50|59|41
+Belize|50|56|44
+North Macedonia|49|66|33
+Mozambique|48|50|47
+Kosovo|48|67|30
+Marshall Islands|48|48|-
+Albania|48|68|28
+Cambodia|48|45|51
+Ukraine|48|57|39
+Lithuania|47|67|28
+Latvia|47|60|35
+Romania|46|60|33
+Laos|46|43|50
+Slovakia|46|58|33
+Honduras|46|58|33
+Sao Tome and Principe|45|47|44
+Singapore|45|40|50
+Lesotho|44|56|32
+Bulgaria|44|62|27
+Federated States of Micronesia|44|44|-
+Nicaragua|44|48|40
+South Korea|43|48|38
+El Salvador|43|50|35
+Angola|42|50|35
+Namibia|42|51|33
+Suriname|41|60|23
+Nauru|40|40|-
+Panama|40|45|34
+Tajikistan|40|40|-
+Vanuatu|39|45|34*
+Equatorial Guinea|39|39|-
+Guyana|39|24|53
+Antigua and Barbuda|39|60|17*
+Mongolia|39|60|17
+Guinea-Bissau|38|40|37*
+Moldova|38|67|8
+Dominican Republic|37|42|33
+Bahrain|37|32|42*
+North Korea|37|37|-
+Trinidad and Tobago|36|45|27
+Guatemala|36|40|31
+Rwanda|35|38|32
+Paraguay|35|38|31
+Saint Lucia|35|53|17*
+Pakistan|34|36|31
+Saint Kitts and Nevis|34|52|15*
+Turkey|33|34|33
+Vatican City|33|33|-
+Djibouti|33|33|-
+Dominica|32|50|14*
+Samoa|31|31|-
+Bahamas|30|44|16
+Georgia|30|46|13
+Madagascar|29|37|22
+Central African Republic|29|29|-
+Sri Lanka|29|24|34
+Haiti|29|46|11
+Palau|29|41|16*
+Benin|29|41|16
+Republic of the Congo|28|40|17
+Kenya|28|38|19
+Russia|27|36|19
+Belarus|26|36|16
+Kiribati|26|26|-
+Myanmar|26|15|38
+Bangladesh|26|18|33
+Armenia|26|46|5
+Papua New Guinea|25|25|-
+Grenada|25|33|17
+Gabon|24|35|13
+Côte d'Ivoire|23|32|14
+Eswatini|23|19|27
+Tuvalu|23|23|-
+Kazakhstan|23|35|11
+Kyrgyzstan|22|34|10
+Solomon Islands|22|22|-
+Democratic Republic of the Congo|22|36|8*
+Jamaica|22|26|18
+Azerbaijan|19|34|5
+Uzbekistan|19|20|18*
+Saint Vincent and the Grenadines|19|30|8*
+Comoros|19|18|19*
+Palestine|18|28|8
+Syria|18|9|27*
+Chad|18|21|14
+Liberia|17|25|9
+Malaysia|17|7|27
+Guinea|17|19|14
+Sierra Leone|16|25|6
+Jordan|15|24|6
+Tanzania|15|16|14
+Ghana|15|13|18
+Lebanon|14|13|15
+Tonga|14|14|-
+Indonesia|14|16|11
+Tunisia|14|12|15
+Sudan|13|8|19
+Morocco|13|12|15
+Libya|13|8|19
+Saudi Arabia|13|5|22
+Zimbabwe|13|16|10
+Algeria|13|7|19
+United Arab Emirates|12|2|23
+Iraq|12|3|22
+Ethiopia|12|12|13
+Togo|12|12|12
+Cameroon|11|11|11
+Eritrea|11|11|-
+South Sudan|11|11|-
+Turkmenistan|11|11|-
+Nigeria|11|7|15
+Burundi|11|11|10*
+Uganda|10|3|18
+Niger|10|9|12
+Yemen|10|4|17*
+Burkina Faso|10|10|10
+Mauritania|10|4|16
+Egypt|10|4|15
+Mali|10|10|9
+Malawi|9|13|5
+Zambia|9|10|8
+Maldives|8|8|8*
+Kuwait|7|9|6*
+Qatar|7|6|9*
+Iran|6|9|3
+Senegal|5|7|3
+Oman|4|4|-
+Gambia|4|5|4
+Somalia|4|4|-
+Brunei|4|4|-
+Afghanistan|1|0|2*
