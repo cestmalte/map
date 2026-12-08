@@ -163,3 +163,34 @@ MODES.push({
   filterable: true,
   note: "Today's rate vs. the 5-year ECB average (or since Apr 2024 for other currencies). Rates of 7 Dec 2026.",
 });
+
+/* ---- Practical: plugs & driving side (categorical, ≤3 colours) -------- */
+window.PLUG = {
+  text: { yes: "Fits (sockets C/E/F)", partly: "Some sockets fit, bring an adapter", adapter: "Adapter needed" },
+};
+MODES.push({
+  id: "plugs",
+  label: "Plugs: does a German plug fit?",
+  title: "German plug (type F) fits?",
+  legend: [
+    { key: "yes", label: "Fits", color: "var(--cat-3)" },
+    { key: "partly", label: "Some sockets fit", color: "var(--cat-1)" },
+    { key: "adapter", label: "Adapter needed", color: "var(--cat-2)" },
+  ],
+  classify: c => c.plug_fit_de ?? null,
+  value: c => (c.plugs ? `Types ${c.plugs.join(", ")} · ${c.voltage ?? "?"} V` : null),
+  filterable: true,
+  note: "IEC plug list. Low-voltage (100–127 V) countries are flagged on the card.",
+});
+MODES.push({
+  id: "drive",
+  label: "Driving side",
+  title: "Driving side",
+  legend: [
+    { key: "right", label: "Drive on the right", color: "var(--cat-1)" },
+    { key: "left", label: "Drive on the left", color: "var(--cat-2)" },
+  ],
+  classify: c => c.drive ?? null,
+  value: c => (c.drive ? `Drive on the ${c.drive}` : null),
+  filterable: true,
+});

@@ -1,0 +1,9 @@
+{
+ "_note": "Countries missing from the IEC list / restcountries. Source: worldstandards.eu, Wikipedia (Mains electricity by country).",
+ "CYN": {"plugs": ["G"], "voltage": 230, "frequency": 50, "drive": "left"},
+ "MHL": {"plugs": ["A", "B"], "voltage": 120, "frequency": 60},
+ "PSE": {"plugs": ["C", "H"], "voltage": 230, "frequency": 50},
+ "SSD": {"plugs": ["C", "D"], "voltage": 230, "frequency": 50},
+ "VAT": {"plugs": ["C", "F", "L"], "voltage": 230, "frequency": 50},
+ "XKX": {"plugs": ["C", "F"], "voltage": 230, "frequency": 50}
+}

@@ -42,7 +42,20 @@ window.Card = (() => {
       return rows;
     } },
     { title: "Health", rows: c => [] },
-    { title: "Practical", rows: c => [] },
+    { title: "Practical", rows: c => {
+      const rows = [];
+      if (c.plugs) {
+        rows.push(["Plug types", c.plugs.map(t => `<span class="badge plug">${esc(t)}</span>`).join(" ")]);
+        rows.push(["German plug", esc(PLUG.text[c.plug_fit_de])]);
+      }
+      if (c.voltage) {
+        const low = c.voltage < 200;
+        rows.push(["Voltage", `${c.voltage} V${c.frequency ? ", " + c.frequency + " Hz" : ""}` +
+          (low ? `<br><span class="small">⚠ Low voltage: check your device says 100–240 V</span>` : "")]);
+      }
+      if (c.drive) rows.push(["Driving", `On the ${c.drive}`]);
+      return rows;
+    } },
     { title: "People & culture", rows: c => [] },
     { title: "Economy & population", rows: c => {
       const INCOME = { LIC: "Low income", LMC: "Lower-middle income", UMC: "Upper-middle income", HIC: "High income" };

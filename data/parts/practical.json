@@ -1,0 +1,2047 @@
+{
+ "countries": {
+  "AFG": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "AGO": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C"
+   ],
+   "voltage": 220
+  },
+  "ALB": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "AND": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "ARE": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "G"
+   ],
+   "voltage": 220
+  },
+  "ARG": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "I"
+   ],
+   "voltage": 220
+  },
+  "ARM": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "ATG": {
+   "drive": "left",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 230
+  },
+  "AUS": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "I"
+   ],
+   "voltage": 230
+  },
+  "AUT": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "AZE": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "BDI": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "BEL": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 230
+  },
+  "BEN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "BFA": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "BGD": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "G",
+    "K"
+   ],
+   "voltage": 220
+  },
+  "BGR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "BHR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 230
+  },
+  "BHS": {
+   "drive": "left",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "BIH": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "BLR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "BLZ": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B",
+    "G"
+   ],
+   "voltage": 110
+  },
+  "BOL": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "C"
+   ],
+   "voltage": 115
+  },
+  "BRA": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "N"
+   ],
+   "voltage": 127
+  },
+  "BRB": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 115
+  },
+  "BRN": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 240
+  },
+  "BTN": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "F",
+    "G",
+    "M"
+   ],
+   "voltage": 230
+  },
+  "BWA": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "G",
+    "M"
+   ],
+   "voltage": 230
+  },
+  "CAF": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "CAN": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "CHE": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "J"
+   ],
+   "voltage": 230
+  },
+  "CHL": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "L"
+   ],
+   "voltage": 220
+  },
+  "CHN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "C",
+    "I"
+   ],
+   "voltage": 220
+  },
+  "CIV": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 230
+  },
+  "CMR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "COD": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "COG": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 230
+  },
+  "COL": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 110
+  },
+  "COM": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "CPV": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "CRI": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "CUB": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 110
+  },
+  "CYN": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 230
+  },
+  "CYP": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 240
+  },
+  "CZE": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 230
+  },
+  "DEU": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "DJI": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "DMA": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "DNK": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "E",
+    "F",
+    "K"
+   ],
+   "voltage": 230
+  },
+  "DOM": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 110
+  },
+  "DZA": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "ECU": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "EGY": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "ERI": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "L"
+   ],
+   "voltage": 230
+  },
+  "ESP": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "EST": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "ETH": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "E",
+    "F",
+    "L"
+   ],
+   "voltage": 220
+  },
+  "FIN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "FJI": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "I"
+   ],
+   "voltage": 240
+  },
+  "FRA": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 230
+  },
+  "FSM": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "GAB": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C"
+   ],
+   "voltage": 220
+  },
+  "GBR": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 230
+  },
+  "GEO": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "GHA": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "GIN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "F",
+    "K"
+   ],
+   "voltage": 220
+  },
+  "GMB": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 230
+  },
+  "GNB": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C"
+   ],
+   "voltage": 220
+  },
+  "GNQ": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "GRC": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "GRD": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 230
+  },
+  "GTM": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "GUY": {
+   "drive": "left",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B",
+    "D",
+    "G"
+   ],
+   "voltage": 240
+  },
+  "HND": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 110
+  },
+  "HRV": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "HTI": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 110
+  },
+  "HUN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "IDN": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "IND": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "M"
+   ],
+   "voltage": 230
+  },
+  "IRL": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 230
+  },
+  "IRN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "IRQ": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "ISL": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "ISR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "H",
+    "M"
+   ],
+   "voltage": 230
+  },
+  "ITA": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "F",
+    "L"
+   ],
+   "voltage": 230
+  },
+  "JAM": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 110
+  },
+  "JOR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "B",
+    "C",
+    "D",
+    "F",
+    "G",
+    "J"
+   ],
+   "voltage": 230
+  },
+  "JPN": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 100
+  },
+  "KAZ": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "KEN": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 240
+  },
+  "KGZ": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "KHM": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "C",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "KIR": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "I"
+   ],
+   "voltage": 240
+  },
+  "KNA": {
+   "drive": "left",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B",
+    "D",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "KOR": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "KWT": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "G"
+   ],
+   "voltage": 240
+  },
+  "LAO": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "LBN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "G"
+   ],
+   "voltage": 220
+  },
+  "LBR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "F"
+   ],
+   "voltage": 120
+  },
+  "LBY": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "F",
+    "L"
+   ],
+   "voltage": 127
+  },
+  "LCA": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 240
+  },
+  "LIE": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "J"
+   ],
+   "voltage": 230
+  },
+  "LKA": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "G",
+    "M"
+   ],
+   "voltage": 230
+  },
+  "LSO": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "M"
+   ],
+   "voltage": 220
+  },
+  "LTU": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "LUX": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "LVA": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "MAR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 127
+  },
+  "MCO": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "MDA": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "MDG": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "E",
+    "J",
+    "K"
+   ],
+   "voltage": 127
+  },
+  "MDV": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "C",
+    "D",
+    "G",
+    "J",
+    "K",
+    "L"
+   ],
+   "voltage": 230
+  },
+  "MEX": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 127
+  },
+  "MHL": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "MKD": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "MLI": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "MLT": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 230
+  },
+  "MMR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "F",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "MNE": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "MNG": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 220
+  },
+  "MOZ": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "F",
+    "M"
+   ],
+   "voltage": 220
+  },
+  "MRT": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C"
+   ],
+   "voltage": 220
+  },
+  "MUS": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "MWI": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 230
+  },
+  "MYS": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "C",
+    "G",
+    "M"
+   ],
+   "voltage": 240
+  },
+  "NAM": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "M"
+   ],
+   "voltage": 220
+  },
+  "NER": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "NGA": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "NIC": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "NLD": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "NOR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "NPL": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "M"
+   ],
+   "voltage": 230
+  },
+  "NRU": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "I"
+   ],
+   "voltage": 240
+  },
+  "NZL": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "I"
+   ],
+   "voltage": 230
+  },
+  "OMN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "G"
+   ],
+   "voltage": 240
+  },
+  "PAK": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "G",
+    "M"
+   ],
+   "voltage": 230
+  },
+  "PAN": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 110
+  },
+  "PER": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "B",
+    "C"
+   ],
+   "voltage": 220
+  },
+  "PHL": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "B",
+    "C"
+   ],
+   "voltage": 220
+  },
+  "PLW": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "PNG": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "I"
+   ],
+   "voltage": 240
+  },
+  "POL": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 230
+  },
+  "PRK": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "PRT": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "PRY": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C"
+   ],
+   "voltage": 220
+  },
+  "PSE": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "H"
+   ],
+   "voltage": 230
+  },
+  "QAT": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "G"
+   ],
+   "voltage": 240
+  },
+  "ROU": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "RUS": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "RWA": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "J"
+   ],
+   "voltage": 230
+  },
+  "SAU": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 220
+  },
+  "SDN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D"
+   ],
+   "voltage": 230
+  },
+  "SEN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "E",
+    "K"
+   ],
+   "voltage": 230
+  },
+  "SGP": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "G",
+    "M"
+   ],
+   "voltage": 230
+  },
+  "SLB": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G",
+    "I"
+   ],
+   "voltage": 220
+  },
+  "SLE": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "SLV": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 115
+  },
+  "SMR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "F",
+    "L"
+   ],
+   "voltage": 230
+  },
+  "SOM": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C"
+   ],
+   "voltage": 220
+  },
+  "SRB": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "SSD": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D"
+   ],
+   "voltage": 230
+  },
+  "STP": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "SUR": {
+   "drive": "left",
+   "frequency": 60,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 127
+  },
+  "SVK": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 230
+  },
+  "SVN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "SWE": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "SWZ": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "M"
+   ],
+   "voltage": 230
+  },
+  "SYC": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 240
+  },
+  "SYR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "E",
+    "L"
+   ],
+   "voltage": 220
+  },
+  "TCD": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "E",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "TGO": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C"
+   ],
+   "voltage": 220
+  },
+  "THA": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "B",
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "TJK": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "F",
+    "I"
+   ],
+   "voltage": 220
+  },
+  "TKM": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "B",
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "TLS": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "E",
+    "F",
+    "I"
+   ],
+   "voltage": 220
+  },
+  "TON": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "I"
+   ],
+   "voltage": 240
+  },
+  "TTO": {
+   "drive": "left",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 115
+  },
+  "TUN": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "E"
+   ],
+   "voltage": 230
+  },
+  "TUR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "TUV": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "I"
+   ],
+   "voltage": 220
+  },
+  "TWN": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 110
+  },
+  "TZA": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "UGA": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "G"
+   ],
+   "voltage": 240
+  },
+  "UKR": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "URY": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "F",
+    "I",
+    "L"
+   ],
+   "voltage": 230
+  },
+  "USA": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "UZB": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "I"
+   ],
+   "voltage": 220
+  },
+  "VAT": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "F",
+    "L"
+   ],
+   "voltage": 230
+  },
+  "VCT": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "C",
+    "E",
+    "G",
+    "I",
+    "K"
+   ],
+   "voltage": 230
+  },
+  "VEN": {
+   "drive": "right",
+   "frequency": 60,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "B"
+   ],
+   "voltage": 120
+  },
+  "VNM": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "A",
+    "C",
+    "F"
+   ],
+   "voltage": 220
+  },
+  "VUT": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "G",
+    "I"
+   ],
+   "voltage": 220
+  },
+  "WSM": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "I"
+   ],
+   "voltage": 230
+  },
+  "XKX": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "yes",
+   "plugs": [
+    "C",
+    "F"
+   ],
+   "voltage": 230
+  },
+  "YEM": {
+   "drive": "right",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "A",
+    "D",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "ZAF": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "M",
+    "N"
+   ],
+   "voltage": 230
+  },
+  "ZMB": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "partly",
+   "plugs": [
+    "C",
+    "D",
+    "G"
+   ],
+   "voltage": 230
+  },
+  "ZWE": {
+   "drive": "left",
+   "frequency": 50,
+   "plug_fit_de": "adapter",
+   "plugs": [
+    "D",
+    "G"
+   ],
+   "voltage": 220
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-08",
+  "source": "IEC World Plugs (via benjiao/world-plugs); restcountries",
+  "topic": "practical"
+ }
+}
