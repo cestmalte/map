@@ -1,0 +1,4611 @@
+{
+ "countries": {
+  "AFG": {
+   "age65_pct": 2.43,
+   "area_km2": 652230,
+   "capital": "Kabul",
+   "currencies": [
+    {
+     "code": "AFN",
+     "name": "Afghan afghani",
+     "symbol": "؋"
+    }
+   ],
+   "flag": "🇦🇫",
+   "gdp_pc_usd": 416.87,
+   "income": "LIC",
+   "inflation_pct": -6.6,
+   "landlocked": true,
+   "life_expectancy": 66.29,
+   "population": 43844111,
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "unemployment_pct": 13.35,
+   "urban_pct": 25.94
+  },
+  "AGO": {
+   "age65_pct": 2.89,
+   "area_km2": 1246700,
+   "capital": "Luanda",
+   "currencies": [
+    {
+     "code": "AOA",
+     "name": "Angolan kwanza",
+     "symbol": "Kz"
+    }
+   ],
+   "flag": "🇦🇴",
+   "gdp_pc_usd": 3129,
+   "income": "LMC",
+   "inflation_pct": 20.16,
+   "landlocked": false,
+   "life_expectancy": 64.81,
+   "population": 39040039,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 14.11,
+   "urban_pct": 71.46
+  },
+  "ALB": {
+   "age65_pct": 17.62,
+   "area_km2": 28748,
+   "capital": "Tirana",
+   "currencies": [
+    {
+     "code": "ALL",
+     "name": "Albanian lek",
+     "symbol": "L"
+    }
+   ],
+   "flag": "🇦🇱",
+   "gdp_pc_usd": 12998,
+   "income": "UMC",
+   "inflation_pct": 2.15,
+   "landlocked": false,
+   "life_expectancy": 79.78,
+   "population": 2349580,
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "unemployment_pct": 10.93,
+   "urban_pct": 58.87
+  },
+  "AND": {
+   "age65_pct": 16.56,
+   "area_km2": 468,
+   "capital": "Andorra la Vella",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇦🇩",
+   "gdp_pc_usd": 54292,
+   "income": "HIC",
+   "landlocked": true,
+   "life_expectancy": 84.19,
+   "population": 82904,
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "urban_pct": 88.95
+  },
+  "ARE": {
+   "age65_pct": 1.79,
+   "area_km2": 83600,
+   "capital": "Abu Dhabi",
+   "currencies": [
+    {
+     "code": "AED",
+     "name": "United Arab Emirates dirham",
+     "symbol": "د.إ"
+    }
+   ],
+   "flag": "🇦🇪",
+   "gdp_pc_usd": 50274,
+   "income": "HIC",
+   "inflation_pct": 1.25,
+   "landlocked": false,
+   "life_expectancy": 83.07,
+   "population": 11513149,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 2.17,
+   "urban_pct": 85.96
+  },
+  "ARG": {
+   "age65_pct": 12.63,
+   "area_km2": 2780400,
+   "capital": "Buenos Aires",
+   "currencies": [
+    {
+     "code": "ARS",
+     "name": "Argentine peso",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇦🇷",
+   "gdp_pc_usd": 14898,
+   "income": "UMC",
+   "inflation_pct": 219.88,
+   "landlocked": false,
+   "life_expectancy": 77.54,
+   "population": 45851378,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 7.14,
+   "urban_pct": 92.35
+  },
+  "ARM": {
+   "age65_pct": 14.44,
+   "area_km2": 29743,
+   "capital": "Yerevan",
+   "currencies": [
+    {
+     "code": "AMD",
+     "name": "Armenian dram",
+     "symbol": "֏"
+    }
+   ],
+   "flag": "🇦🇲",
+   "gdp_pc_usd": 9474,
+   "income": "UMC",
+   "inflation_pct": 3.31,
+   "landlocked": true,
+   "life_expectancy": 78.32,
+   "population": 3086700,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 12.87,
+   "urban_pct": 65.93
+  },
+  "ATG": {
+   "age65_pct": 12.34,
+   "area_km2": 442,
+   "capital": "Saint John's",
+   "currencies": [
+    {
+     "code": "XCD",
+     "name": "Eastern Caribbean dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇦🇬",
+   "gdp_pc_usd": 24819,
+   "income": "HIC",
+   "inflation_pct": 1.37,
+   "landlocked": false,
+   "life_expectancy": 77.77,
+   "population": 94209,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "urban_pct": 24.33
+  },
+  "AUS": {
+   "age65_pct": 18.09,
+   "area_km2": 7692024,
+   "capital": "Canberra",
+   "currencies": [
+    {
+     "code": "AUD",
+     "name": "Australian dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇦🇺",
+   "gdp_pc_usd": 65130,
+   "income": "HIC",
+   "inflation_pct": 2.87,
+   "landlocked": false,
+   "life_expectancy": 83.05,
+   "population": 27614411,
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "unemployment_pct": 4.09,
+   "urban_pct": 87.72
+  },
+  "AUT": {
+   "age65_pct": 21.09,
+   "area_km2": 83871,
+   "capital": "Vienna",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇦🇹",
+   "gdp_pc_usd": 62930,
+   "income": "HIC",
+   "inflation_pct": 3.53,
+   "landlocked": true,
+   "life_expectancy": 82,
+   "population": 9208163,
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "unemployment_pct": 5.58,
+   "urban_pct": 69.72
+  },
+  "AZE": {
+   "age65_pct": 9.17,
+   "area_km2": 86600,
+   "capital": "Baku",
+   "currencies": [
+    {
+     "code": "AZN",
+     "name": "Azerbaijani manat",
+     "symbol": "₼"
+    }
+   ],
+   "flag": "🇦🇿",
+   "gdp_pc_usd": 7411,
+   "income": "UMC",
+   "inflation_pct": 5.62,
+   "landlocked": true,
+   "life_expectancy": 74.58,
+   "population": 10246996,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 5.46,
+   "urban_pct": 58.64
+  },
+  "BDI": {
+   "age65_pct": 2.55,
+   "area_km2": 27834,
+   "capital": "Gitega",
+   "currencies": [
+    {
+     "code": "BIF",
+     "name": "Burundian franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇧🇮",
+   "gdp_pc_usd": 233.82,
+   "income": "LIC",
+   "inflation_pct": 34.13,
+   "landlocked": true,
+   "life_expectancy": 63.82,
+   "population": 14390003,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 0.92,
+   "urban_pct": 25.69
+  },
+  "BEL": {
+   "age65_pct": 20.96,
+   "area_km2": 30528,
+   "capital": "Brussels",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇧🇪",
+   "gdp_pc_usd": 60750,
+   "income": "HIC",
+   "inflation_pct": 2.47,
+   "landlocked": false,
+   "life_expectancy": 82.3,
+   "population": 11941781,
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "unemployment_pct": 5.91,
+   "urban_pct": 87.67
+  },
+  "BEN": {
+   "age65_pct": 3.15,
+   "area_km2": 112622,
+   "capital": "Porto-Novo",
+   "currencies": [
+    {
+     "code": "XOF",
+     "name": "West African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇧🇯",
+   "gdp_pc_usd": 1658,
+   "income": "LMC",
+   "inflation_pct": 1.1,
+   "landlocked": false,
+   "life_expectancy": 60.96,
+   "population": 14814460,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 1.59,
+   "urban_pct": 53.36
+  },
+  "BFA": {
+   "age65_pct": 2.68,
+   "area_km2": 272967,
+   "capital": "Ouagadougou",
+   "currencies": [
+    {
+     "code": "XOF",
+     "name": "West African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇧🇫",
+   "gdp_pc_usd": 1148,
+   "income": "LIC",
+   "inflation_pct": -0.59,
+   "landlocked": true,
+   "life_expectancy": 61.29,
+   "population": 24074580,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 3.48,
+   "urban_pct": 28.92
+  },
+  "BGD": {
+   "age65_pct": 6.67,
+   "area_km2": 147570,
+   "capital": "Dhaka",
+   "currencies": [
+    {
+     "code": "BDT",
+     "name": "Bangladeshi taka",
+     "symbol": "৳"
+    }
+   ],
+   "flag": "🇧🇩",
+   "gdp_pc_usd": 2597,
+   "income": "LMC",
+   "inflation_pct": 8.77,
+   "landlocked": false,
+   "life_expectancy": 74.93,
+   "population": 175686899,
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "unemployment_pct": 3.78,
+   "urban_pct": 33.24
+  },
+  "BGR": {
+   "age65_pct": 22.24,
+   "area_km2": 110879,
+   "capital": "Sofia",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇧🇬",
+   "gdp_pc_usd": 20328,
+   "income": "HIC",
+   "inflation_pct": 4.58,
+   "landlocked": false,
+   "life_expectancy": 75.76,
+   "population": 6433302,
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "unemployment_pct": 3.54,
+   "urban_pct": 74.17
+  },
+  "BHR": {
+   "age65_pct": 4.02,
+   "area_km2": 765,
+   "capital": "Manama",
+   "currencies": [
+    {
+     "code": "BHD",
+     "name": "Bahraini dinar",
+     "symbol": ".د.ب"
+    }
+   ],
+   "flag": "🇧🇭",
+   "gdp_pc_usd": 30597,
+   "income": "HIC",
+   "inflation_pct": -0.14,
+   "landlocked": false,
+   "life_expectancy": 81.42,
+   "population": 1600366,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 1.1,
+   "urban_pct": 100
+  },
+  "BHS": {
+   "age65_pct": 12.09,
+   "area_km2": 13943,
+   "capital": "Nassau",
+   "currencies": [
+    {
+     "code": "BSD",
+     "name": "Bahamian dollar",
+     "symbol": "$"
+    },
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇧🇸",
+   "gdp_pc_usd": 39455,
+   "income": "HIC",
+   "inflation_pct": 1.11,
+   "landlocked": false,
+   "life_expectancy": 74.71,
+   "population": 403033,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "unemployment_pct": 9.21,
+   "urban_pct": 81.33
+  },
+  "BIH": {
+   "age65_pct": 22.86,
+   "area_km2": 51209,
+   "capital": "Sarajevo",
+   "currencies": [
+    {
+     "code": "BAM",
+     "name": "Bosnia and Herzegovina convertible mark",
+     "symbol": "KM"
+    }
+   ],
+   "flag": "🇧🇦",
+   "gdp_pc_usd": 10382,
+   "income": "UMC",
+   "inflation_pct": 3.98,
+   "landlocked": false,
+   "life_expectancy": 78.04,
+   "population": 3140095,
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "unemployment_pct": 11.04,
+   "urban_pct": 52.69
+  },
+  "BLR": {
+   "age65_pct": 18.28,
+   "area_km2": 207600,
+   "capital": "Minsk",
+   "currencies": [
+    {
+     "code": "BYN",
+     "name": "Belarusian ruble",
+     "symbol": "Br"
+    }
+   ],
+   "flag": "🇧🇾",
+   "gdp_pc_usd": 10279,
+   "income": "UMC",
+   "inflation_pct": 6.6,
+   "landlocked": true,
+   "life_expectancy": 74.37,
+   "population": 9085991,
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "unemployment_pct": 3.38,
+   "urban_pct": 79.49
+  },
+  "BLZ": {
+   "age65_pct": 5.23,
+   "area_km2": 22966,
+   "capital": "Belmopan",
+   "currencies": [
+    {
+     "code": "BZD",
+     "name": "Belize dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇧🇿",
+   "gdp_pc_usd": 7865,
+   "income": "UMC",
+   "inflation_pct": 1.06,
+   "landlocked": false,
+   "life_expectancy": 73.74,
+   "population": 422924,
+   "region": "Americas",
+   "subregion": "Central America",
+   "unemployment_pct": 8.86,
+   "urban_pct": 41.56
+  },
+  "BOL": {
+   "age65_pct": 5.74,
+   "area_km2": 1098581,
+   "capital": "Sucre",
+   "currencies": [
+    {
+     "code": "BOB",
+     "name": "Bolivian boliviano",
+     "symbol": "Bs."
+    }
+   ],
+   "flag": "🇧🇴",
+   "gdp_pc_usd": 5148,
+   "income": "LMC",
+   "inflation_pct": 19.52,
+   "landlocked": true,
+   "life_expectancy": 68.74,
+   "population": 12581843,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 2.97,
+   "urban_pct": 71.56
+  },
+  "BRA": {
+   "age65_pct": 11.48,
+   "area_km2": 8515767,
+   "capital": "Brasília",
+   "currencies": [
+    {
+     "code": "BRL",
+     "name": "Brazilian real",
+     "symbol": "R$"
+    }
+   ],
+   "flag": "🇧🇷",
+   "gdp_pc_usd": 10713,
+   "income": "UMC",
+   "inflation_pct": 5.02,
+   "landlocked": false,
+   "life_expectancy": 76.02,
+   "population": 212812405,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 5.97,
+   "urban_pct": 88.18
+  },
+  "BRB": {
+   "age65_pct": 17.09,
+   "area_km2": 430,
+   "capital": "Bridgetown",
+   "currencies": [
+    {
+     "code": "BBD",
+     "name": "Barbadian dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇧🇧",
+   "gdp_pc_usd": 28365,
+   "income": "HIC",
+   "inflation_pct": 0.85,
+   "landlocked": false,
+   "life_expectancy": 76.33,
+   "population": 282623,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "unemployment_pct": 6.52,
+   "urban_pct": 59.7
+  },
+  "BRN": {
+   "age65_pct": 7.24,
+   "area_km2": 5765,
+   "capital": "Bandar Seri Begawan",
+   "currencies": [
+    {
+     "code": "BND",
+     "name": "Brunei dollar",
+     "symbol": "$"
+    },
+    {
+     "code": "SGD",
+     "name": "Singapore dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇧🇳",
+   "gdp_pc_usd": 32235,
+   "income": "HIC",
+   "inflation_pct": -0.3,
+   "landlocked": false,
+   "life_expectancy": 75.5,
+   "population": 466330,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 5.28,
+   "urban_pct": 75.01
+  },
+  "BTN": {
+   "age65_pct": 6.63,
+   "area_km2": 38394,
+   "capital": "Thimphu",
+   "currencies": [
+    {
+     "code": "BTN",
+     "name": "Bhutanese ngultrum",
+     "symbol": "Nu."
+    },
+    {
+     "code": "INR",
+     "name": "Indian rupee",
+     "symbol": "₹"
+    }
+   ],
+   "flag": "🇧🇹",
+   "gdp_pc_usd": 4493,
+   "income": "LMC",
+   "inflation_pct": 3.56,
+   "landlocked": true,
+   "life_expectancy": 73.26,
+   "population": 796682,
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "unemployment_pct": 3.23,
+   "urban_pct": 43.43
+  },
+  "BWA": {
+   "age65_pct": 4.08,
+   "area_km2": 582000,
+   "capital": "Gaborone",
+   "currencies": [
+    {
+     "code": "BWP",
+     "name": "Botswana pula",
+     "symbol": "P"
+    }
+   ],
+   "flag": "🇧🇼",
+   "gdp_pc_usd": 7778,
+   "income": "UMC",
+   "inflation_pct": 2.66,
+   "landlocked": true,
+   "life_expectancy": 69.29,
+   "population": 2562122,
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "unemployment_pct": 24.48,
+   "urban_pct": 67.96
+  },
+  "CAF": {
+   "age65_pct": 2.2,
+   "area_km2": 622984,
+   "capital": "Bangui",
+   "currencies": [
+    {
+     "code": "XAF",
+     "name": "Central African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇨🇫",
+   "gdp_pc_usd": 556.13,
+   "income": "LIC",
+   "inflation_pct": 1,
+   "landlocked": true,
+   "life_expectancy": 57.67,
+   "population": 5513282,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 6.25,
+   "urban_pct": 44.55
+  },
+  "CAN": {
+   "age65_pct": 20.26,
+   "area_km2": 9984670,
+   "capital": "Ottawa",
+   "currencies": [
+    {
+     "code": "CAD",
+     "name": "Canadian dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇨🇦",
+   "gdp_pc_usd": 55698,
+   "income": "HIC",
+   "inflation_pct": 2.07,
+   "landlocked": false,
+   "life_expectancy": 82.11,
+   "population": 41651653,
+   "region": "Americas",
+   "subregion": "North America",
+   "unemployment_pct": 6.91,
+   "urban_pct": 82.88
+  },
+  "CHE": {
+   "age65_pct": 20.43,
+   "area_km2": 41284,
+   "capital": "Bern",
+   "currencies": [
+    {
+     "code": "CHF",
+     "name": "Swiss franc",
+     "symbol": "Fr."
+    }
+   ],
+   "flag": "🇨🇭",
+   "gdp_pc_usd": 114769,
+   "income": "HIC",
+   "inflation_pct": 0.15,
+   "landlocked": true,
+   "life_expectancy": 84.41,
+   "population": 9092436,
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "unemployment_pct": 4.87,
+   "urban_pct": 85.73
+  },
+  "CHL": {
+   "age65_pct": 14.59,
+   "area_km2": 756102,
+   "capital": "Santiago",
+   "currencies": [
+    {
+     "code": "CLP",
+     "name": "Chilean peso",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇨🇱",
+   "gdp_pc_usd": 17995,
+   "income": "HIC",
+   "inflation_pct": 4.21,
+   "landlocked": false,
+   "life_expectancy": 81.36,
+   "population": 19859921,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 8.97,
+   "urban_pct": 89.18
+  },
+  "CHN": {
+   "age65_pct": 14.91,
+   "area_km2": 9706961,
+   "capital": "Beijing",
+   "currencies": [
+    {
+     "code": "CNY",
+     "name": "Chinese yuan",
+     "symbol": "¥"
+    }
+   ],
+   "flag": "🇨🇳",
+   "gdp_pc_usd": 13862,
+   "income": "UMC",
+   "inflation_pct": 0.06,
+   "landlocked": false,
+   "life_expectancy": 78.02,
+   "population": 1406585000,
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "unemployment_pct": 4.62,
+   "urban_pct": 66.34
+  },
+  "CIV": {
+   "age65_pct": 2.65,
+   "area_km2": 322463,
+   "capital": "Yamoussoukro",
+   "currencies": [
+    {
+     "code": "XOF",
+     "name": "West African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇨🇮",
+   "gdp_pc_usd": 3050,
+   "income": "LMC",
+   "inflation_pct": 0.13,
+   "landlocked": false,
+   "life_expectancy": 62.11,
+   "population": 32711547,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 2.32,
+   "urban_pct": 54.55
+  },
+  "CMR": {
+   "age65_pct": 2.82,
+   "area_km2": 475442,
+   "capital": "Yaoundé",
+   "currencies": [
+    {
+     "code": "XAF",
+     "name": "Central African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇨🇲",
+   "gdp_pc_usd": 1972,
+   "income": "LMC",
+   "inflation_pct": 3.4,
+   "landlocked": false,
+   "life_expectancy": 63.97,
+   "population": 29879337,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 3.6,
+   "urban_pct": 55.67
+  },
+  "COD": {
+   "age65_pct": 3.08,
+   "area_km2": 2344858,
+   "capital": "Kinshasa",
+   "currencies": [
+    {
+     "code": "CDF",
+     "name": "Congolese franc",
+     "symbol": "FC"
+    }
+   ],
+   "flag": "🇨🇩",
+   "gdp_pc_usd": 806.78,
+   "income": "LIC",
+   "inflation_pct": 2.89,
+   "landlocked": false,
+   "life_expectancy": 62.07,
+   "population": 112832473,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 4.43,
+   "urban_pct": 45.11
+  },
+  "COG": {
+   "age65_pct": 3.06,
+   "area_km2": 342000,
+   "capital": "Brazzaville",
+   "currencies": [
+    {
+     "code": "XAF",
+     "name": "Central African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇨🇬",
+   "gdp_pc_usd": 2515,
+   "income": "LMC",
+   "inflation_pct": 2.4,
+   "landlocked": false,
+   "life_expectancy": 66,
+   "population": 6484437,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 19.88,
+   "urban_pct": 64.12
+  },
+  "COL": {
+   "age65_pct": 10.2,
+   "area_km2": 1141748,
+   "capital": "Bogotá",
+   "currencies": [
+    {
+     "code": "COP",
+     "name": "Colombian peso",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇨🇴",
+   "gdp_pc_usd": 8562,
+   "income": "UMC",
+   "inflation_pct": 5.14,
+   "landlocked": false,
+   "life_expectancy": 77.91,
+   "population": 53425635,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 8.29,
+   "urban_pct": 78.78
+  },
+  "COM": {
+   "age65_pct": 4.45,
+   "area_km2": 1862,
+   "capital": "Moroni",
+   "currencies": [
+    {
+     "code": "KMF",
+     "name": "Comorian franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇰🇲",
+   "gdp_pc_usd": 2056,
+   "income": "LMC",
+   "inflation_pct": 3.25,
+   "landlocked": false,
+   "life_expectancy": 67.02,
+   "population": 882847,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 3.82,
+   "urban_pct": 33.94
+  },
+  "CPV": {
+   "age65_pct": 7.15,
+   "area_km2": 4033,
+   "capital": "Praia",
+   "currencies": [
+    {
+     "code": "CVE",
+     "name": "Cape Verdean escudo",
+     "symbol": "Esc"
+    }
+   ],
+   "flag": "🇨🇻",
+   "gdp_pc_usd": 5796,
+   "income": "UMC",
+   "inflation_pct": 2.34,
+   "landlocked": false,
+   "life_expectancy": 76.22,
+   "population": 527326,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 11.94,
+   "urban_pct": 77.63
+  },
+  "CRI": {
+   "age65_pct": 12.75,
+   "area_km2": 51100,
+   "capital": "San José",
+   "currencies": [
+    {
+     "code": "CRC",
+     "name": "Costa Rican colón",
+     "symbol": "₡"
+    }
+   ],
+   "flag": "🇨🇷",
+   "gdp_pc_usd": 19970,
+   "income": "HIC",
+   "inflation_pct": -0.07,
+   "landlocked": false,
+   "life_expectancy": 81,
+   "population": 5152950,
+   "region": "Americas",
+   "subregion": "Central America",
+   "unemployment_pct": 6.84,
+   "urban_pct": 79.73
+  },
+  "CUB": {
+   "age65_pct": 17.04,
+   "area_km2": 109884,
+   "capital": "Havana",
+   "currencies": [
+    {
+     "code": "CUP",
+     "name": "Cuban peso",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇨🇺",
+   "gdp_pc_usd": 9605,
+   "income": "UMC",
+   "landlocked": false,
+   "life_expectancy": 78.26,
+   "population": 10937203,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "unemployment_pct": 1.75,
+   "urban_pct": 77.23
+  },
+  "CYN": {
+   "capital": "North Nicosia",
+   "currencies": [
+    {
+     "code": "TRY",
+     "name": "Turkish lira",
+     "symbol": "₺"
+    }
+   ],
+   "gdp_pc_usd": 16000,
+   "landlocked": false,
+   "population": 390000,
+   "region": "Europe",
+   "subregion": "Southern Europe"
+  },
+  "CYP": {
+   "age65_pct": 14.93,
+   "area_km2": 9251,
+   "capital": "Nicosia",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇨🇾",
+   "gdp_pc_usd": 41783,
+   "income": "HIC",
+   "inflation_pct": 0.13,
+   "landlocked": false,
+   "life_expectancy": 81.82,
+   "population": 1370754,
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "unemployment_pct": 4.92,
+   "urban_pct": 66.7
+  },
+  "CZE": {
+   "age65_pct": 21.18,
+   "area_km2": 78865,
+   "capital": "Prague",
+   "currencies": [
+    {
+     "code": "CZK",
+     "name": "Czech koruna",
+     "symbol": "Kč"
+    }
+   ],
+   "flag": "🇨🇿",
+   "gdp_pc_usd": 35917,
+   "income": "HIC",
+   "inflation_pct": 2.46,
+   "landlocked": true,
+   "life_expectancy": 79.98,
+   "population": 10886878,
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "unemployment_pct": 2.83,
+   "urban_pct": 72.88
+  },
+  "DEU": {
+   "age65_pct": 23.7,
+   "area_km2": 357114,
+   "capital": "Berlin",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇩🇪",
+   "gdp_pc_usd": 60496,
+   "income": "HIC",
+   "inflation_pct": 2.17,
+   "landlocked": false,
+   "life_expectancy": 80.79,
+   "population": 83491249,
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "unemployment_pct": 3.71,
+   "urban_pct": 82.14
+  },
+  "DJI": {
+   "age65_pct": 4.97,
+   "area_km2": 23200,
+   "capital": "Djibouti",
+   "currencies": [
+    {
+     "code": "DJF",
+     "name": "Djiboutian franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇩🇯",
+   "gdp_pc_usd": 3906,
+   "income": "LMC",
+   "inflation_pct": -0.31,
+   "landlocked": false,
+   "life_expectancy": 66.2,
+   "population": 1184076,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 26.02,
+   "urban_pct": 72.98
+  },
+  "DMA": {
+   "age65_pct": 13.2,
+   "area_km2": 751,
+   "capital": "Roseau",
+   "currencies": [
+    {
+     "code": "XCD",
+     "name": "Eastern Caribbean dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇩🇲",
+   "gdp_pc_usd": 10989,
+   "income": "UMC",
+   "inflation_pct": 2.53,
+   "landlocked": false,
+   "life_expectancy": 71.29,
+   "population": 65871,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "urban_pct": 73.99
+  },
+  "DNK": {
+   "age65_pct": 21.12,
+   "area_km2": 43094,
+   "capital": "Copenhagen",
+   "currencies": [
+    {
+     "code": "DKK",
+     "name": "Danish krone",
+     "symbol": "kr"
+    }
+   ],
+   "flag": "🇩🇰",
+   "gdp_pc_usd": 76970,
+   "income": "HIC",
+   "inflation_pct": 1.89,
+   "landlocked": false,
+   "life_expectancy": 82.25,
+   "population": 6009169,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 5.53,
+   "urban_pct": 88.85
+  },
+  "DOM": {
+   "age65_pct": 8.19,
+   "area_km2": 48671,
+   "capital": "Santo Domingo",
+   "currencies": [
+    {
+     "code": "DOP",
+     "name": "Dominican peso",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇩🇴",
+   "gdp_pc_usd": 11059,
+   "income": "UMC",
+   "inflation_pct": 3.87,
+   "landlocked": false,
+   "life_expectancy": 73.87,
+   "population": 11520487,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "unemployment_pct": 5.09,
+   "urban_pct": 72.52
+  },
+  "DZA": {
+   "age65_pct": 6.81,
+   "area_km2": 2381741,
+   "capital": "Algiers",
+   "currencies": [
+    {
+     "code": "DZD",
+     "name": "Algerian dinar",
+     "symbol": "د.ج"
+    }
+   ],
+   "flag": "🇩🇿",
+   "gdp_pc_usd": 6051,
+   "income": "UMC",
+   "inflation_pct": 1.42,
+   "landlocked": false,
+   "life_expectancy": 76.47,
+   "population": 47435312,
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "unemployment_pct": 11.63,
+   "urban_pct": 75.82
+  },
+  "ECU": {
+   "age65_pct": 8.6,
+   "area_km2": 276841,
+   "capital": "Quito",
+   "currencies": [
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇪🇨",
+   "gdp_pc_usd": 7125,
+   "income": "UMC",
+   "inflation_pct": 0.71,
+   "landlocked": false,
+   "life_expectancy": 77.58,
+   "population": 18289896,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 3.31,
+   "urban_pct": 63.39
+  },
+  "EGY": {
+   "age65_pct": 5.27,
+   "area_km2": 1002450,
+   "capital": "Cairo",
+   "currencies": [
+    {
+     "code": "EGP",
+     "name": "Egyptian pound",
+     "symbol": "£"
+    }
+   ],
+   "flag": "🇪🇬",
+   "gdp_pc_usd": 3086,
+   "income": "LMC",
+   "inflation_pct": 14.07,
+   "landlocked": false,
+   "life_expectancy": 71.81,
+   "population": 118365995,
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "unemployment_pct": 6.78,
+   "urban_pct": 42.9
+  },
+  "ERI": {
+   "age65_pct": 4.26,
+   "area_km2": 117600,
+   "capital": "Asmara",
+   "currencies": [
+    {
+     "code": "ERN",
+     "name": "Eritrean nakfa",
+     "symbol": "Nfk"
+    }
+   ],
+   "flag": "🇪🇷",
+   "gdp_pc_usd": 688.68,
+   "income": "LIC",
+   "landlocked": false,
+   "life_expectancy": 68.89,
+   "population": 3607003,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 5.98,
+   "urban_pct": 34.54
+  },
+  "ESP": {
+   "age65_pct": 21.64,
+   "area_km2": 505992,
+   "capital": "Madrid",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇪🇸",
+   "gdp_pc_usd": 38627,
+   "income": "HIC",
+   "inflation_pct": 2.67,
+   "landlocked": false,
+   "life_expectancy": 83.89,
+   "population": 49355143,
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "unemployment_pct": 10.38,
+   "urban_pct": 80.51
+  },
+  "EST": {
+   "age65_pct": 21.8,
+   "area_km2": 45227,
+   "capital": "Tallinn",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇪🇪",
+   "gdp_pc_usd": 34418,
+   "income": "HIC",
+   "inflation_pct": 4.83,
+   "landlocked": false,
+   "life_expectancy": 79.3,
+   "population": 1366475,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 8.31,
+   "urban_pct": 70.72
+  },
+  "ETH": {
+   "age65_pct": 3.3,
+   "area_km2": 1104300,
+   "capital": "Addis Ababa",
+   "currencies": [
+    {
+     "code": "ETB",
+     "name": "Ethiopian birr",
+     "symbol": "Br"
+    }
+   ],
+   "flag": "🇪🇹",
+   "gdp_pc_usd": 932.73,
+   "income": "LIC",
+   "inflation_pct": 13.23,
+   "landlocked": true,
+   "life_expectancy": 67.6,
+   "population": 135472051,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 3.32,
+   "urban_pct": 24.11
+  },
+  "FIN": {
+   "age65_pct": 24.2,
+   "area_km2": 338424,
+   "capital": "Helsinki",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇫🇮",
+   "gdp_pc_usd": 56149,
+   "income": "HIC",
+   "inflation_pct": 0.33,
+   "landlocked": false,
+   "life_expectancy": 82.34,
+   "population": 5646436,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 9.46,
+   "urban_pct": 74.52
+  },
+  "FJI": {
+   "age65_pct": 6.63,
+   "area_km2": 18272,
+   "capital": "Suva",
+   "currencies": [
+    {
+     "code": "FJD",
+     "name": "Fijian dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇫🇯",
+   "gdp_pc_usd": 6642,
+   "income": "UMC",
+   "inflation_pct": -1.38,
+   "landlocked": false,
+   "life_expectancy": 67.46,
+   "population": 933154,
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "unemployment_pct": 5.35,
+   "urban_pct": 59.54
+  },
+  "FRA": {
+   "age65_pct": 22.54,
+   "area_km2": 551695,
+   "capital": "Paris",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇫🇷",
+   "gdp_pc_usd": 48986,
+   "income": "HIC",
+   "inflation_pct": 0.94,
+   "landlocked": false,
+   "life_expectancy": 82.98,
+   "population": 68720337,
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "unemployment_pct": 7.54,
+   "urban_pct": 78.84
+  },
+  "FSM": {
+   "age65_pct": 6.18,
+   "area_km2": 702,
+   "capital": "Palikir",
+   "flag": "🇫🇲",
+   "gdp_pc_usd": 4414,
+   "income": "UMC",
+   "inflation_pct": 5.41,
+   "landlocked": false,
+   "life_expectancy": 67.36,
+   "population": 113683,
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "urban_pct": 22.48
+  },
+  "GAB": {
+   "age65_pct": 4.13,
+   "area_km2": 267668,
+   "capital": "Libreville",
+   "currencies": [
+    {
+     "code": "XAF",
+     "name": "Central African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇬🇦",
+   "gdp_pc_usd": 8263,
+   "income": "UMC",
+   "inflation_pct": 1.77,
+   "landlocked": false,
+   "life_expectancy": 68.51,
+   "population": 2593130,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 20.15,
+   "urban_pct": 92.09
+  },
+  "GBR": {
+   "age65_pct": 19.7,
+   "area_km2": 242900,
+   "capital": "London",
+   "currencies": [
+    {
+     "code": "GBP",
+     "name": "British pound",
+     "symbol": "£"
+    }
+   ],
+   "flag": "🇬🇧",
+   "gdp_pc_usd": 57602,
+   "income": "HIC",
+   "inflation_pct": 3.88,
+   "landlocked": false,
+   "life_expectancy": 81.39,
+   "population": 69487000,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 4.75,
+   "urban_pct": 83.32
+  },
+  "GEO": {
+   "age65_pct": 15.99,
+   "area_km2": 69700,
+   "capital": "Tbilisi",
+   "currencies": [
+    {
+     "code": "GEL",
+     "name": "lari",
+     "symbol": "₾"
+    }
+   ],
+   "flag": "🇬🇪",
+   "gdp_pc_usd": 9692,
+   "income": "UMC",
+   "inflation_pct": 3.87,
+   "landlocked": false,
+   "life_expectancy": 74.66,
+   "population": 3935766,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 12.1,
+   "urban_pct": 61.18
+  },
+  "GHA": {
+   "age65_pct": 3.79,
+   "area_km2": 238533,
+   "capital": "Accra",
+   "currencies": [
+    {
+     "code": "GHS",
+     "name": "Ghanaian cedi",
+     "symbol": "₵"
+    }
+   ],
+   "flag": "🇬🇭",
+   "gdp_pc_usd": 3257,
+   "income": "LMC",
+   "inflation_pct": 14.2,
+   "landlocked": false,
+   "life_expectancy": 65.69,
+   "population": 35064272,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 2.98,
+   "urban_pct": 58.92
+  },
+  "GIN": {
+   "age65_pct": 3.47,
+   "area_km2": 245857,
+   "capital": "Conakry",
+   "currencies": [
+    {
+     "code": "GNF",
+     "name": "Guinean franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇬🇳",
+   "gdp_pc_usd": 1877,
+   "income": "LMC",
+   "inflation_pct": 3.57,
+   "landlocked": false,
+   "life_expectancy": 60.9,
+   "population": 15099727,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 5.16,
+   "urban_pct": 38.52
+  },
+  "GMB": {
+   "age65_pct": 3.18,
+   "area_km2": 10689,
+   "capital": "Banjul",
+   "currencies": [
+    {
+     "code": "GMD",
+     "name": "dalasi",
+     "symbol": "D"
+    }
+   ],
+   "flag": "🇬🇲",
+   "gdp_pc_usd": 919.06,
+   "income": "LIC",
+   "inflation_pct": 11.56,
+   "landlocked": false,
+   "life_expectancy": 66.06,
+   "population": 2822093,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 6.52,
+   "urban_pct": 64.99
+  },
+  "GNB": {
+   "age65_pct": 3.24,
+   "area_km2": 36125,
+   "capital": "Bissau",
+   "currencies": [
+    {
+     "code": "XOF",
+     "name": "West African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇬🇼",
+   "gdp_pc_usd": 1124,
+   "income": "LIC",
+   "inflation_pct": 0.87,
+   "landlocked": false,
+   "life_expectancy": 64.25,
+   "population": 2249515,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 2.67,
+   "urban_pct": 46.65
+  },
+  "GNQ": {
+   "age65_pct": 3.76,
+   "area_km2": 28051,
+   "capital": "Ciudad de la Paz",
+   "currencies": [
+    {
+     "code": "XAF",
+     "name": "Central African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇬🇶",
+   "gdp_pc_usd": 6615,
+   "income": "UMC",
+   "inflation_pct": 2.92,
+   "landlocked": false,
+   "life_expectancy": 63.91,
+   "population": 1938431,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 8.34,
+   "urban_pct": 71.58
+  },
+  "GRC": {
+   "age65_pct": 24.4,
+   "area_km2": 131990,
+   "capital": "Athens",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇬🇷",
+   "gdp_pc_usd": 26948,
+   "income": "HIC",
+   "inflation_pct": 2.48,
+   "landlocked": false,
+   "life_expectancy": 81.84,
+   "population": 10413962,
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "unemployment_pct": 8.54,
+   "urban_pct": 79.22
+  },
+  "GRD": {
+   "age65_pct": 12.63,
+   "area_km2": 344,
+   "capital": "St. George's",
+   "currencies": [
+    {
+     "code": "XCD",
+     "name": "Eastern Caribbean dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇬🇩",
+   "gdp_pc_usd": 12107,
+   "income": "UMC",
+   "inflation_pct": 0.61,
+   "landlocked": false,
+   "life_expectancy": 75.37,
+   "population": 117303,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "urban_pct": 36.67
+  },
+  "GTM": {
+   "age65_pct": 4.96,
+   "area_km2": 108889,
+   "capital": "Guatemala City",
+   "currencies": [
+    {
+     "code": "GTQ",
+     "name": "Guatemalan quetzal",
+     "symbol": "Q"
+    }
+   ],
+   "flag": "🇬🇹",
+   "gdp_pc_usd": 6598,
+   "income": "UMC",
+   "inflation_pct": 1.49,
+   "landlocked": false,
+   "life_expectancy": 72.75,
+   "population": 18687881,
+   "region": "Americas",
+   "subregion": "Central America",
+   "unemployment_pct": 2.6,
+   "urban_pct": 56.3
+  },
+  "GUY": {
+   "age65_pct": 6.98,
+   "area_km2": 214969,
+   "capital": "Georgetown",
+   "currencies": [
+    {
+     "code": "GYD",
+     "name": "Guyanese dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇬🇾",
+   "gdp_pc_usd": 32414,
+   "income": "HIC",
+   "inflation_pct": 3.33,
+   "landlocked": false,
+   "life_expectancy": 70.32,
+   "population": 835986,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 11.96,
+   "urban_pct": 26.49
+  },
+  "HND": {
+   "age65_pct": 4.54,
+   "area_km2": 112492,
+   "capital": "Tegucigalpa",
+   "currencies": [
+    {
+     "code": "HNL",
+     "name": "Honduran lempira",
+     "symbol": "L"
+    }
+   ],
+   "flag": "🇭🇳",
+   "gdp_pc_usd": 3598,
+   "income": "LMC",
+   "inflation_pct": 4.6,
+   "landlocked": false,
+   "life_expectancy": 73.04,
+   "population": 11005850,
+   "region": "Americas",
+   "subregion": "Central America",
+   "unemployment_pct": 4.92,
+   "urban_pct": 59.25
+  },
+  "HRV": {
+   "age65_pct": 23.61,
+   "area_km2": 56594,
+   "capital": "Zagreb",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇭🇷",
+   "gdp_pc_usd": 27104,
+   "income": "HIC",
+   "inflation_pct": 3.69,
+   "landlocked": false,
+   "life_expectancy": 78.93,
+   "population": 3876200,
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "unemployment_pct": 5,
+   "urban_pct": 57.81
+  },
+  "HTI": {
+   "age65_pct": 4.79,
+   "area_km2": 27750,
+   "capital": "Port-au-Prince",
+   "currencies": [
+    {
+     "code": "HTG",
+     "name": "Haitian gourde",
+     "symbol": "G"
+    }
+   ],
+   "flag": "🇭🇹",
+   "gdp_pc_usd": 2694,
+   "income": "LMC",
+   "inflation_pct": 28.64,
+   "landlocked": false,
+   "life_expectancy": 65.12,
+   "population": 11906095,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "unemployment_pct": 14.94,
+   "urban_pct": 55.61
+  },
+  "HUN": {
+   "age65_pct": 21.16,
+   "area_km2": 93028,
+   "capital": "Budapest",
+   "currencies": [
+    {
+     "code": "HUF",
+     "name": "Hungarian forint",
+     "symbol": "Ft"
+    }
+   ],
+   "flag": "🇭🇺",
+   "gdp_pc_usd": 25907,
+   "income": "HIC",
+   "inflation_pct": 4.41,
+   "landlocked": true,
+   "life_expectancy": 76.72,
+   "population": 9514251,
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "unemployment_pct": 4.52,
+   "urban_pct": 70.69
+  },
+  "IDN": {
+   "age65_pct": 7.54,
+   "area_km2": 1904569,
+   "capital": "Jakarta",
+   "currencies": [
+    {
+     "code": "IDR",
+     "name": "Indonesian rupiah",
+     "symbol": "Rp"
+    }
+   ],
+   "flag": "🇮🇩",
+   "gdp_pc_usd": 5060,
+   "income": "UMC",
+   "inflation_pct": 1.91,
+   "landlocked": false,
+   "life_expectancy": 71.29,
+   "population": 285721236,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 3.24,
+   "urban_pct": 59.39
+  },
+  "IND": {
+   "age65_pct": 7.38,
+   "area_km2": 3287590,
+   "capital": "New Delhi",
+   "currencies": [
+    {
+     "code": "INR",
+     "name": "Indian rupee",
+     "symbol": "₹"
+    }
+   ],
+   "flag": "🇮🇳",
+   "gdp_pc_usd": 2702,
+   "income": "LMC",
+   "inflation_pct": 2.4,
+   "landlocked": false,
+   "life_expectancy": 72.23,
+   "population": 1463865525,
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "unemployment_pct": 4.22,
+   "urban_pct": 35.69
+  },
+  "IRL": {
+   "age65_pct": 16.21,
+   "area_km2": 70273,
+   "capital": "Dublin",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇮🇪",
+   "gdp_pc_usd": 131592,
+   "income": "HIC",
+   "inflation_pct": 2.21,
+   "landlocked": false,
+   "life_expectancy": 83.01,
+   "population": 5484367,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 4.63,
+   "urban_pct": 64.59
+  },
+  "IRN": {
+   "age65_pct": 8.58,
+   "area_km2": 1648195,
+   "capital": "Tehran",
+   "currencies": [
+    {
+     "code": "IRR",
+     "name": "Iranian rial",
+     "symbol": "﷼"
+    }
+   ],
+   "flag": "🇮🇷",
+   "gdp_pc_usd": 3924,
+   "income": "UMC",
+   "inflation_pct": 42.17,
+   "landlocked": false,
+   "life_expectancy": 77.85,
+   "population": 92417681,
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "unemployment_pct": 8.3,
+   "urban_pct": 77.38
+  },
+  "IRQ": {
+   "age65_pct": 3.45,
+   "area_km2": 438317,
+   "capital": "Baghdad",
+   "currencies": [
+    {
+     "code": "IQD",
+     "name": "Iraqi dinar",
+     "symbol": "ع.د"
+    }
+   ],
+   "flag": "🇮🇶",
+   "gdp_pc_usd": 5410,
+   "income": "UMC",
+   "inflation_pct": 0.3,
+   "landlocked": false,
+   "life_expectancy": 72.42,
+   "population": 47020774,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 15.48,
+   "urban_pct": 69.94
+  },
+  "ISL": {
+   "age65_pct": 15.98,
+   "area_km2": 103000,
+   "capital": "Reykjavik",
+   "currencies": [
+    {
+     "code": "ISK",
+     "name": "Icelandic króna",
+     "symbol": "kr"
+    }
+   ],
+   "flag": "🇮🇸",
+   "gdp_pc_usd": 98323,
+   "income": "HIC",
+   "inflation_pct": 4.09,
+   "landlocked": false,
+   "life_expectancy": 82.81,
+   "population": 392404,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 3.63,
+   "urban_pct": 94.22
+  },
+  "ISR": {
+   "age65_pct": 12.69,
+   "area_km2": 20770,
+   "capital": "Jerusalem",
+   "currencies": [
+    {
+     "code": "ILS",
+     "name": "Israeli new shekel",
+     "symbol": "₪"
+    }
+   ],
+   "flag": "🇮🇱",
+   "gdp_pc_usd": 60337,
+   "income": "HIC",
+   "inflation_pct": 3.04,
+   "landlocked": false,
+   "life_expectancy": 83.2,
+   "population": 10122800,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 3.49,
+   "urban_pct": 91.58
+  },
+  "ITA": {
+   "age65_pct": 25.1,
+   "area_km2": 301336,
+   "capital": "Rome",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇮🇹",
+   "gdp_pc_usd": 43309,
+   "income": "HIC",
+   "inflation_pct": 1.53,
+   "landlocked": false,
+   "life_expectancy": 83.95,
+   "population": 58915656,
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "unemployment_pct": 6.39,
+   "urban_pct": 69.68
+  },
+  "JAM": {
+   "age65_pct": 8.58,
+   "area_km2": 10991,
+   "capital": "Kingston",
+   "currencies": [
+    {
+     "code": "JMD",
+     "name": "Jamaican dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇯🇲",
+   "gdp_pc_usd": 8003,
+   "income": "UMC",
+   "inflation_pct": 4,
+   "landlocked": false,
+   "life_expectancy": 71.61,
+   "population": 2837077,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "unemployment_pct": 3.29,
+   "urban_pct": 59.43
+  },
+  "JOR": {
+   "age65_pct": 4.75,
+   "area_km2": 89342,
+   "capital": "Amman",
+   "currencies": [
+    {
+     "code": "JOD",
+     "name": "Jordanian dinar",
+     "symbol": "د.ا"
+    }
+   ],
+   "flag": "🇯🇴",
+   "gdp_pc_usd": 5348,
+   "income": "UMC",
+   "inflation_pct": 1.77,
+   "landlocked": false,
+   "life_expectancy": 77.98,
+   "population": 11520684,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 16.54,
+   "urban_pct": 93.21
+  },
+  "JPN": {
+   "age65_pct": 29.99,
+   "area_km2": 377930,
+   "capital": "Tokyo",
+   "currencies": [
+    {
+     "code": "JPY",
+     "name": "Japanese yen",
+     "symbol": "¥"
+    }
+   ],
+   "flag": "🇯🇵",
+   "gdp_pc_usd": 35951,
+   "income": "HIC",
+   "inflation_pct": 3.17,
+   "landlocked": false,
+   "life_expectancy": 84.04,
+   "population": 123366734,
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "unemployment_pct": 2.45,
+   "urban_pct": 92.3
+  },
+  "KAZ": {
+   "age65_pct": 9,
+   "area_km2": 2724900,
+   "capital": "Astana",
+   "currencies": [
+    {
+     "code": "KZT",
+     "name": "Kazakhstani tenge",
+     "symbol": "₸"
+    }
+   ],
+   "flag": "🇰🇿",
+   "gdp_pc_usd": 14692,
+   "income": "UMC",
+   "inflation_pct": 11.38,
+   "landlocked": true,
+   "life_expectancy": 74.53,
+   "population": 20843754,
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "unemployment_pct": 4.77,
+   "urban_pct": 62.39
+  },
+  "KEN": {
+   "age65_pct": 3.02,
+   "area_km2": 580367,
+   "capital": "Nairobi",
+   "currencies": [
+    {
+     "code": "KES",
+     "name": "Kenyan shilling",
+     "symbol": "Sh"
+    }
+   ],
+   "flag": "🇰🇪",
+   "gdp_pc_usd": 2363,
+   "income": "LMC",
+   "inflation_pct": 4.07,
+   "landlocked": false,
+   "life_expectancy": 63.83,
+   "population": 57532493,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 5.45,
+   "urban_pct": 32.21
+  },
+  "KGZ": {
+   "age65_pct": 5.97,
+   "area_km2": 199951,
+   "capital": "Bishkek",
+   "currencies": [
+    {
+     "code": "KGS",
+     "name": "Kyrgyzstani som",
+     "symbol": "с"
+    }
+   ],
+   "flag": "🇰🇬",
+   "gdp_pc_usd": 3081,
+   "income": "LMC",
+   "inflation_pct": 8.21,
+   "landlocked": true,
+   "life_expectancy": 72.4,
+   "population": 7343064,
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "unemployment_pct": 3.53,
+   "urban_pct": 34.75
+  },
+  "KHM": {
+   "age65_pct": 6.38,
+   "area_km2": 181035,
+   "capital": "Phnom Penh",
+   "currencies": [
+    {
+     "code": "KHR",
+     "name": "Cambodian riel",
+     "symbol": "៛"
+    },
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇰🇭",
+   "gdp_pc_usd": 2872,
+   "income": "LMC",
+   "inflation_pct": 2.35,
+   "landlocked": false,
+   "life_expectancy": 70.82,
+   "population": 17847982,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 0.26,
+   "urban_pct": 41.11
+  },
+  "KIR": {
+   "age65_pct": 4.38,
+   "area_km2": 811,
+   "capital": "South Tarawa",
+   "currencies": [
+    {
+     "code": "AUD",
+     "name": "Australian dollar",
+     "symbol": "$"
+    },
+    {
+     "code": "KID",
+     "name": "Kiribati dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇰🇮",
+   "gdp_pc_usd": 2559,
+   "income": "LMC",
+   "inflation_pct": 6.51,
+   "landlocked": false,
+   "life_expectancy": 66.6,
+   "population": 136488,
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "urban_pct": 63.39
+  },
+  "KNA": {
+   "age65_pct": 11.72,
+   "area_km2": 261,
+   "capital": "Basseterre",
+   "currencies": [
+    {
+     "code": "XCD",
+     "name": "Eastern Caribbean dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇰🇳",
+   "gdp_pc_usd": 25223,
+   "income": "HIC",
+   "inflation_pct": 3.56,
+   "landlocked": false,
+   "life_expectancy": 72.28,
+   "population": 46922,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "urban_pct": 31.9
+  },
+  "KOR": {
+   "age65_pct": 20.33,
+   "area_km2": 100210,
+   "capital": "Seoul",
+   "currencies": [
+    {
+     "code": "KRW",
+     "name": "South Korean won",
+     "symbol": "₩"
+    }
+   ],
+   "flag": "🇰🇷",
+   "gdp_pc_usd": 36227,
+   "income": "HIC",
+   "inflation_pct": 2.12,
+   "landlocked": false,
+   "life_expectancy": 83.63,
+   "population": 51684564,
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "unemployment_pct": 2.68,
+   "urban_pct": 81.17
+  },
+  "KWT": {
+   "age65_pct": 3.17,
+   "area_km2": 17818,
+   "capital": "Kuwait City",
+   "currencies": [
+    {
+     "code": "KWD",
+     "name": "Kuwaiti dinar",
+     "symbol": "د.ك"
+    }
+   ],
+   "flag": "🇰🇼",
+   "gdp_pc_usd": 32312,
+   "income": "HIC",
+   "inflation_pct": 2.36,
+   "landlocked": false,
+   "life_expectancy": 84.58,
+   "population": 4865298,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 2.18,
+   "urban_pct": 100
+  },
+  "LAO": {
+   "age65_pct": 4.81,
+   "area_km2": 236800,
+   "capital": "Vientiane",
+   "currencies": [
+    {
+     "code": "LAK",
+     "name": "Lao kip",
+     "symbol": "₭"
+    }
+   ],
+   "flag": "🇱🇦",
+   "gdp_pc_usd": 2325,
+   "income": "LMC",
+   "inflation_pct": 7.74,
+   "landlocked": true,
+   "life_expectancy": 69.22,
+   "population": 7873046,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 1.19,
+   "urban_pct": 40.31
+  },
+  "LBN": {
+   "age65_pct": 10.44,
+   "area_km2": 10452,
+   "capital": "Beirut",
+   "currencies": [
+    {
+     "code": "LBP",
+     "name": "Lebanese pound",
+     "symbol": "ل.ل"
+    }
+   ],
+   "flag": "🇱🇧",
+   "gdp_pc_usd": 4473,
+   "income": "LMC",
+   "inflation_pct": 14.6,
+   "landlocked": false,
+   "life_expectancy": 77.94,
+   "population": 5849421,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 10.98,
+   "urban_pct": 90.96
+  },
+  "LBR": {
+   "age65_pct": 3.33,
+   "area_km2": 111369,
+   "capital": "Monrovia",
+   "currencies": [
+    {
+     "code": "LRD",
+     "name": "Liberian dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇱🇷",
+   "gdp_pc_usd": 915.33,
+   "income": "LIC",
+   "inflation_pct": 8.32,
+   "landlocked": false,
+   "life_expectancy": 62.32,
+   "population": 5731206,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 2.88,
+   "urban_pct": 56.08
+  },
+  "LBY": {
+   "age65_pct": 5.19,
+   "area_km2": 1759540,
+   "capital": "Tripoli",
+   "currencies": [
+    {
+     "code": "LYD",
+     "name": "Libyan dinar",
+     "symbol": "ل.د"
+    }
+   ],
+   "flag": "🇱🇾",
+   "gdp_pc_usd": 6449,
+   "income": "UMC",
+   "inflation_pct": 1.84,
+   "landlocked": false,
+   "life_expectancy": 71.12,
+   "population": 7458555,
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "unemployment_pct": 18.76,
+   "urban_pct": 87.91
+  },
+  "LCA": {
+   "age65_pct": 9.96,
+   "area_km2": 616,
+   "capital": "Castries",
+   "currencies": [
+    {
+     "code": "XCD",
+     "name": "Eastern Caribbean dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇱🇨",
+   "gdp_pc_usd": 14746,
+   "income": "UMC",
+   "inflation_pct": 2.03,
+   "landlocked": false,
+   "life_expectancy": 72.85,
+   "population": 180149,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "unemployment_pct": 9.45,
+   "urban_pct": 29.1
+  },
+  "LIE": {
+   "age65_pct": 21.38,
+   "area_km2": 160,
+   "capital": "Vaduz",
+   "currencies": [
+    {
+     "code": "CHF",
+     "name": "Swiss franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇱🇮",
+   "gdp_pc_usd": 220167,
+   "income": "HIC",
+   "landlocked": true,
+   "life_expectancy": 84.2,
+   "population": 41024,
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "urban_pct": 14.63
+  },
+  "LKA": {
+   "age65_pct": 12.47,
+   "area_km2": 65610,
+   "capital": "Colombo",
+   "currencies": [
+    {
+     "code": "LKR",
+     "name": "Sri Lankan rupee",
+     "symbol": "Rs රු"
+    }
+   ],
+   "flag": "🇱🇰",
+   "gdp_pc_usd": 5002,
+   "income": "UMC",
+   "inflation_pct": -4.76,
+   "landlocked": false,
+   "life_expectancy": 77.67,
+   "population": 21756000,
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "unemployment_pct": 4,
+   "urban_pct": 20.45
+  },
+  "LSO": {
+   "age65_pct": 3.88,
+   "area_km2": 30355,
+   "capital": "Maseru",
+   "currencies": [
+    {
+     "code": "LSL",
+     "name": "Lesotho loti",
+     "symbol": "L"
+    },
+    {
+     "code": "ZAR",
+     "name": "South African rand",
+     "symbol": "R"
+    }
+   ],
+   "flag": "🇱🇸",
+   "gdp_pc_usd": 1089,
+   "income": "LMC",
+   "inflation_pct": 4.27,
+   "landlocked": true,
+   "life_expectancy": 57.8,
+   "population": 2363325,
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "unemployment_pct": 16.32,
+   "urban_pct": 44.67
+  },
+  "LTU": {
+   "age65_pct": 20.72,
+   "area_km2": 65300,
+   "capital": "Vilnius",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇱🇹",
+   "gdp_pc_usd": 32959,
+   "income": "HIC",
+   "inflation_pct": 3.79,
+   "landlocked": false,
+   "life_expectancy": 77.2,
+   "population": 2888774,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 6.73,
+   "urban_pct": 69.08
+  },
+  "LUX": {
+   "age65_pct": 15.81,
+   "area_km2": 2586,
+   "capital": "Luxembourg",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇱🇺",
+   "gdp_pc_usd": 147252,
+   "income": "HIC",
+   "inflation_pct": 2.26,
+   "landlocked": true,
+   "life_expectancy": 83.2,
+   "population": 686970,
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "unemployment_pct": 6.34,
+   "urban_pct": 94.88
+  },
+  "LVA": {
+   "age65_pct": 22.2,
+   "area_km2": 64559,
+   "capital": "Riga",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇱🇻",
+   "gdp_pc_usd": 26312,
+   "income": "HIC",
+   "inflation_pct": 3.75,
+   "landlocked": false,
+   "life_expectancy": 76.43,
+   "population": 1847785,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 6.57,
+   "urban_pct": 68.63
+  },
+  "MAR": {
+   "age65_pct": 8.45,
+   "area_km2": 446550,
+   "capital": "Rabat",
+   "currencies": [
+    {
+     "code": "MAD",
+     "name": "Moroccan dirham",
+     "symbol": "د.م."
+    }
+   ],
+   "flag": "🇲🇦",
+   "gdp_pc_usd": 4672,
+   "income": "LMC",
+   "inflation_pct": 0.7,
+   "landlocked": false,
+   "life_expectancy": 75.49,
+   "population": 38430770,
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "unemployment_pct": 9,
+   "urban_pct": 63.13
+  },
+  "MCO": {
+   "age65_pct": 36.01,
+   "area_km2": 2.02,
+   "capital": "Monaco",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇲🇨",
+   "gdp_pc_usd": 288002,
+   "income": "HIC",
+   "landlocked": false,
+   "life_expectancy": 86.5,
+   "population": 38341,
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "urban_pct": 100
+  },
+  "MDA": {
+   "age65_pct": 16.86,
+   "area_km2": 33846,
+   "capital": "Chișinău",
+   "currencies": [
+    {
+     "code": "MDL",
+     "name": "Moldovan leu",
+     "symbol": "L"
+    }
+   ],
+   "flag": "🇲🇩",
+   "gdp_pc_usd": 8622,
+   "income": "UMC",
+   "inflation_pct": 7.76,
+   "landlocked": true,
+   "life_expectancy": 71.33,
+   "population": 2360527,
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "unemployment_pct": 1.5,
+   "urban_pct": 43.73
+  },
+  "MDG": {
+   "age65_pct": 3.47,
+   "area_km2": 587041,
+   "capital": "Antananarivo",
+   "currencies": [
+    {
+     "code": "MGA",
+     "name": "Malagasy ariary",
+     "symbol": "Ar"
+    }
+   ],
+   "flag": "🇲🇬",
+   "gdp_pc_usd": 599.27,
+   "income": "LIC",
+   "inflation_pct": 8.05,
+   "landlocked": false,
+   "life_expectancy": 63.84,
+   "population": 32740678,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 3.04,
+   "urban_pct": 32.9
+  },
+  "MDV": {
+   "age65_pct": 4.96,
+   "area_km2": 300,
+   "capital": "Malé",
+   "currencies": [
+    {
+     "code": "MVR",
+     "name": "Maldivian rufiyaa",
+     "symbol": ".ރ"
+    }
+   ],
+   "flag": "🇲🇻",
+   "gdp_pc_usd": 14615,
+   "income": "UMC",
+   "inflation_pct": 4.01,
+   "landlocked": false,
+   "life_expectancy": 81.28,
+   "population": 529676,
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "unemployment_pct": 4.51,
+   "urban_pct": 42.51
+  },
+  "MEX": {
+   "age65_pct": 8.52,
+   "area_km2": 1964375,
+   "capital": "Mexico City",
+   "currencies": [
+    {
+     "code": "MXN",
+     "name": "Mexican peso",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇲🇽",
+   "gdp_pc_usd": 13889,
+   "income": "UMC",
+   "inflation_pct": 3.81,
+   "landlocked": false,
+   "life_expectancy": 75.26,
+   "population": 131946900,
+   "region": "Americas",
+   "subregion": "North America",
+   "unemployment_pct": 2.67,
+   "urban_pct": 80.04
+  },
+  "MHL": {
+   "age65_pct": 4.88,
+   "area_km2": 181,
+   "capital": "Majuro",
+   "currencies": [
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇲🇭",
+   "gdp_pc_usd": 8489,
+   "income": "UMC",
+   "landlocked": false,
+   "life_expectancy": 67.08,
+   "population": 36282,
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "urban_pct": 79.11
+  },
+  "MKD": {
+   "age65_pct": 18.52,
+   "area_km2": 25713,
+   "capital": "Skopje",
+   "currencies": [
+    {
+     "code": "MKD",
+     "name": "denar",
+     "symbol": "den"
+    }
+   ],
+   "flag": "🇲🇰",
+   "gdp_pc_usd": 10490,
+   "income": "UMC",
+   "inflation_pct": 4.07,
+   "landlocked": true,
+   "life_expectancy": 76.62,
+   "population": 1820909,
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "unemployment_pct": 12.26,
+   "urban_pct": 62.89
+  },
+  "MLI": {
+   "age65_pct": 2.36,
+   "area_km2": 1240192,
+   "capital": "Bamako",
+   "currencies": [
+    {
+     "code": "XOF",
+     "name": "West African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇲🇱",
+   "gdp_pc_usd": 1193,
+   "income": "LIC",
+   "inflation_pct": 3.28,
+   "landlocked": true,
+   "life_expectancy": 60.67,
+   "population": 25198821,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 2.83,
+   "urban_pct": 32.21
+  },
+  "MLT": {
+   "age65_pct": 20.54,
+   "area_km2": 316,
+   "capital": "Valletta",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇲🇹",
+   "gdp_pc_usd": 47907,
+   "income": "HIC",
+   "inflation_pct": 2.36,
+   "landlocked": false,
+   "life_expectancy": 82.96,
+   "population": 579704,
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "unemployment_pct": 2.9,
+   "urban_pct": 95.68
+  },
+  "MMR": {
+   "age65_pct": 7.52,
+   "area_km2": 676578,
+   "capital": "Naypyidaw",
+   "currencies": [
+    {
+     "code": "MMK",
+     "name": "Burmese kyat",
+     "symbol": "Ks"
+    }
+   ],
+   "flag": "🇲🇲",
+   "gdp_pc_usd": 1489,
+   "income": "LMC",
+   "inflation_pct": 8.83,
+   "landlocked": false,
+   "life_expectancy": 67.09,
+   "population": 54850648,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 3.05,
+   "urban_pct": 30.58
+  },
+  "MNE": {
+   "age65_pct": 18.29,
+   "area_km2": 13812,
+   "capital": "Podgorica",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇲🇪",
+   "gdp_pc_usd": 14817,
+   "income": "UMC",
+   "inflation_pct": 3.9,
+   "landlocked": false,
+   "life_expectancy": 77.89,
+   "population": 623129,
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "unemployment_pct": 13.57,
+   "urban_pct": 65.61
+  },
+  "MNG": {
+   "age65_pct": 5.43,
+   "area_km2": 1564110,
+   "capital": "Ulan Bator",
+   "currencies": [
+    {
+     "code": "MNT",
+     "name": "Mongolian tögrög",
+     "symbol": "₮"
+    }
+   ],
+   "flag": "🇲🇳",
+   "gdp_pc_usd": 7108,
+   "income": "UMC",
+   "inflation_pct": 8.61,
+   "landlocked": true,
+   "life_expectancy": 72.4,
+   "population": 3568978,
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "unemployment_pct": 5.23,
+   "urban_pct": 71.15
+  },
+  "MOZ": {
+   "age65_pct": 2.73,
+   "area_km2": 801590,
+   "capital": "Maputo",
+   "currencies": [
+    {
+     "code": "MZN",
+     "name": "Mozambican metical",
+     "symbol": "MT"
+    }
+   ],
+   "flag": "🇲🇿",
+   "gdp_pc_usd": 626.91,
+   "income": "LIC",
+   "inflation_pct": 4.37,
+   "landlocked": false,
+   "life_expectancy": 63.8,
+   "population": 35631653,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 6.63,
+   "urban_pct": 37.21
+  },
+  "MRT": {
+   "age65_pct": 3.25,
+   "area_km2": 1030700,
+   "capital": "Nouakchott",
+   "currencies": [
+    {
+     "code": "MRU",
+     "name": "Mauritanian ouguiya",
+     "symbol": "UM"
+    }
+   ],
+   "flag": "🇲🇷",
+   "gdp_pc_usd": 2198,
+   "income": "LMC",
+   "inflation_pct": 1.55,
+   "landlocked": false,
+   "life_expectancy": 68.71,
+   "population": 5315065,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 10.32,
+   "urban_pct": 61.49
+  },
+  "MUS": {
+   "age65_pct": 14.11,
+   "area_km2": 2040,
+   "capital": "Port Louis",
+   "currencies": [
+    {
+     "code": "MUR",
+     "name": "Mauritian rupee",
+     "symbol": "₨"
+    }
+   ],
+   "flag": "🇲🇺",
+   "gdp_pc_usd": 12991,
+   "income": "UMC",
+   "inflation_pct": 3.67,
+   "landlocked": false,
+   "life_expectancy": 73.79,
+   "population": 1243741,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 5.63,
+   "urban_pct": 39.04
+  },
+  "MWI": {
+   "age65_pct": 2.59,
+   "area_km2": 118484,
+   "capital": "Lilongwe",
+   "currencies": [
+    {
+     "code": "MWK",
+     "name": "Malawian kwacha",
+     "symbol": "MK"
+    }
+   ],
+   "flag": "🇲🇼",
+   "gdp_pc_usd": 671.51,
+   "income": "LIC",
+   "inflation_pct": 28.37,
+   "landlocked": true,
+   "life_expectancy": 67.56,
+   "population": 22216120,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 5.07,
+   "urban_pct": 17.59
+  },
+  "MYS": {
+   "age65_pct": 8.03,
+   "area_km2": 330803,
+   "capital": "Kuala Lumpur",
+   "currencies": [
+    {
+     "code": "MYR",
+     "name": "Malaysian ringgit",
+     "symbol": "RM"
+    }
+   ],
+   "flag": "🇲🇾",
+   "gdp_pc_usd": 13125,
+   "income": "UMC",
+   "inflation_pct": 1.38,
+   "landlocked": false,
+   "life_expectancy": 76.82,
+   "population": 35977838,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 3.76,
+   "urban_pct": 77.39
+  },
+  "NAM": {
+   "age65_pct": 3.79,
+   "area_km2": 825615,
+   "capital": "Windhoek",
+   "currencies": [
+    {
+     "code": "NAD",
+     "name": "Namibian dollar",
+     "symbol": "$"
+    },
+    {
+     "code": "ZAR",
+     "name": "South African rand",
+     "symbol": "R"
+    }
+   ],
+   "flag": "🇳🇦",
+   "gdp_pc_usd": 4876,
+   "income": "LMC",
+   "inflation_pct": 3.51,
+   "landlocked": false,
+   "life_expectancy": 67.52,
+   "population": 3092816,
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "unemployment_pct": 19.29,
+   "urban_pct": 50.87
+  },
+  "NER": {
+   "age65_pct": 2.62,
+   "area_km2": 1267000,
+   "capital": "Niamey",
+   "currencies": [
+    {
+     "code": "XOF",
+     "name": "West African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇳🇪",
+   "gdp_pc_usd": 775.35,
+   "income": "LIC",
+   "inflation_pct": -4.45,
+   "landlocked": true,
+   "life_expectancy": 61.43,
+   "population": 27917831,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 0.39,
+   "urban_pct": 18.37
+  },
+  "NGA": {
+   "age65_pct": 3.07,
+   "area_km2": 923768,
+   "capital": "Abuja",
+   "currencies": [
+    {
+     "code": "NGN",
+     "name": "Nigerian naira",
+     "symbol": "₦"
+    }
+   ],
+   "flag": "🇳🇬",
+   "gdp_pc_usd": 1224,
+   "income": "LMC",
+   "inflation_pct": 23.01,
+   "landlocked": false,
+   "life_expectancy": 54.63,
+   "population": 237527782,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 3.06,
+   "urban_pct": 63.78
+  },
+  "NIC": {
+   "age65_pct": 5.7,
+   "area_km2": 130373,
+   "capital": "Managua",
+   "currencies": [
+    {
+     "code": "NIO",
+     "name": "Nicaraguan córdoba",
+     "symbol": "C$"
+    }
+   ],
+   "flag": "🇳🇮",
+   "gdp_pc_usd": 3173,
+   "income": "LMC",
+   "inflation_pct": 2.08,
+   "landlocked": false,
+   "life_expectancy": 75.1,
+   "population": 7007502,
+   "region": "Americas",
+   "subregion": "Central America",
+   "unemployment_pct": 5.04,
+   "urban_pct": 59.44
+  },
+  "NLD": {
+   "age65_pct": 20.87,
+   "area_km2": 41850,
+   "capital": "Amsterdam",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇳🇱",
+   "gdp_pc_usd": 73684,
+   "income": "HIC",
+   "inflation_pct": 3.2,
+   "landlocked": false,
+   "life_expectancy": 81.97,
+   "population": 18087633,
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "unemployment_pct": 3.87,
+   "urban_pct": 95.94
+  },
+  "NOR": {
+   "age65_pct": 19.08,
+   "area_km2": 323802,
+   "capital": "Oslo",
+   "currencies": [
+    {
+     "code": "NOK",
+     "name": "Norwegian krone",
+     "symbol": "kr"
+    }
+   ],
+   "flag": "🇳🇴",
+   "gdp_pc_usd": 94594,
+   "income": "HIC",
+   "inflation_pct": 3.04,
+   "landlocked": false,
+   "life_expectancy": 83.16,
+   "population": 5610870,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 4.64,
+   "urban_pct": 83.57
+  },
+  "NPL": {
+   "age65_pct": 6.62,
+   "area_km2": 147181,
+   "capital": "Kathmandu",
+   "currencies": [
+    {
+     "code": "NPR",
+     "name": "Nepalese rupee",
+     "symbol": "₨"
+    }
+   ],
+   "flag": "🇳🇵",
+   "gdp_pc_usd": 1536,
+   "income": "LMC",
+   "inflation_pct": 2.65,
+   "landlocked": true,
+   "life_expectancy": 70.64,
+   "population": 29618118,
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "unemployment_pct": 10.46,
+   "urban_pct": 67
+  },
+  "NRU": {
+   "age65_pct": 3.01,
+   "area_km2": 21,
+   "capital": "Yaren",
+   "currencies": [
+    {
+     "code": "AUD",
+     "name": "Australian dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇳🇷",
+   "gdp_pc_usd": 14640,
+   "income": "HIC",
+   "inflation_pct": -0.12,
+   "landlocked": false,
+   "life_expectancy": 62.28,
+   "population": 12025,
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "urban_pct": 100
+  },
+  "NZL": {
+   "age65_pct": 17.61,
+   "area_km2": 270467,
+   "capital": "Wellington",
+   "currencies": [
+    {
+     "code": "NZD",
+     "name": "New Zealand dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇳🇿",
+   "gdp_pc_usd": 49591,
+   "income": "HIC",
+   "inflation_pct": 2.84,
+   "landlocked": false,
+   "life_expectancy": 82.01,
+   "population": 5324700,
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "unemployment_pct": 5.08,
+   "urban_pct": 84
+  },
+  "OMN": {
+   "age65_pct": 2.69,
+   "area_km2": 309500,
+   "capital": "Muscat",
+   "currencies": [
+    {
+     "code": "OMR",
+     "name": "Omani rial",
+     "symbol": "ر.ع."
+    }
+   ],
+   "flag": "🇴🇲",
+   "gdp_pc_usd": 19947,
+   "income": "HIC",
+   "inflation_pct": 0.97,
+   "landlocked": false,
+   "life_expectancy": 80.25,
+   "population": 5494691,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 3.25,
+   "urban_pct": 79.48
+  },
+  "PAK": {
+   "age65_pct": 4.36,
+   "area_km2": 881912,
+   "capital": "Islamabad",
+   "currencies": [
+    {
+     "code": "PKR",
+     "name": "Pakistani rupee",
+     "symbol": "₨"
+    }
+   ],
+   "flag": "🇵🇰",
+   "gdp_pc_usd": 1596,
+   "income": "LMC",
+   "inflation_pct": 3.55,
+   "landlocked": false,
+   "life_expectancy": 67.8,
+   "population": 255219554,
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "unemployment_pct": 5.42,
+   "urban_pct": 39.53
+  },
+  "PAN": {
+   "age65_pct": 9.66,
+   "area_km2": 75417,
+   "capital": "Panama City",
+   "currencies": [
+    {
+     "code": "PAB",
+     "name": "Panamanian balboa",
+     "symbol": "B/."
+    },
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇵🇦",
+   "gdp_pc_usd": 19790,
+   "income": "HIC",
+   "inflation_pct": -0.19,
+   "landlocked": false,
+   "life_expectancy": 79.78,
+   "population": 4571189,
+   "region": "Americas",
+   "subregion": "Central America",
+   "unemployment_pct": 8.36,
+   "urban_pct": 66.15
+  },
+  "PER": {
+   "age65_pct": 9.47,
+   "area_km2": 1285216,
+   "capital": "Lima",
+   "currencies": [
+    {
+     "code": "PEN",
+     "name": "Peruvian sol",
+     "symbol": "S/."
+    }
+   ],
+   "flag": "🇵🇪",
+   "gdp_pc_usd": 9684,
+   "income": "UMC",
+   "inflation_pct": 1.53,
+   "landlocked": false,
+   "life_expectancy": 77.94,
+   "population": 34576665,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 5.12,
+   "urban_pct": 85.6
+  },
+  "PHL": {
+   "age65_pct": 5.72,
+   "area_km2": 342353,
+   "capital": "Manila",
+   "currencies": [
+    {
+     "code": "PHP",
+     "name": "Philippine peso",
+     "symbol": "₱"
+    }
+   ],
+   "flag": "🇵🇭",
+   "gdp_pc_usd": 4171,
+   "income": "UMC",
+   "inflation_pct": 1.66,
+   "landlocked": false,
+   "life_expectancy": 69.95,
+   "population": 116786962,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 2.23,
+   "urban_pct": 55.77
+  },
+  "PLW": {
+   "age65_pct": 11.83,
+   "area_km2": 459,
+   "capital": "Ngerulmud",
+   "currencies": [
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇵🇼",
+   "gdp_pc_usd": 19532,
+   "income": "HIC",
+   "inflation_pct": -0.42,
+   "landlocked": false,
+   "life_expectancy": 69.38,
+   "population": 17663,
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "urban_pct": 79.28
+  },
+  "PNG": {
+   "age65_pct": 3.59,
+   "area_km2": 462840,
+   "capital": "Port Moresby",
+   "currencies": [
+    {
+     "code": "PGK",
+     "name": "Papua New Guinean kina",
+     "symbol": "K"
+    }
+   ],
+   "flag": "🇵🇬",
+   "gdp_pc_usd": 3020,
+   "income": "LMC",
+   "inflation_pct": 4.42,
+   "landlocked": false,
+   "life_expectancy": 66.26,
+   "population": 10762817,
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "unemployment_pct": 2.57,
+   "urban_pct": 15.78
+  },
+  "POL": {
+   "age65_pct": 20.75,
+   "area_km2": 312679,
+   "capital": "Warsaw",
+   "currencies": [
+    {
+     "code": "PLN",
+     "name": "Polish złoty",
+     "symbol": "zł"
+    }
+   ],
+   "flag": "🇵🇱",
+   "gdp_pc_usd": 28420,
+   "income": "HIC",
+   "inflation_pct": 3.81,
+   "landlocked": false,
+   "life_expectancy": 78.41,
+   "population": 36435861,
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "unemployment_pct": 2.98,
+   "urban_pct": 60.09
+  },
+  "PRK": {
+   "age65_pct": 12.71,
+   "area_km2": 120538,
+   "capital": "Pyongyang",
+   "currencies": [
+    {
+     "code": "KPW",
+     "name": "North Korean won",
+     "symbol": "₩"
+    }
+   ],
+   "flag": "🇰🇵",
+   "income": "LIC",
+   "landlocked": false,
+   "life_expectancy": 73.74,
+   "population": 26571036,
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "unemployment_pct": 3.54,
+   "urban_pct": 64.19
+  },
+  "PRT": {
+   "age65_pct": 24.94,
+   "area_km2": 92090,
+   "capital": "Lisbon",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇵🇹",
+   "gdp_pc_usd": 32082,
+   "income": "HIC",
+   "inflation_pct": 2.34,
+   "landlocked": false,
+   "life_expectancy": 82.38,
+   "population": 10804871,
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "unemployment_pct": 6.16,
+   "urban_pct": 61.5
+  },
+  "PRY": {
+   "age65_pct": 6.72,
+   "area_km2": 406752,
+   "capital": "Asunción",
+   "currencies": [
+    {
+     "code": "PYG",
+     "name": "Paraguayan guaraní",
+     "symbol": "₲"
+    }
+   ],
+   "flag": "🇵🇾",
+   "gdp_pc_usd": 7027,
+   "income": "UMC",
+   "inflation_pct": 4.04,
+   "landlocked": true,
+   "life_expectancy": 73.98,
+   "population": 7013078,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 4.8,
+   "urban_pct": 70.39
+  },
+  "PSE": {
+   "age65_pct": 3.85,
+   "area_km2": 6220,
+   "capital": "Ramallah",
+   "currencies": [
+    {
+     "code": "EGP",
+     "name": "Egyptian pound",
+     "symbol": "E£"
+    },
+    {
+     "code": "ILS",
+     "name": "Israeli new shekel",
+     "symbol": "₪"
+    },
+    {
+     "code": "JOD",
+     "name": "Jordanian dinar",
+     "symbol": "JD"
+    }
+   ],
+   "flag": "🇵🇸",
+   "gdp_pc_usd": 3171,
+   "income": "LMC",
+   "inflation_pct": 9.81,
+   "landlocked": false,
+   "life_expectancy": 69.21,
+   "population": 5413596,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 24.42,
+   "urban_pct": 87.38
+  },
+  "QAT": {
+   "age65_pct": 1.7,
+   "area_km2": 11586,
+   "capital": "Doha",
+   "currencies": [
+    {
+     "code": "QAR",
+     "name": "Qatari riyal",
+     "symbol": "ر.ق"
+    }
+   ],
+   "flag": "🇶🇦",
+   "gdp_pc_usd": 72525,
+   "income": "HIC",
+   "inflation_pct": 1.27,
+   "landlocked": false,
+   "life_expectancy": 82.52,
+   "population": 2972215,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 0.13,
+   "urban_pct": 99.36
+  },
+  "ROU": {
+   "age65_pct": 20.14,
+   "area_km2": 238391,
+   "capital": "Bucharest",
+   "currencies": [
+    {
+     "code": "RON",
+     "name": "Romanian leu",
+     "symbol": "lei"
+    }
+   ],
+   "flag": "🇷🇴",
+   "gdp_pc_usd": 22538,
+   "income": "HIC",
+   "inflation_pct": 7.19,
+   "landlocked": false,
+   "life_expectancy": 76.46,
+   "population": 19020271,
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "unemployment_pct": 5.99,
+   "urban_pct": 52.17
+  },
+  "RUS": {
+   "age65_pct": 17.79,
+   "area_km2": 17098242,
+   "capital": "Moscow",
+   "currencies": [
+    {
+     "code": "RUB",
+     "name": "Russian ruble",
+     "symbol": "₽"
+    }
+   ],
+   "flag": "🇷🇺",
+   "gdp_pc_usd": 17547,
+   "income": "HIC",
+   "inflation_pct": 8.72,
+   "landlocked": false,
+   "life_expectancy": 73.44,
+   "population": 143513328,
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "unemployment_pct": 2.13,
+   "urban_pct": 75.25
+  },
+  "RWA": {
+   "age65_pct": 4.02,
+   "area_km2": 26338,
+   "capital": "Kigali",
+   "currencies": [
+    {
+     "code": "RWF",
+     "name": "Rwandan franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇷🇼",
+   "gdp_pc_usd": 1124,
+   "income": "LIC",
+   "inflation_pct": 5.91,
+   "landlocked": true,
+   "life_expectancy": 68.02,
+   "population": 14569341,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 11.36,
+   "urban_pct": 30.91
+  },
+  "SAU": {
+   "age65_pct": 3.06,
+   "area_km2": 2149690,
+   "capital": "Riyadh",
+   "currencies": [
+    {
+     "code": "SAR",
+     "name": "Saudi riyal",
+     "symbol": "ر.س"
+    }
+   ],
+   "flag": "🇸🇦",
+   "gdp_pc_usd": 34537,
+   "income": "HIC",
+   "inflation_pct": 2.04,
+   "landlocked": false,
+   "life_expectancy": 78.98,
+   "population": 36973555,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 3.04,
+   "urban_pct": 84.61
+  },
+  "SDN": {
+   "age65_pct": 3.39,
+   "area_km2": 1886068,
+   "capital": "Khartoum",
+   "currencies": [
+    {
+     "code": "SDG",
+     "name": "Sudanese pound",
+     "symbol": "PT"
+    }
+   ],
+   "flag": "🇸🇩",
+   "gdp_pc_usd": 1165,
+   "income": "LIC",
+   "inflation_pct": 138.81,
+   "landlocked": false,
+   "life_expectancy": 66.52,
+   "population": 51662147,
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "unemployment_pct": 7.53,
+   "urban_pct": 34.93
+  },
+  "SEN": {
+   "age65_pct": 3.65,
+   "area_km2": 196722,
+   "capital": "Dakar",
+   "currencies": [
+    {
+     "code": "XOF",
+     "name": "West African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇸🇳",
+   "gdp_pc_usd": 1955,
+   "income": "LMC",
+   "inflation_pct": 1.46,
+   "landlocked": false,
+   "life_expectancy": 68.92,
+   "population": 18931966,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 2.73,
+   "urban_pct": 55.77
+  },
+  "SGP": {
+   "age65_pct": 14.21,
+   "area_km2": 710,
+   "capital": "Singapore",
+   "currencies": [
+    {
+     "code": "SGD",
+     "name": "Singapore dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇸🇬",
+   "gdp_pc_usd": 98814,
+   "income": "HIC",
+   "inflation_pct": 0.9,
+   "landlocked": false,
+   "life_expectancy": 83.35,
+   "population": 6111175,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 2.82,
+   "urban_pct": 100
+  },
+  "SLB": {
+   "age65_pct": 3.67,
+   "area_km2": 28896,
+   "capital": "Honiara",
+   "currencies": [
+    {
+     "code": "SBD",
+     "name": "Solomon Islands dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇸🇧",
+   "gdp_pc_usd": 2086,
+   "income": "LMC",
+   "inflation_pct": 3.36,
+   "landlocked": false,
+   "life_expectancy": 70.69,
+   "population": 838645,
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "unemployment_pct": 1.43,
+   "urban_pct": 31.31
+  },
+  "SLE": {
+   "age65_pct": 3.28,
+   "area_km2": 71740,
+   "capital": "Freetown",
+   "currencies": [
+    {
+     "code": "SLE",
+     "name": "Sierra Leonean leone",
+     "symbol": "Le"
+    }
+   ],
+   "flag": "🇸🇱",
+   "gdp_pc_usd": 846.3,
+   "income": "LIC",
+   "inflation_pct": 7.49,
+   "landlocked": false,
+   "life_expectancy": 61.96,
+   "population": 8819794,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 3.15,
+   "urban_pct": 45.93
+  },
+  "SLV": {
+   "age65_pct": 8.31,
+   "area_km2": 21041,
+   "capital": "San Salvador",
+   "currencies": [
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇸🇻",
+   "gdp_pc_usd": 5767,
+   "income": "UMC",
+   "inflation_pct": 0.26,
+   "landlocked": false,
+   "life_expectancy": 72.3,
+   "population": 6365503,
+   "region": "Americas",
+   "subregion": "Central America",
+   "unemployment_pct": 3.3,
+   "urban_pct": 75.52
+  },
+  "SMR": {
+   "age65_pct": 23.15,
+   "area_km2": 61,
+   "capital": "City of San Marino",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇸🇲",
+   "gdp_pc_usd": 59871,
+   "income": "HIC",
+   "inflation_pct": 2.3,
+   "landlocked": true,
+   "life_expectancy": 85.82,
+   "population": 34109,
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "urban_pct": 97.19
+  },
+  "SOM": {
+   "age65_pct": 2.62,
+   "area_km2": 637657,
+   "capital": "Mogadishu",
+   "currencies": [
+    {
+     "code": "SOS",
+     "name": "Somali shilling",
+     "symbol": "Sh"
+    }
+   ],
+   "flag": "🇸🇴",
+   "gdp_pc_usd": 661.17,
+   "income": "LIC",
+   "landlocked": false,
+   "life_expectancy": 58.97,
+   "population": 19654739,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 18.95,
+   "urban_pct": 55.14
+  },
+  "SRB": {
+   "age65_pct": 23.05,
+   "area_km2": 88361,
+   "capital": "Belgrade",
+   "currencies": [
+    {
+     "code": "RSD",
+     "name": "Serbian dinar",
+     "symbol": "дин."
+    }
+   ],
+   "flag": "🇷🇸",
+   "gdp_pc_usd": 15262,
+   "income": "UMC",
+   "inflation_pct": 3.89,
+   "landlocked": true,
+   "life_expectancy": 75.97,
+   "population": 6549143,
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "unemployment_pct": 7.12,
+   "urban_pct": 62.64
+  },
+  "SSD": {
+   "age65_pct": 3.08,
+   "area_km2": 619745,
+   "capital": "Juba",
+   "currencies": [
+    {
+     "code": "SSP",
+     "name": "South Sudanese pound",
+     "symbol": "£"
+    }
+   ],
+   "flag": "🇸🇸",
+   "gdp_pc_usd": 1080,
+   "income": "LIC",
+   "inflation_pct": 91.44,
+   "landlocked": true,
+   "life_expectancy": 57.74,
+   "population": 12188788,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 12.37,
+   "urban_pct": 21.68
+  },
+  "STP": {
+   "age65_pct": 3.94,
+   "area_km2": 964,
+   "capital": "São Tomé",
+   "currencies": [
+    {
+     "code": "STN",
+     "name": "São Tomé and Príncipe dobra",
+     "symbol": "Db"
+    }
+   ],
+   "flag": "🇸🇹",
+   "gdp_pc_usd": 4084,
+   "income": "LMC",
+   "inflation_pct": 11.05,
+   "landlocked": false,
+   "life_expectancy": 69.91,
+   "population": 240254,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 9.13,
+   "urban_pct": 69.17
+  },
+  "SUR": {
+   "age65_pct": 8.19,
+   "area_km2": 163820,
+   "capital": "Paramaribo",
+   "currencies": [
+    {
+     "code": "SRD",
+     "name": "Surinamese dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇸🇷",
+   "gdp_pc_usd": 7070,
+   "income": "UMC",
+   "inflation_pct": 9.21,
+   "landlocked": false,
+   "life_expectancy": 73.76,
+   "population": 639850,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 7.83,
+   "urban_pct": 65.79
+  },
+  "SVK": {
+   "age65_pct": 19.04,
+   "area_km2": 49037,
+   "capital": "Bratislava",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇸🇰",
+   "gdp_pc_usd": 28544,
+   "income": "HIC",
+   "inflation_pct": 4,
+   "landlocked": true,
+   "life_expectancy": 78.37,
+   "population": 5413813,
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "unemployment_pct": 5.36,
+   "urban_pct": 53.19
+  },
+  "SVN": {
+   "age65_pct": 22.21,
+   "area_km2": 20273,
+   "capital": "Ljubljana",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇸🇮",
+   "gdp_pc_usd": 37376,
+   "income": "HIC",
+   "inflation_pct": 2.37,
+   "landlocked": false,
+   "life_expectancy": 82.29,
+   "population": 2130986,
+   "region": "Europe",
+   "subregion": "Central Europe",
+   "unemployment_pct": 3.17,
+   "urban_pct": 55.99
+  },
+  "SWE": {
+   "age65_pct": 20.91,
+   "area_km2": 450295,
+   "capital": "Stockholm",
+   "currencies": [
+    {
+     "code": "SEK",
+     "name": "Swedish krona",
+     "symbol": "kr"
+    }
+   ],
+   "flag": "🇸🇪",
+   "gdp_pc_usd": 63133,
+   "income": "HIC",
+   "inflation_pct": 0.68,
+   "landlocked": false,
+   "life_expectancy": 84.06,
+   "population": 10596620,
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "unemployment_pct": 8.69,
+   "urban_pct": 89.08
+  },
+  "SWZ": {
+   "age65_pct": 4.35,
+   "area_km2": 17364,
+   "capital": "Lobamba",
+   "currencies": [
+    {
+     "code": "SZL",
+     "name": "Swazi lilangeni",
+     "symbol": "L"
+    },
+    {
+     "code": "ZAR",
+     "name": "South African rand",
+     "symbol": "R"
+    }
+   ],
+   "flag": "🇸🇿",
+   "gdp_pc_usd": 4108,
+   "income": "LMC",
+   "inflation_pct": 2.6,
+   "landlocked": true,
+   "life_expectancy": 64.26,
+   "population": 1256174,
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "unemployment_pct": 34.2,
+   "urban_pct": 26.72
+  },
+  "SYC": {
+   "age65_pct": 8.75,
+   "area_km2": 452,
+   "capital": "Victoria",
+   "currencies": [
+    {
+     "code": "SCR",
+     "name": "Seychellois rupee",
+     "symbol": "₨"
+    }
+   ],
+   "flag": "🇸🇨",
+   "gdp_pc_usd": 19449,
+   "income": "HIC",
+   "inflation_pct": 0.3,
+   "landlocked": false,
+   "life_expectancy": 76.3,
+   "population": 122730,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "urban_pct": 45.48
+  },
+  "SYR": {
+   "age65_pct": 4.84,
+   "area_km2": 185180,
+   "capital": "Damascus",
+   "currencies": [
+    {
+     "code": "SYP",
+     "name": "Syrian pound",
+     "symbol": "£"
+    }
+   ],
+   "flag": "🇸🇾",
+   "gdp_pc_usd": 1057,
+   "income": "LIC",
+   "inflation_pct": 13.42,
+   "landlocked": false,
+   "life_expectancy": 72.56,
+   "population": 25620427,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 13.57,
+   "urban_pct": 72.08
+  },
+  "TCD": {
+   "age65_pct": 2.12,
+   "area_km2": 1284000,
+   "capital": "N'Djamena",
+   "currencies": [
+    {
+     "code": "XAF",
+     "name": "Central African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇹🇩",
+   "gdp_pc_usd": 1022,
+   "income": "LIC",
+   "inflation_pct": -3.91,
+   "landlocked": true,
+   "life_expectancy": 55.24,
+   "population": 21003705,
+   "region": "Africa",
+   "subregion": "Middle Africa",
+   "unemployment_pct": 1.06,
+   "urban_pct": 27.57
+  },
+  "TGO": {
+   "age65_pct": 3.48,
+   "area_km2": 56785,
+   "capital": "Lomé",
+   "currencies": [
+    {
+     "code": "XOF",
+     "name": "West African CFA franc",
+     "symbol": "Fr"
+    }
+   ],
+   "flag": "🇹🇬",
+   "gdp_pc_usd": 1384,
+   "income": "LMC",
+   "inflation_pct": 0.43,
+   "landlocked": false,
+   "life_expectancy": 62.94,
+   "population": 8591626,
+   "region": "Africa",
+   "subregion": "Western Africa",
+   "unemployment_pct": 2,
+   "urban_pct": 44.39
+  },
+  "THA": {
+   "age65_pct": 16.02,
+   "area_km2": 513120,
+   "capital": "Bangkok",
+   "currencies": [
+    {
+     "code": "THB",
+     "name": "Thai baht",
+     "symbol": "฿"
+    }
+   ],
+   "flag": "🇹🇭",
+   "gdp_pc_usd": 8057,
+   "income": "UMC",
+   "inflation_pct": -0.13,
+   "landlocked": false,
+   "life_expectancy": 76.56,
+   "population": 71619863,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 0.78,
+   "urban_pct": 62.8
+  },
+  "TJK": {
+   "age65_pct": 4.07,
+   "area_km2": 143100,
+   "capital": "Dushanbe",
+   "currencies": [
+    {
+     "code": "TJS",
+     "name": "Tajikistani somoni",
+     "symbol": "ЅМ"
+    }
+   ],
+   "flag": "🇹🇯",
+   "gdp_pc_usd": 1637,
+   "income": "LMC",
+   "inflation_pct": 3.39,
+   "landlocked": true,
+   "life_expectancy": 71.93,
+   "population": 10786734,
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "unemployment_pct": 6.93,
+   "urban_pct": 26.16
+  },
+  "TKM": {
+   "age65_pct": 4.81,
+   "area_km2": 488100,
+   "capital": "Ashgabat",
+   "currencies": [
+    {
+     "code": "TMT",
+     "name": "Turkmenistan manat",
+     "symbol": "m"
+    }
+   ],
+   "flag": "🇹🇲",
+   "gdp_pc_usd": 6540,
+   "income": "UMC",
+   "landlocked": true,
+   "life_expectancy": 70.2,
+   "population": 7618847,
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "unemployment_pct": 4.27,
+   "urban_pct": 47.11
+  },
+  "TLS": {
+   "age65_pct": 5.23,
+   "area_km2": 14874,
+   "capital": "Dili",
+   "currencies": [
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇹🇱",
+   "gdp_pc_usd": 1341,
+   "income": "LMC",
+   "inflation_pct": 0.43,
+   "landlocked": false,
+   "life_expectancy": 67.9,
+   "population": 1418517,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 1.59,
+   "urban_pct": 28.79
+  },
+  "TON": {
+   "age65_pct": 6.85,
+   "area_km2": 747,
+   "capital": "Nuku'alofa",
+   "currencies": [
+    {
+     "code": "TOP",
+     "name": "Tongan paʻanga",
+     "symbol": "T$"
+    }
+   ],
+   "flag": "🇹🇴",
+   "gdp_pc_usd": 6547,
+   "income": "UMC",
+   "inflation_pct": 5.59,
+   "landlocked": false,
+   "life_expectancy": 73.07,
+   "population": 103742,
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "unemployment_pct": 2.01,
+   "urban_pct": 21.16
+  },
+  "TTO": {
+   "age65_pct": 12.93,
+   "area_km2": 5130,
+   "capital": "Port of Spain",
+   "currencies": [
+    {
+     "code": "TTD",
+     "name": "Trinidad and Tobago dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇹🇹",
+   "gdp_pc_usd": 18967,
+   "income": "HIC",
+   "inflation_pct": 0.99,
+   "landlocked": false,
+   "life_expectancy": 73.62,
+   "population": 1367764,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "unemployment_pct": 3.33,
+   "urban_pct": 53.97
+  },
+  "TUN": {
+   "age65_pct": 9.94,
+   "area_km2": 163610,
+   "capital": "Tunis",
+   "currencies": [
+    {
+     "code": "TND",
+     "name": "Tunisian dinar",
+     "symbol": "د.ت"
+    }
+   ],
+   "flag": "🇹🇳",
+   "gdp_pc_usd": 4657,
+   "income": "LMC",
+   "inflation_pct": 5.15,
+   "landlocked": false,
+   "life_expectancy": 76.71,
+   "population": 12348573,
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "unemployment_pct": 15.11,
+   "urban_pct": 70.7
+  },
+  "TUR": {
+   "age65_pct": 10.57,
+   "area_km2": 783562,
+   "capital": "Ankara",
+   "currencies": [
+    {
+     "code": "TRY",
+     "name": "Turkish lira",
+     "symbol": "₺"
+    }
+   ],
+   "flag": "🇹🇷",
+   "gdp_pc_usd": 18599,
+   "income": "UMC",
+   "inflation_pct": 34.88,
+   "landlocked": false,
+   "life_expectancy": 77.42,
+   "population": 85878556,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 8.52,
+   "urban_pct": 89.49
+  },
+  "TUV": {
+   "age65_pct": 7.04,
+   "area_km2": 26,
+   "capital": "Funafuti",
+   "currencies": [
+    {
+     "code": "AUD",
+     "name": "Australian dollar",
+     "symbol": "$"
+    },
+    {
+     "code": "TVD",
+     "name": "Tuvaluan dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇹🇻",
+   "gdp_pc_usd": 6041,
+   "income": "UMC",
+   "inflation_pct": 0.5,
+   "landlocked": false,
+   "life_expectancy": 67.26,
+   "population": 9492,
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "urban_pct": 65.45
+  },
+  "TWN": {
+   "area_km2": 36193,
+   "capital": "Taipei",
+   "currencies": [
+    {
+     "code": "TWD",
+     "name": "New Taiwan dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇹🇼",
+   "gdp_pc_usd": 34000,
+   "income": "HIC",
+   "landlocked": false,
+   "life_expectancy": 80.2,
+   "population": 23400000,
+   "region": "Asia",
+   "subregion": "Eastern Asia"
+  },
+  "TZA": {
+   "age65_pct": 3.04,
+   "area_km2": 945087,
+   "capital": "Dodoma",
+   "currencies": [
+    {
+     "code": "TZS",
+     "name": "Tanzanian shilling",
+     "symbol": "Sh"
+    }
+   ],
+   "flag": "🇹🇿",
+   "gdp_pc_usd": 1319,
+   "income": "LMC",
+   "inflation_pct": 3.33,
+   "landlocked": false,
+   "life_expectancy": 67.21,
+   "population": 70545865,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 1.57,
+   "urban_pct": 36.88
+  },
+  "UGA": {
+   "age65_pct": 2.23,
+   "area_km2": 241550,
+   "capital": "Kampala",
+   "currencies": [
+    {
+     "code": "UGX",
+     "name": "Ugandan shilling",
+     "symbol": "Sh"
+    }
+   ],
+   "flag": "🇺🇬",
+   "gdp_pc_usd": 1206,
+   "income": "LIC",
+   "inflation_pct": 3.58,
+   "landlocked": true,
+   "life_expectancy": 68.49,
+   "population": 51384894,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 2.75,
+   "urban_pct": 31.94
+  },
+  "UKR": {
+   "age65_pct": 18.97,
+   "area_km2": 603500,
+   "capital": "Kyiv",
+   "currencies": [
+    {
+     "code": "UAH",
+     "name": "Ukrainian hryvnia",
+     "symbol": "₴"
+    }
+   ],
+   "flag": "🇺🇦",
+   "gdp_pc_usd": 5866,
+   "income": "UMC",
+   "inflation_pct": 12.73,
+   "landlocked": false,
+   "life_expectancy": 74.69,
+   "population": 38980376,
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "unemployment_pct": 9.83,
+   "urban_pct": 69.6
+  },
+  "URY": {
+   "age65_pct": 16.28,
+   "area_km2": 181034,
+   "capital": "Montevideo",
+   "currencies": [
+    {
+     "code": "UYU",
+     "name": "Uruguayan peso",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇺🇾",
+   "gdp_pc_usd": 25216,
+   "income": "HIC",
+   "inflation_pct": 4.65,
+   "landlocked": false,
+   "life_expectancy": 78.29,
+   "population": 3384688,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 7.52,
+   "urban_pct": 95.65
+  },
+  "USA": {
+   "age65_pct": 18.39,
+   "area_km2": 9372610,
+   "capital": "Washington D.C.",
+   "currencies": [
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇺🇸",
+   "gdp_pc_usd": 90027,
+   "income": "HIC",
+   "inflation_pct": 2.95,
+   "landlocked": false,
+   "life_expectancy": 78.89,
+   "population": 341784857,
+   "region": "Americas",
+   "subregion": "North America",
+   "unemployment_pct": 4.2,
+   "urban_pct": 80.19
+  },
+  "UZB": {
+   "age65_pct": 6.07,
+   "area_km2": 447400,
+   "capital": "Tashkent",
+   "currencies": [
+    {
+     "code": "UZS",
+     "name": "Uzbekistani soʻm",
+     "symbol": "so'm"
+    }
+   ],
+   "flag": "🇺🇿",
+   "gdp_pc_usd": 3968,
+   "income": "LMC",
+   "inflation_pct": 8.8,
+   "landlocked": true,
+   "life_expectancy": 72.53,
+   "population": 37053428,
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "unemployment_pct": 4.62,
+   "urban_pct": 51.02
+  },
+  "VAT": {
+   "area_km2": 0.44,
+   "capital": "Vatican City",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇻🇦",
+   "landlocked": true,
+   "population": 800,
+   "region": "Europe",
+   "subregion": "Southern Europe"
+  },
+  "VCT": {
+   "age65_pct": 12.25,
+   "area_km2": 389,
+   "capital": "Kingstown",
+   "currencies": [
+    {
+     "code": "XCD",
+     "name": "Eastern Caribbean dollar",
+     "symbol": "$"
+    }
+   ],
+   "flag": "🇻🇨",
+   "gdp_pc_usd": 12562,
+   "income": "UMC",
+   "inflation_pct": 0.82,
+   "landlocked": false,
+   "life_expectancy": 71.38,
+   "population": 99924,
+   "region": "Americas",
+   "subregion": "Caribbean",
+   "unemployment_pct": 18,
+   "urban_pct": 47.98
+  },
+  "VEN": {
+   "age65_pct": 10.02,
+   "area_km2": 916445,
+   "capital": "Caracas",
+   "currencies": [
+    {
+     "code": "VES",
+     "name": "Venezuelan bolívar soberano",
+     "symbol": "Bs.S."
+    }
+   ],
+   "flag": "🇻🇪",
+   "gdp_pc_usd": 3495,
+   "income": "LMC",
+   "inflation_pct": 254.95,
+   "landlocked": false,
+   "life_expectancy": 72.67,
+   "population": 28516896,
+   "region": "Americas",
+   "subregion": "South America",
+   "unemployment_pct": 5.31,
+   "urban_pct": 89.32
+  },
+  "VNM": {
+   "age65_pct": 9.49,
+   "area_km2": 331212,
+   "capital": "Hanoi",
+   "currencies": [
+    {
+     "code": "VND",
+     "name": "Vietnamese đồng",
+     "symbol": "₫"
+    }
+   ],
+   "flag": "🇻🇳",
+   "gdp_pc_usd": 5066,
+   "income": "UMC",
+   "inflation_pct": 3.31,
+   "landlocked": false,
+   "life_expectancy": 74.74,
+   "population": 101598527,
+   "region": "Asia",
+   "subregion": "South-Eastern Asia",
+   "unemployment_pct": 1.52,
+   "urban_pct": 38.83
+  },
+  "VUT": {
+   "age65_pct": 4.38,
+   "area_km2": 12189,
+   "capital": "Port Vila",
+   "currencies": [
+    {
+     "code": "VUV",
+     "name": "Vanuatu vatu",
+     "symbol": "Vt"
+    }
+   ],
+   "flag": "🇻🇺",
+   "gdp_pc_usd": 4039,
+   "income": "LMC",
+   "inflation_pct": 0.66,
+   "landlocked": false,
+   "life_expectancy": 71.65,
+   "population": 335169,
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "unemployment_pct": 5.07,
+   "urban_pct": 22.32
+  },
+  "WSM": {
+   "age65_pct": 6.07,
+   "area_km2": 2842,
+   "capital": "Apia",
+   "currencies": [
+    {
+     "code": "WST",
+     "name": "Samoan tālā",
+     "symbol": "T"
+    }
+   ],
+   "flag": "🇼🇸",
+   "gdp_pc_usd": 5873,
+   "income": "UMC",
+   "inflation_pct": 2.21,
+   "landlocked": false,
+   "life_expectancy": 71.83,
+   "population": 219306,
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "unemployment_pct": 5,
+   "urban_pct": 17.51
+  },
+  "XKX": {
+   "age65_pct": 10.51,
+   "area_km2": 10908,
+   "capital": "Pristina",
+   "currencies": [
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    }
+   ],
+   "flag": "🇽🇰",
+   "gdp_pc_usd": 7899,
+   "income": "UMC",
+   "inflation_pct": 3.86,
+   "landlocked": true,
+   "life_expectancy": 78.22,
+   "population": 1576876,
+   "region": "Europe",
+   "subregion": "Southeast Europe",
+   "urban_pct": 50.93
+  },
+  "YEM": {
+   "age65_pct": 2.55,
+   "area_km2": 527968,
+   "capital": "Sana'a",
+   "currencies": [
+    {
+     "code": "YER",
+     "name": "Yemeni rial",
+     "symbol": "﷼"
+    }
+   ],
+   "flag": "🇾🇪",
+   "gdp_pc_usd": 633.89,
+   "income": "LIC",
+   "inflation_pct": 8.1,
+   "landlocked": false,
+   "life_expectancy": 69.44,
+   "population": 41773878,
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "unemployment_pct": 17.32,
+   "urban_pct": 37.03
+  },
+  "ZAF": {
+   "age65_pct": 6.89,
+   "area_km2": 1221037,
+   "capital": "Pretoria, Bloemfontein, Cape Town",
+   "currencies": [
+    {
+     "code": "ZAR",
+     "name": "South African rand",
+     "symbol": "R"
+    }
+   ],
+   "flag": "🇿🇦",
+   "gdp_pc_usd": 6598,
+   "income": "UMC",
+   "inflation_pct": 3.21,
+   "landlocked": false,
+   "life_expectancy": 66.31,
+   "population": 64747319,
+   "region": "Africa",
+   "subregion": "Southern Africa",
+   "unemployment_pct": 32.39,
+   "urban_pct": 63.82
+  },
+  "ZMB": {
+   "age65_pct": 2,
+   "area_km2": 752612,
+   "capital": "Lusaka",
+   "currencies": [
+    {
+     "code": "ZMW",
+     "name": "Zambian kwacha",
+     "symbol": "ZK"
+    }
+   ],
+   "flag": "🇿🇲",
+   "gdp_pc_usd": 1318,
+   "income": "LMC",
+   "inflation_pct": 13.91,
+   "landlocked": true,
+   "life_expectancy": 66.53,
+   "population": 21913874,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 5.92,
+   "urban_pct": 45.92
+  },
+  "ZWE": {
+   "age65_pct": 3.56,
+   "area_km2": 390757,
+   "capital": "Harare",
+   "currencies": [
+    {
+     "code": "BWP",
+     "name": "Botswana pula",
+     "symbol": "P"
+    },
+    {
+     "code": "CNY",
+     "name": "Chinese yuan",
+     "symbol": "¥"
+    },
+    {
+     "code": "EUR",
+     "name": "Euro",
+     "symbol": "€"
+    },
+    {
+     "code": "GBP",
+     "name": "British pound",
+     "symbol": "£"
+    },
+    {
+     "code": "INR",
+     "name": "Indian rupee",
+     "symbol": "₹"
+    },
+    {
+     "code": "JPY",
+     "name": "Japanese yen",
+     "symbol": "¥"
+    },
+    {
+     "code": "USD",
+     "name": "United States dollar",
+     "symbol": "$"
+    },
+    {
+     "code": "ZAR",
+     "name": "South African rand",
+     "symbol": "Rs"
+    },
+    {
+     "code": "ZWG",
+     "name": "Zimbabwe Gold",
+     "symbol": "ZiG"
+    }
+   ],
+   "flag": "🇿🇼",
+   "gdp_pc_usd": 3021,
+   "income": "LMC",
+   "inflation_pct": 104.71,
+   "landlocked": true,
+   "life_expectancy": 63.06,
+   "population": 16950795,
+   "region": "Africa",
+   "subregion": "Eastern Africa",
+   "unemployment_pct": 9.29,
+   "urban_pct": 40.5
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-08",
+  "source": "mledoze/countries; World Bank indicators (latest year, mostly 2024-25)",
+  "topic": "basics"
+ }
+}

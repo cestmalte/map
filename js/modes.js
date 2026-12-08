@@ -73,3 +73,48 @@ MODES.push({
   filterable: true,
   note: "German Federal Foreign Office. Partial = only some regions.",
 });
+
+/* ---- Numeric band modes (5 ordinal steps, DESIGN.md §2) --------------- */
+window.FMT = {
+  int: n => Math.round(n).toLocaleString("en-US"),
+  pop(n) {
+    if (n >= 1e9) return (n / 1e9).toFixed(2) + " billion";
+    if (n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1) + " million";
+    return Math.round(n).toLocaleString("en-US");
+  },
+  usd: n => "US$" + Math.round(n).toLocaleString("en-US"),
+  pct: n => (Math.abs(n) < 10 ? n.toFixed(1) : Math.round(n)) + "%",
+};
+function bandMode({ id, label, title, field, cuts, labels, fmt, note }) {
+  const colors = ["var(--seq-1)", "var(--seq-2)", "var(--seq-3)", "var(--seq-4)", "var(--seq-5)"];
+  return {
+    id, label, title, note, filterable: true,
+    legend: labels.map((l, i) => ({ key: String(i), label: l, color: colors[i] })),
+    classify: c => {
+      const v = c[field];
+      if (v == null) return null;
+      let i = 0;
+      while (i < cuts.length && v >= cuts[i]) i++;
+      return String(i);
+    },
+    value: c => (c[field] == null ? null : fmt(c[field])),
+  };
+}
+MODES.push(bandMode({
+  id: "gdp", label: "GDP per capita", title: "GDP per capita (US$)", field: "gdp_pc_usd",
+  cuts: [1500, 5000, 15000, 40000],
+  labels: ["Under $1,500", "$1,500 – 5,000", "$5,000 – 15,000", "$15,000 – 40,000", "Over $40,000"],
+  fmt: FMT.usd, note: "World Bank, latest year (mostly 2025).",
+}));
+MODES.push(bandMode({
+  id: "population", label: "Population", title: "Population", field: "population",
+  cuts: [1e6, 1e7, 5e7, 1.5e8],
+  labels: ["Under 1 million", "1 – 10 million", "10 – 50 million", "50 – 150 million", "Over 150 million"],
+  fmt: FMT.pop, note: "World Bank, 2025.",
+}));
+MODES.push(bandMode({
+  id: "inflation", label: "Inflation", title: "Inflation (consumer prices)", field: "inflation_pct",
+  cuts: [2, 5, 10, 30],
+  labels: ["Under 2%", "2 – 5%", "5 – 10%", "10 – 30%", "Over 30%"],
+  fmt: FMT.pct, note: "Yearly change, World Bank (mostly 2025).",
+}));

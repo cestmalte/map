@@ -36,7 +36,21 @@ window.Card = (() => {
     { title: "Health", rows: c => [] },
     { title: "Practical", rows: c => [] },
     { title: "People & culture", rows: c => [] },
-    { title: "Economy & population", rows: c => [] },
+    { title: "Economy & population", rows: c => {
+      const INCOME = { LIC: "Low income", LMC: "Lower-middle income", UMC: "Upper-middle income", HIC: "High income" };
+      const f = (v, fn) => (v == null ? null : esc(fn(v)));
+      return [
+        ["Population", f(c.population, FMT.pop)],
+        ["Urban population", f(c.urban_pct, FMT.pct)],
+        ["Aged 65+", f(c.age65_pct, FMT.pct)],
+        ["Life expectancy", f(c.life_expectancy, v => v.toFixed(1) + " years")],
+        ["GDP per capita", f(c.gdp_pc_usd, FMT.usd)],
+        ["Income group", c.income ? esc(INCOME[c.income] || c.income) : null],
+        ["Inflation", f(c.inflation_pct, FMT.pct)],
+        ["Unemployment", f(c.unemployment_pct, FMT.pct)],
+        ["Area", f(c.area_km2, v => FMT.int(v) + " km²")],
+      ];
+    } },
   ];
 
   function render(el, c) {
@@ -51,8 +65,8 @@ window.Card = (() => {
       badges.push(`<span class="badge"><span class="sw" style="background:${r.color}"></span>${r.icon} ${esc(r.label)}</span>`);
     }
     el.innerHTML = `
-      <h2>${esc(c.name)}</h2>
-      ${c.capital ? `<p class="sub">${esc(c.capital)}${c.region ? " · " + esc(c.region) : ""}</p>` : ""}
+      <h2>${c.flag ? c.flag + " " : ""}${esc(c.name)}</h2>
+      <p class="sub">${[c.capital && "Capital: " + esc(c.capital), esc(c.subregion || c.region || "")].filter(Boolean).join(" · ")}</p>
       <div class="badges">${badges.join("")}</div>
       ${SECTIONS.map(s => `<h3>${s.title}</h3>${kv(s.rows(c))}`).join("")}
       <h3>Sources</h3><p class="small">${sourcesHtml()}</p>`;

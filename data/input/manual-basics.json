@@ -1,0 +1,10 @@
+{
+ "_note": "Countries missing from the open datasets. Approximate values; sources in 'source'.",
+ "CYN": {"capital": "North Nicosia", "region": "Europe", "subregion": "Southern Europe",
+         "currencies": [{"code": "TRY", "name": "Turkish lira", "symbol": "₺"}],
+         "population": 390000, "gdp_pc_usd": 16000, "landlocked": false,
+         "source": "TRNC 2021 census (382,836); GDP per capita approximate"},
+ "TWN": {"population": 23400000, "gdp_pc_usd": 34000, "income": "HIC", "life_expectancy": 80.2,
+         "source": "Taiwan DGBAS / Ministry of the Interior 2024-25 (not in World Bank data)"},
+ "VAT": {"population": 800, "source": "Vatican City State (approx.)"}
+}
