@@ -1,0 +1,604 @@
+{
+ "countries": {
+  "AFG": {
+   "risk": "warning"
+  },
+  "AGO": {
+   "risk": "none"
+  },
+  "ALB": {
+   "risk": "none"
+  },
+  "AND": {
+   "risk": "none"
+  },
+  "ARE": {
+   "risk": "none"
+  },
+  "ARG": {
+   "risk": "none"
+  },
+  "ARM": {
+   "risk": "partial"
+  },
+  "ATG": {
+   "risk": "none"
+  },
+  "AUS": {
+   "risk": "none"
+  },
+  "AUT": {
+   "risk": "none"
+  },
+  "AZE": {
+   "risk": "partial"
+  },
+  "BDI": {
+   "risk": "partial"
+  },
+  "BEL": {
+   "risk": "none"
+  },
+  "BEN": {
+   "risk": "partial"
+  },
+  "BFA": {
+   "risk": "partial"
+  },
+  "BGD": {
+   "risk": "none"
+  },
+  "BGR": {
+   "risk": "none"
+  },
+  "BHR": {
+   "risk": "none"
+  },
+  "BHS": {
+   "risk": "none"
+  },
+  "BIH": {
+   "risk": "none"
+  },
+  "BLR": {
+   "risk": "warning"
+  },
+  "BLZ": {
+   "risk": "none"
+  },
+  "BOL": {
+   "risk": "none"
+  },
+  "BRA": {
+   "risk": "none"
+  },
+  "BRB": {
+   "risk": "none"
+  },
+  "BRN": {
+   "risk": "none"
+  },
+  "BTN": {
+   "risk": "none"
+  },
+  "BWA": {
+   "risk": "none"
+  },
+  "CAF": {
+   "risk": "warning"
+  },
+  "CAN": {
+   "risk": "none"
+  },
+  "CHE": {
+   "risk": "none"
+  },
+  "CHL": {
+   "risk": "none"
+  },
+  "CHN": {
+   "risk": "none"
+  },
+  "CIV": {
+   "risk": "partial"
+  },
+  "CMR": {
+   "risk": "partial"
+  },
+  "COD": {
+   "risk": "partial"
+  },
+  "COG": {
+   "risk": "none"
+  },
+  "COL": {
+   "risk": "partial"
+  },
+  "COM": {
+   "risk": "none"
+  },
+  "CPV": {
+   "risk": "none"
+  },
+  "CRI": {
+   "risk": "none"
+  },
+  "CUB": {
+   "risk": "none"
+  },
+  "CYN": {
+   "risk": "none"
+  },
+  "CYP": {
+   "risk": "none"
+  },
+  "CZE": {
+   "risk": "none"
+  },
+  "DEU": {
+   "risk": "home"
+  },
+  "DJI": {
+   "risk": "none"
+  },
+  "DMA": {
+   "risk": "none"
+  },
+  "DNK": {
+   "risk": "none"
+  },
+  "DOM": {
+   "risk": "none"
+  },
+  "DZA": {
+   "risk": "partial"
+  },
+  "ECU": {
+   "risk": "none"
+  },
+  "EGY": {
+   "risk": "partial"
+  },
+  "ERI": {
+   "risk": "partial"
+  },
+  "ESP": {
+   "risk": "none"
+  },
+  "EST": {
+   "risk": "none"
+  },
+  "ETH": {
+   "risk": "partial"
+  },
+  "FIN": {
+   "risk": "none"
+  },
+  "FJI": {
+   "risk": "none"
+  },
+  "FRA": {
+   "risk": "none"
+  },
+  "FSM": {
+   "risk": "none"
+  },
+  "GAB": {
+   "risk": "none"
+  },
+  "GBR": {
+   "risk": "none"
+  },
+  "GEO": {
+   "risk": "none"
+  },
+  "GHA": {
+   "risk": "partial"
+  },
+  "GIN": {
+   "risk": "none"
+  },
+  "GMB": {
+   "risk": "none"
+  },
+  "GNB": {
+   "risk": "none"
+  },
+  "GNQ": {
+   "risk": "none"
+  },
+  "GRC": {
+   "risk": "none"
+  },
+  "GRD": {
+   "risk": "none"
+  },
+  "GTM": {
+   "risk": "none"
+  },
+  "GUY": {
+   "risk": "none"
+  },
+  "HND": {
+   "risk": "none"
+  },
+  "HRV": {
+   "risk": "none"
+  },
+  "HTI": {
+   "risk": "warning"
+  },
+  "HUN": {
+   "risk": "none"
+  },
+  "IDN": {
+   "risk": "none"
+  },
+  "IND": {
+   "risk": "partial"
+  },
+  "IRL": {
+   "risk": "none"
+  },
+  "IRN": {
+   "risk": "warning"
+  },
+  "IRQ": {
+   "risk": "warning"
+  },
+  "ISL": {
+   "risk": "none"
+  },
+  "ISR": {
+   "risk": "none"
+  },
+  "ITA": {
+   "risk": "none"
+  },
+  "JAM": {
+   "risk": "none"
+  },
+  "JOR": {
+   "risk": "none"
+  },
+  "JPN": {
+   "risk": "partial"
+  },
+  "KAZ": {
+   "risk": "none"
+  },
+  "KEN": {
+   "risk": "partial"
+  },
+  "KGZ": {
+   "risk": "none"
+  },
+  "KHM": {
+   "risk": "partial"
+  },
+  "KIR": {
+   "risk": "none"
+  },
+  "KNA": {
+   "risk": "none"
+  },
+  "KOR": {
+   "risk": "none"
+  },
+  "KWT": {
+   "risk": "none"
+  },
+  "LAO": {
+   "risk": "none"
+  },
+  "LBN": {
+   "risk": "partial"
+  },
+  "LBR": {
+   "risk": "none"
+  },
+  "LBY": {
+   "risk": "warning"
+  },
+  "LCA": {
+   "risk": "none"
+  },
+  "LIE": {
+   "risk": "none"
+  },
+  "LKA": {
+   "risk": "none"
+  },
+  "LSO": {
+   "risk": "none"
+  },
+  "LTU": {
+   "risk": "none"
+  },
+  "LUX": {
+   "risk": "none"
+  },
+  "LVA": {
+   "risk": "none"
+  },
+  "MAR": {
+   "risk": "none"
+  },
+  "MCO": {
+   "risk": "none"
+  },
+  "MDA": {
+   "risk": "none"
+  },
+  "MDG": {
+   "risk": "none"
+  },
+  "MDV": {
+   "risk": "none"
+  },
+  "MEX": {
+   "risk": "none"
+  },
+  "MHL": {
+   "risk": "none"
+  },
+  "MKD": {
+   "risk": "none"
+  },
+  "MLI": {
+   "risk": "warning"
+  },
+  "MLT": {
+   "risk": "none"
+  },
+  "MMR": {
+   "risk": "warning"
+  },
+  "MNE": {
+   "risk": "none"
+  },
+  "MNG": {
+   "risk": "none"
+  },
+  "MOZ": {
+   "risk": "partial"
+  },
+  "MRT": {
+   "risk": "partial"
+  },
+  "MUS": {
+   "risk": "none"
+  },
+  "MWI": {
+   "risk": "none"
+  },
+  "MYS": {
+   "risk": "none"
+  },
+  "NAM": {
+   "risk": "none"
+  },
+  "NER": {
+   "risk": "warning"
+  },
+  "NGA": {
+   "risk": "partial"
+  },
+  "NIC": {
+   "risk": "none"
+  },
+  "NLD": {
+   "risk": "none"
+  },
+  "NOR": {
+   "risk": "none"
+  },
+  "NPL": {
+   "risk": "none"
+  },
+  "NRU": {
+   "risk": "none"
+  },
+  "NZL": {
+   "risk": "none"
+  },
+  "OMN": {
+   "risk": "none"
+  },
+  "PAK": {
+   "risk": "partial"
+  },
+  "PAN": {
+   "risk": "none"
+  },
+  "PER": {
+   "risk": "none"
+  },
+  "PHL": {
+   "risk": "partial"
+  },
+  "PLW": {
+   "risk": "none"
+  },
+  "PNG": {
+   "risk": "none"
+  },
+  "POL": {
+   "risk": "none"
+  },
+  "PRK": {
+   "risk": "none"
+  },
+  "PRT": {
+   "risk": "none"
+  },
+  "PRY": {
+   "risk": "none"
+  },
+  "PSE": {
+   "risk": "warning"
+  },
+  "QAT": {
+   "risk": "none"
+  },
+  "ROU": {
+   "risk": "none"
+  },
+  "RUS": {
+   "risk": "warning"
+  },
+  "RWA": {
+   "risk": "none"
+  },
+  "SAU": {
+   "risk": "warning"
+  },
+  "SDN": {
+   "risk": "warning"
+  },
+  "SEN": {
+   "risk": "none"
+  },
+  "SGP": {
+   "risk": "none"
+  },
+  "SLB": {
+   "risk": "none"
+  },
+  "SLE": {
+   "risk": "none"
+  },
+  "SLV": {
+   "risk": "none"
+  },
+  "SMR": {
+   "risk": "none"
+  },
+  "SOM": {
+   "risk": "warning"
+  },
+  "SRB": {
+   "risk": "none"
+  },
+  "SSD": {
+   "risk": "warning"
+  },
+  "STP": {
+   "risk": "none"
+  },
+  "SUR": {
+   "risk": "none"
+  },
+  "SVK": {
+   "risk": "none"
+  },
+  "SVN": {
+   "risk": "none"
+  },
+  "SWE": {
+   "risk": "none"
+  },
+  "SWZ": {
+   "risk": "none"
+  },
+  "SYC": {
+   "risk": "none"
+  },
+  "SYR": {
+   "risk": "warning"
+  },
+  "TCD": {
+   "risk": "partial"
+  },
+  "TGO": {
+   "risk": "partial"
+  },
+  "THA": {
+   "risk": "partial"
+  },
+  "TJK": {
+   "risk": "none"
+  },
+  "TKM": {
+   "risk": "none"
+  },
+  "TLS": {
+   "risk": "none"
+  },
+  "TON": {
+   "risk": "none"
+  },
+  "TTO": {
+   "risk": "none"
+  },
+  "TUN": {
+   "risk": "none"
+  },
+  "TUR": {
+   "risk": "none"
+  },
+  "TUV": {
+   "risk": "none"
+  },
+  "TWN": {
+   "risk": "none"
+  },
+  "TZA": {
+   "risk": "none"
+  },
+  "UGA": {
+   "risk": "none"
+  },
+  "UKR": {
+   "risk": "warning"
+  },
+  "URY": {
+   "risk": "none"
+  },
+  "USA": {
+   "risk": "none"
+  },
+  "UZB": {
+   "risk": "none"
+  },
+  "VAT": {
+   "risk": "none"
+  },
+  "VCT": {
+   "risk": "none"
+  },
+  "VEN": {
+   "risk": "partial"
+  },
+  "VNM": {
+   "risk": "none"
+  },
+  "VUT": {
+   "risk": "none"
+  },
+  "WSM": {
+   "risk": "none"
+  },
+  "XKX": {
+   "risk": "none"
+  },
+  "YEM": {
+   "risk": "warning"
+  },
+  "ZAF": {
+   "risk": "none"
+  },
+  "ZMB": {
+   "risk": "none"
+  },
+  "ZWE": {
+   "risk": "none"
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-07",
+  "note": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/reise-und-sicherheitshinweise",
+  "source": "Auswärtiges Amt travel warnings (open data)",
+  "topic": "risk"
+ }
+}

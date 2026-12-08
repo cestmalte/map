@@ -23,7 +23,15 @@ window.Card = (() => {
       }
       return rows;
     } },
-    { title: "Safety", rows: c => [] },
+    { title: "Safety", rows: c => {
+      if (!c.risk || c.risk === "home") return [];
+      const r = RISK.info[c.risk];
+      const meta = (window.DATA_META?.sources || []).find(s => s.topic === "risk");
+      return [
+        ["Auswärtiges Amt", `${r.icon ? r.icon + " " : ""}${esc(r.long)}`],
+        ["Details", `<a href="${esc(meta?.note || "https://www.auswaertiges-amt.de")}" target="_blank" rel="noopener">Reise- und Sicherheitshinweise ↗</a>`],
+      ];
+    } },
     { title: "Money", rows: c => [] },
     { title: "Health", rows: c => [] },
     { title: "Practical", rows: c => [] },
@@ -38,6 +46,10 @@ window.Card = (() => {
         ? `<span class="badge"><span class="sw" style="background:var(--red)"></span>Visited</span>`
         : `<span class="badge">Not visited yet</span>`,
     ];
+    if (c.risk && c.risk !== "none" && c.risk !== "home") {
+      const r = RISK.info[c.risk];
+      badges.push(`<span class="badge"><span class="sw" style="background:${r.color}"></span>${r.icon} ${esc(r.label)}</span>`);
+    }
     el.innerHTML = `
       <h2>${esc(c.name)}</h2>
       ${c.capital ? `<p class="sub">${esc(c.capital)}${c.region ? " · " + esc(c.region) : ""}</p>` : ""}

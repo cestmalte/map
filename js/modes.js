@@ -53,3 +53,23 @@ for (const [pp, flag, who] of [["de", "🇩🇪", "German"], ["pl", "🇵🇱", 
     note: "Tourist stays. Check official sources before travel.",
   });
 }
+
+/* ---- Risk (Auswärtiges Amt) ------------------------------------------- */
+window.RISK = {
+  info: {
+    warning: { label: "Travel warning", long: "Travel warning for the whole country", icon: "⛔", color: "var(--risk-full)" },
+    partial: { label: "Partial travel warning", long: "Travel warning for parts of the country", icon: "⚠", color: "var(--risk-partial)" },
+    none: { label: "No travel warning", long: "No travel warning (general safety advice applies)", icon: "", color: "var(--land-empty)" },
+    home: { label: "Home", long: "Your home country", icon: "", color: "var(--land-empty)" },
+  },
+};
+MODES.push({
+  id: "risk",
+  label: "Risk level (Auswärtiges Amt)",
+  title: "Risk · Auswärtiges Amt",
+  legend: ["warning", "partial", "none"].map(k => ({ key: k, label: `${RISK.info[k].icon} ${RISK.info[k].label}`.trim(), color: RISK.info[k].color })),
+  classify: c => (c.risk === "home" ? "none" : c.risk ?? null),
+  value: c => (c.risk ? RISK.info[c.risk].label : null),
+  filterable: true,
+  note: "German Federal Foreign Office. Partial = only some regions.",
+});
