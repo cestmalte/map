@@ -1,0 +1,2088 @@
+{
+ "countries": {
+  "AFG": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "AGO": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "ALB": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "AND": {
+   "vax_high": [],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "ARE": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "ARG": {
+   "vax_high": [
+    "Hepatitis A",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "ARM": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "ATG": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "AUS": {
+   "vax_high": [],
+   "vax_rec": [
+    "Japanese encephalitis"
+   ],
+   "vax_required": []
+  },
+  "AUT": {
+   "vax_high": [],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "AZE": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "BDI": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "BEL": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "BEN": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "BFA": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "BGD": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "BGR": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "BHR": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "BHS": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "BIH": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "BLR": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Tick-borne encephalitis",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "BLZ": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "BOL": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "BRA": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_required": []
+  },
+  "BRB": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "BRN": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Japanese encephalitis",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "BTN": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "BWA": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "CAF": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "CAN": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "CHE": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "CHL": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "CHN": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies",
+    "Tick-borne encephalitis",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "CIV": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "CMR": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "COD": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "COG": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "COL": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "COM": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "CPV": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "CRI": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "CUB": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "CYN": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_note": "Based on CDC advice for Cyprus",
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "CYP": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "CZE": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "DEU": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Polio booster",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "DJI": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "DMA": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "DNK": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "DOM": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "DZA": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "ECU": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "EGY": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "ERI": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies",
+    "Yellow fever"
+   ],
+   "vax_required": []
+  },
+  "ESP": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "EST": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "ETH": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "FIN": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "FJI": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "FRA": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "FSM": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "GAB": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "GBR": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Polio booster",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "GEO": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "GHA": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "GIN": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "GMB": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "GNB": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "GNQ": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "GRC": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "GRD": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "GTM": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "GUY": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "HND": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "HRV": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "HTI": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "HUN": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "IDN": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "IND": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "IRL": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "IRN": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "IRQ": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "ISL": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "ISR": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Polio booster",
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "ITA": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "JAM": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "JOR": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "JPN": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Japanese encephalitis",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "KAZ": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Tick-borne encephalitis",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "KEN": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "KGZ": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Tick-borne encephalitis",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "KHM": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "KIR": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "KNA": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "KOR": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Tick-borne encephalitis",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "KWT": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "LAO": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "LBN": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "LBR": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "LBY": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "LCA": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "LIE": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "LKA": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "LSO": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "LTU": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "LUX": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "LVA": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "MAR": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "MCO": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "MDA": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "MDG": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "MDV": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "MEX": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "MHL": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "MKD": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "MLI": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "MLT": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "MMR": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "MNE": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "MNG": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Tick-borne encephalitis",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "MOZ": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "MRT": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "MUS": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "MWI": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "MYS": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "NAM": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "NER": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "NGA": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "NIC": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "NLD": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "NOR": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "NPL": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "NRU": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "NZL": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "OMN": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "PAK": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Japanese encephalitis",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "PAN": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "PER": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "PHL": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "PLW": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "PNG": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Polio booster"
+   ],
+   "vax_required": []
+  },
+  "POL": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "PRK": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "PRT": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "PRY": {
+   "vax_high": [
+    "Hepatitis A",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "PSE": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_note": "Based on CDC advice for Israel",
+   "vax_rec": [
+    "Polio booster",
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "QAT": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "ROU": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "RUS": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "RWA": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Rabies",
+    "Yellow fever"
+   ],
+   "vax_required": []
+  },
+  "SAU": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "SDN": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "SEN": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "SGP": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "SLB": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "SLE": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "SLV": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "SMR": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A"
+   ],
+   "vax_required": []
+  },
+  "SOM": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Polio booster",
+    "Rabies",
+    "Yellow fever"
+   ],
+   "vax_required": []
+  },
+  "SRB": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "SSD": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "STP": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Yellow fever"
+   ],
+   "vax_required": []
+  },
+  "SUR": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "SVK": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "SVN": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "SWE": {
+   "vax_high": [],
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "SWZ": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "SYC": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "SYR": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "TCD": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "TGO": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "THA": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "TJK": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "TKM": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "TLS": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "TON": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "TTO": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid",
+    "Yellow fever"
+   ],
+   "vax_required": []
+  },
+  "TUN": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "TUR": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "TUV": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "TWN": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis"
+   ],
+   "vax_required": []
+  },
+  "TZA": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Polio booster",
+    "Rabies",
+    "Yellow fever"
+   ],
+   "vax_required": []
+  },
+  "UGA": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Meningococcal",
+    "Rabies"
+   ],
+   "vax_required": [
+    "Yellow fever"
+   ]
+  },
+  "UKR": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "URY": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "USA": {
+   "vax_high": [],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "UZB": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "VAT": {
+   "vax_high": [],
+   "vax_note": "Based on CDC advice for Italy",
+   "vax_rec": [
+    "Hepatitis A",
+    "Tick-borne encephalitis"
+   ],
+   "vax_required": []
+  },
+  "VCT": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "VEN": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Yellow fever"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "VNM": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Japanese encephalitis",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "VUT": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "WSM": {
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "XKX": {
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [],
+   "vax_required": []
+  },
+  "YEM": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Polio booster",
+    "Rabies"
+   ],
+   "vax_required": []
+  },
+  "ZAF": {
+   "malaria": "some",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  },
+  "ZMB": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A",
+    "Typhoid"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Polio booster",
+    "Rabies",
+    "Yellow fever"
+   ],
+   "vax_required": []
+  },
+  "ZWE": {
+   "malaria": "all",
+   "vax_high": [
+    "Hepatitis A"
+   ],
+   "vax_rec": [
+    "Cholera",
+    "Rabies",
+    "Typhoid"
+   ],
+   "vax_required": []
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-08",
+  "source": "CDC Travelers' Health destination pages; WHO yellow fever list",
+  "topic": "health"
+ }
+}

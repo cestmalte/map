@@ -44,7 +44,18 @@ window.Card = (() => {
       if (c.tip) rows.push(["Tipping", `${esc(TIP.text[c.tip])}${est}${c.tip_note ? `<br><span class="small">${esc(c.tip_note)}</span>` : ""}`]);
       return rows;
     } },
-    { title: "Health", rows: c => [] },
+    { title: "Health", rows: c => {
+      if (!c.vax_high && !c.vax_rec) return [];
+      const list = a => (a && a.length ? esc(a.join(", ")) : `<span class="small">—</span>`);
+      const rows = [
+        ["Required", c.vax_required?.length ? `<strong>${list(c.vax_required)}</strong> <span class="small">certificate</span>` : `<span class="small">None</span>`],
+        ["Highly recommended", list(c.vax_high)],
+        ["Recommended", list(c.vax_rec)],
+      ];
+      if (c.malaria) rows.push(["Malaria", c.malaria === "all" ? "Preventive medicine advised throughout" : "Preventive medicine advised in some areas"]);
+      rows.push(["", `<span class="small">${c.vax_note ? esc(c.vax_note) + ". " : ""}Routine vaccines (MMR, tetanus, hepatitis B) assumed. Check with a travel doctor.</span>`]);
+      return rows;
+    } },
     { title: "Practical", rows: c => {
       const rows = [];
       if (c.plugs) {

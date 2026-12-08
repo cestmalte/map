@@ -110,7 +110,7 @@ input[type="search"] { width: 220px; }
   background: var(--paper); border: 1px solid var(--rule); color: var(--ink);
 }
 .badge .sw { width: 8px; height: 8px; border-radius: 50%; }
-.kv { display: grid; grid-template-columns: 140px 1fr; gap: var(--s1) var(--s3); margin: 0; }
+.kv { display: grid; grid-template-columns: 150px 1fr; gap: var(--s1) var(--s3); margin: 0; }
 .kv dt { color: var(--muted); }
 .kv dd { margin: 0; font-variant-numeric: tabular-nums; }
 .estimate { font-size: 11px; color: var(--muted); border: 1px solid var(--rule); border-radius: var(--radius-sm); padding: 0 var(--s1); margin-left: var(--s1); }

@@ -262,3 +262,39 @@ MODES.push(bandMode({
   labels: ["1 · Reserved", "2", "3 · Polite but reserved", "4 · Friendly", "5 · Very warm"],
   fmt: v => `${v} / 5`, note: "Subjective estimate from expat surveys and travel reports.",
 }));
+
+/* ---- Health: vaccines & malaria --------------------------------------- */
+MODES.push({
+  id: "vaccines", label: "Vaccines", title: "Travel vaccines (beyond routine)", filterable: true,
+  legend: [
+    { key: "few", label: "Optional ones only", color: "var(--seq-1)" },
+    { key: "hepa", label: "Hepatitis A advised", color: "var(--seq-2)" },
+    { key: "high", label: "Several advised (e.g. typhoid)", color: "var(--seq-4)" },
+    { key: "req", label: "Yellow fever required", color: "var(--seq-5)" },
+  ],
+  classify: c => {
+    if (!c.vax_high && !c.vax_rec) return null;
+    if (c.vax_required?.length) return "req";
+    const others = (c.vax_high || []).filter(v => v !== "Hepatitis A");
+    if (others.length) return "high";
+    if (c.vax_high?.length) return "hepa";
+    return "few";
+  },
+  value: c => {
+    if (c.vax_required?.length) return "Yellow fever certificate required";
+    if (c.vax_high?.length) return "Highly rec.: " + c.vax_high.join(", ");
+    if (c.vax_rec?.length) return "Optional: " + c.vax_rec.join(", ");
+    return "Routine vaccines only";
+  },
+  note: "CDC Travelers' Health. See a travel doctor 4–6 weeks before you go.",
+});
+MODES.push({
+  id: "malaria", label: "Malaria risk", title: "Malaria (CDC: medicine advised)", filterable: true,
+  legend: [
+    { key: "no", label: "No preventive medicine needed", color: "var(--seq-1)" },
+    { key: "some", label: "In some areas", color: "var(--seq-3)" },
+    { key: "all", label: "Throughout the country", color: "var(--seq-5)" },
+  ],
+  classify: c => (c.vax_high || c.vax_rec ? (c.malaria || "no") : null),
+  value: c => ({ all: "Malaria medicine advised everywhere", some: "Malaria medicine advised in some areas" }[c.malaria] || "No malaria medicine needed"),
+});
