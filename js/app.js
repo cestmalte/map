@@ -252,7 +252,7 @@
     ["Entry & safety", ["visa-de", "visa-pl", "risk", "peace", "lgbt"]],
     ["Weather", ["weather", "sun"]],
     ["Money", ["fx", "budget", "tipping"]],
-    ["Health", ["vaccines", "malaria"]],
+    ["Health", ["vaccines", "malaria", "air"]],
     ["Practical", ["plugs", "drive", "moto", "timezone"]],
     ["People & culture", ["langfamily", "religion", "friendly", "english"]],
     ["Economy & population", ["gdp", "population", "inflation"]],

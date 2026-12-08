@@ -68,6 +68,7 @@ window.Card = (() => {
         ["Highly recommended", list(c.vax_high)],
         ["Recommended", list(c.vax_rec)],
       ];
+      if (c.pm25 != null) rows.push(["City air (PM2.5)", `${c.pm25.toFixed(1)} µg/m³ <span class="small">${(c.pm25 / 5).toFixed(1)}× WHO guideline, IQAir 2025</span>`]);
       if (c.malaria) rows.push(["Malaria", c.malaria === "all" ? "Preventive medicine advised throughout" : "Preventive medicine advised in some areas"]);
       rows.push(["", `<span class="small">${c.vax_note ? esc(c.vax_note) + ". " : ""}Routine vaccines (MMR, tetanus, hepatitis B) assumed. Check with a travel doctor.</span>`]);
       return rows;

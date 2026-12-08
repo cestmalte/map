@@ -38,3 +38,5 @@ Researched estimate in `data/input/motorbike.csv` (overrides with notes); other 
 - Climate: `data/input/climate-*.csv`, taken from Wikipedia climate tables (the cloud build box can't reach climate APIs). `climate-city.csv` (one city, all three series) wins over the list files. Small island states have no data.
 - English (EF EPI 2025), Global Peace Index 2026, Equaldex: snapshots in `data/input/`, refresh by replacing the CSVs. Names are matched by `scripts/names.py`.
 - Time zone: IANA `zone.tab` (system tzdata), the zone closest to the capital.
+- Religion detail (`build_religion.py`): Pew 2020 breakdown (`religion-pew-2020.csv`) and main branch (`religion-branch.csv`).
+- Air pollution: IQAir 2025 country PM2.5 (`iqair-2025.csv`), built in `build_indices.py`.

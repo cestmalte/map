@@ -495,3 +495,21 @@ MODES.push({
   filterable: true,
   note: "Capital's time zone in January. Summer time shifts some countries by an hour (see the card).",
 });
+
+MODES.push({
+  id: "air",
+  label: "Air pollution in cities (PM2.5)",
+  title: "City air pollution · PM2.5 2025",
+  legend: [
+    { key: "0", label: "Up to 5 µg/m³ (meets WHO)", color: "var(--div-pos-2)" },
+    { key: "1", label: "5–10", color: "var(--div-pos-1)" },
+    { key: "2", label: "10–15", color: "var(--div-mid)" },
+    { key: "3", label: "15–25", color: "var(--div-neg-1)" },
+    { key: "4", label: "25–50", color: "var(--div-neg-2)" },
+    { key: "5", label: "Over 50", color: "var(--div-neg-3)" },
+  ],
+  classify: c => (c.pm25 == null ? null : cutIndex(c.pm25, [5.05, 10.05, 15.05, 25.05, 50.05])),
+  value: c => (c.pm25 == null ? null : `${c.pm25.toFixed(1)} µg/m³ · ${(c.pm25 / 5).toFixed(1)}× the WHO guideline`),
+  filterable: true,
+  note: "IQAir World Air Quality Report 2025: yearly average of the country's monitored cities. Winter and burning season are often much worse (e.g. northern Thailand in March).",
+});
