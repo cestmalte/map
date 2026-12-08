@@ -10,7 +10,7 @@
 </head>
 <body>
   <header class="topbar">
-    <h1 class="brand"><a href="/">c’est malte</a> <span>· World map</span></h1>
+    <h1 class="brand"><a href="/">c’est malte</a> <span><button id="egg" class="egg" type="button" title="Psst… press 7">·</button> World map</span></h1>
     <label class="control">
       <span class="control-label">Colour by</span>
       <select id="mode"></select>
@@ -29,6 +29,7 @@
     <section class="map-wrap" aria-label="World map">
       <svg id="map" role="img" aria-label="World map coloured by the selected metric"></svg>
       <div id="tooltip" class="tooltip" hidden></div>
+      <div id="wonder-note" class="wonder-note" hidden></div>
       <aside id="legend" class="legend" aria-label="Legend"></aside>
       <div class="zoom">
         <button id="zoom-in" aria-label="Zoom in">+</button>

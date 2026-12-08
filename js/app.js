@@ -1,11 +1,13 @@
 /* World map: drawing, zoom, hover, selection, legend. Data-agnostic:
    everything country-specific comes from data/*.json and js/modes.js. */
 (async function () {
-  const [topo, entities, visited, countryData] = await Promise.all([
-    d3.json("data/world.topo.json"),
-    d3.json("data/entities.json"),
-    d3.json("data/visited.json"),
-    d3.json("data/countries.json").catch(() => ({})),
+  const BASE = window.MAP_BASE || "";  // map2 lives elsewhere and loads data from /map/
+  const [topo, entities, visited, countryData, WONDERS] = await Promise.all([
+    d3.json(BASE + "data/world.topo.json"),
+    d3.json(BASE + "data/entities.json"),
+    d3.json(BASE + "data/visited.json"),
+    d3.json(BASE + "data/countries.json").catch(() => ({})),
+    d3.json(BASE + "data/wonders.json").catch(() => []),
   ]);
 
   // ---- data model -------------------------------------------------------
@@ -50,6 +52,7 @@
   const countryLayer = g.append("g");
   const hatchLayer = g.append("g").attr("class", "visited-hatch");
   const dotLayer = g.append("g");
+  const wonderLayer = g.append("g").attr("class", "wonders").style("display", "none");
 
   const countryPaths = countryLayer.selectAll("path").data(shapes).join("path")
     .attr("class", d => "country" + (d.properties.id ? " clickable" : " inactive"))
@@ -69,6 +72,7 @@
     countryPaths.attr("d", path);
     hatchPaths.attr("d", path);
     buildDots();
+    placeWonders();
   }
 
   // Tiny countries get a clickable dot (DESIGN.md §5)
@@ -96,7 +100,39 @@
   // dots shrink with zoom and disappear once the real shape is big enough to click
   function sizeDots() {
     if (dots) dots.attr("r", 3.5 / state.k).style("display", d => d.area * state.k * state.k > 60 ? "none" : null);
+    if (stars) stars.attr("transform", d => `translate(${d.xy}) scale(${1 / state.k})`);
   }
+
+  // ---- easter egg: the New Seven Wonders (press 7) ------------------------
+  let stars;
+  const starPath = d3.symbol(d3.symbolStar, 170)();
+  function placeWonders() {
+    WONDERS.forEach(w => { w.xy = projection([w.lon, w.lat]); });
+    stars = wonderLayer.selectAll("path").data(WONDERS).join("path")
+      .attr("class", d => "wonder" + (d.visited ? " seen" : "")).attr("d", starPath)
+      .on("mousemove", (ev, d) => {
+        ev.stopPropagation();
+        tooltip.innerHTML = `<strong>${Card.esc(d.name)}</strong> <span class="tt-value">(${Card.esc(COUNTRIES[d.country].name)})</span><br>` +
+          `<span class="tt-value">${d.visited ? "✓ Been there" : "Still to explore"}</span>`;
+        const box = svg.node().getBoundingClientRect();
+        tooltip.style.left = (ev.clientX - box.left + 14) + "px";
+        tooltip.style.top = (ev.clientY - box.top + 14) + "px";
+        tooltip.hidden = false;
+        setHover(null);
+      })
+      .on("mouseleave", () => { tooltip.hidden = true; })
+      .on("click", (ev, d) => { ev.stopPropagation(); select(d.country); });
+    sizeDots();
+  }
+  const wonderNote = document.getElementById("wonder-note");
+  function toggleWonders(on = wonderLayer.style("display") === "none") {
+    wonderLayer.style("display", on ? null : "none");
+    const n = WONDERS.filter(w => w.visited).length;
+    wonderNote.innerHTML = `<strong>✦ New Seven Wonders</strong> · ${n} of ${WONDERS.length} visited` +
+      `<span>${WONDERS.filter(w => !w.visited).map(w => Card.esc(w.name)).join(" and ")} still to go. Press 7 to hide.</span>`;
+    wonderNote.hidden = !on;
+  }
+  document.getElementById("egg").onclick = () => toggleWonders();
 
   // ---- zoom -------------------------------------------------------------
   const zoom = d3.zoom().scaleExtent([1, 16]).on("zoom", ev => {
@@ -228,6 +264,7 @@
   });
   document.addEventListener("keydown", ev => {
     if (ev.key === "Escape") select(null);
+    if (ev.key === "7" && document.activeElement !== search) toggleWonders();
     if (ev.key === "/" && document.activeElement !== search) { ev.preventDefault(); search.focus(); }
   });
 
