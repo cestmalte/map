@@ -255,7 +255,7 @@
     ["Health", ["vaccines", "malaria", "air"]],
     ["Practical", ["plugs", "drive", "moto", "timezone"]],
     ["People & culture", ["langfamily", "religion", "friendly", "english"]],
-    ["Economy & population", ["gdp", "population", "inflation"]],
+    ["Economy & population", ["gdp", "population", "inflation", "life"]],
   ];
   const byId = new Map(MODES.map(m => [m.id, m]));
   const grouped = new Set(GROUPS.flatMap(g => g[1]));

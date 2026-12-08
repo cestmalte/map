@@ -513,3 +513,10 @@ MODES.push({
   filterable: true,
   note: "IQAir World Air Quality Report 2025: yearly average of the country's monitored cities. Winter and burning season are often much worse (e.g. northern Thailand in March).",
 });
+
+MODES.push(bandMode({
+  id: "life", label: "Life expectancy", title: "Life expectancy at birth", field: "life_expectancy",
+  cuts: [65, 70, 75, 80],
+  labels: ["Under 65 years", "65–70", "70–75", "75–80", "Over 80"],
+  fmt: v => `${v.toFixed(1)} years`, note: "World Bank, latest year (mostly 2023).",
+}));
