@@ -40,3 +40,4 @@ Researched estimate in `data/input/motorbike.csv` (overrides with notes); other 
 - Time zone: IANA `zone.tab` (system tzdata), the zone closest to the capital.
 - Religion detail (`build_religion.py`): Pew 2020 breakdown (`religion-pew-2020.csv`) and main branch (`religion-branch.csv`).
 - Air pollution: IQAir 2025 country PM2.5 (`iqair-2025.csv`), built in `build_indices.py`.
+- Median age: CIA World Factbook 2024 via Wikipedia (`median-age-2024.csv`), built in `build_indices.py`.

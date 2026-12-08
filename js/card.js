@@ -113,6 +113,7 @@ window.Card = (() => {
       return [
         ["Population", f(c.population, FMT.pop)],
         ["Urban population", f(c.urban_pct, FMT.pct)],
+        ["Median age", f(c.median_age, v => v.toFixed(1) + " years")],
         ["Aged 65+", f(c.age65_pct, FMT.pct)],
         ["Life expectancy", f(c.life_expectancy, v => v.toFixed(1) + " years")],
         ["GDP per capita", f(c.gdp_pc_usd, FMT.usd)],

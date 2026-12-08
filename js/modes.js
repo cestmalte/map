@@ -520,3 +520,11 @@ MODES.push(bandMode({
   labels: ["Under 65 years", "65–70", "70–75", "75–80", "Over 80"],
   fmt: v => `${v.toFixed(1)} years`, note: "World Bank, latest year (mostly 2023).",
 }));
+
+MODES.push(bandMode({
+  id: "age", label: "Median age", title: "Median age (half the people are younger)", field: "median_age",
+  cuts: [20, 30, 38, 44],
+  labels: ["Under 20 years", "20–30", "30–38", "38–44", "Over 44"],
+  fmt: v => `${v.toFixed(1)} years`,
+  note: "CIA World Factbook, 2024 estimates. The median says what age the typical person is; the mean age is rarely published per country.",
+}));

@@ -239,7 +239,9 @@
 
   function select(id, { zoomIn = false } = {}) {
     state.selected = id;
-    Card.render(cardEl, id ? COUNTRIES[id] : null);
+    // the sidebar only shows while a country is selected; the map takes the full width otherwise
+    if (cardEl.hidden !== !id) { cardEl.hidden = !id; layout(); }
+    if (id) { Card.render(cardEl, COUNTRIES[id]); cardEl.scrollTop = 0; }
     paint();
     if (zoomIn && id) zoomTo(id);
     writeHash();
@@ -255,7 +257,7 @@
     ["Health", ["vaccines", "malaria", "air"]],
     ["Practical", ["plugs", "drive", "moto", "timezone"]],
     ["People & culture", ["langfamily", "religion", "friendly", "english"]],
-    ["Economy & population", ["gdp", "population", "inflation", "life"]],
+    ["Economy & population", ["gdp", "population", "age", "inflation", "life"]],
   ];
   const byId = new Map(MODES.map(m => [m.id, m]));
   const grouped = new Set(GROUPS.flatMap(g => g[1]));
