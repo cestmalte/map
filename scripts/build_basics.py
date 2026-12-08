@@ -72,6 +72,7 @@ def main():
                 "region": m.get("region"), "subregion": m.get("subregion"),
                 "flag": m.get("flag"), "area_km2": m.get("area"),
                 "landlocked": m.get("landlocked"),
+                "languages": list((m.get("languages") or {}).values()),
                 "currencies": [{"code": k, "name": v.get("name"), "symbol": v.get("symbol")}
                                for k, v in (m.get("currencies") or {}).items()],
             })

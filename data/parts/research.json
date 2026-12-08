@@ -1,0 +1,2753 @@
+{
+ "countries": {
+  "AFG": {
+   "budget_eur": 35,
+   "budget_local": {
+    "amount": 2443,
+    "code": "AFN"
+   },
+   "friendly": 4,
+   "lang_branch": "Iranian",
+   "lang_family": "Indo-European",
+   "main_lang": "Dari, Pashto",
+   "religion": "Islam",
+   "religion_pct": 99,
+   "tip": "round"
+  },
+  "AGO": {
+   "budget_eur": 100,
+   "budget_local": {
+    "amount": 99623,
+    "code": "AOA"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Portuguese",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10",
+   "tip_note": "Often added to the bill in Luanda"
+  },
+  "ALB": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 4032,
+    "code": "ALL"
+   },
+   "friendly": 5,
+   "lang_branch": "Albanian",
+   "lang_family": "Indo-European",
+   "main_lang": "Albanian",
+   "religion": "Islam",
+   "religion_pct": 55,
+   "tip": "10"
+  },
+  "AND": {
+   "budget_eur": 110,
+   "friendly": 3,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Catalan",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "5-10"
+  },
+  "ARE": {
+   "budget_eur": 150,
+   "budget_local": {
+    "amount": 597,
+    "code": "AED"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 75,
+   "tip": "10",
+   "tip_note": "Service charge often included"
+  },
+  "ARG": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 105378,
+    "code": "ARS"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "10",
+   "tip_note": "Leave cash; card tips often not possible"
+  },
+  "ARM": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 19503,
+    "code": "AMD"
+   },
+   "friendly": 5,
+   "lang_branch": "Armenian",
+   "lang_family": "Indo-European",
+   "main_lang": "Armenian",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "10",
+   "tip_note": "Service charge often included"
+  },
+  "ATG": {
+   "budget_eur": 180,
+   "budget_local": {
+    "amount": 528,
+    "code": "XCD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10-15",
+   "tip_note": "Check for 10% service charge"
+  },
+  "AUS": {
+   "budget_eur": 140,
+   "budget_local": {
+    "amount": 230,
+    "code": "AUD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 45,
+   "tip": "none",
+   "tip_note": "Not expected; round up for great service"
+  },
+  "AUT": {
+   "budget_eur": 130,
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "German",
+   "religion": "Christianity",
+   "religion_pct": 70,
+   "tip": "5-10",
+   "tip_note": "Round up when paying, say the total"
+  },
+  "AZE": {
+   "budget_eur": 55,
+   "budget_local": {
+    "amount": 101,
+    "code": "AZN"
+   },
+   "friendly": 4,
+   "lang_branch": "Oghuz",
+   "lang_family": "Turkic",
+   "main_lang": "Azerbaijani",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "BDI": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 130528,
+    "code": "BIF"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Kirundi",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "round"
+  },
+  "BEL": {
+   "budget_eur": 130,
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "Dutch, French",
+   "religion": "Christianity",
+   "religion_pct": 55,
+   "tip": "round",
+   "tip_note": "Service included; round up"
+  },
+  "BEN": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 32798,
+    "code": "XOF"
+   },
+   "friendly": 4,
+   "lang_branch": "Gbe",
+   "lang_family": "Niger-Congo",
+   "main_lang": "French, Fon",
+   "religion": "Christianity",
+   "religion_pct": 50,
+   "tip": "round"
+  },
+  "BFA": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 29518,
+    "code": "XOF"
+   },
+   "friendly": 4,
+   "lang_branch": "Gur",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Mooré, French",
+   "religion": "Islam",
+   "religion_pct": 60,
+   "tip": "round"
+  },
+  "BGD": {
+   "budget_eur": 35,
+   "budget_local": {
+    "amount": 4720,
+    "code": "BDT"
+   },
+   "friendly": 4,
+   "lang_branch": "Indo-Aryan",
+   "lang_family": "Indo-European",
+   "main_lang": "Bengali",
+   "religion": "Islam",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "BGR": {
+   "budget_eur": 50,
+   "friendly": 4,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Bulgarian",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "10"
+  },
+  "BHR": {
+   "budget_eur": 110,
+   "budget_local": {
+    "amount": 45,
+    "code": "BHD"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 75,
+   "tip": "10",
+   "tip_note": "Service charge often included"
+  },
+  "BHS": {
+   "budget_eur": 220,
+   "budget_local": {
+    "amount": 238,
+    "code": "BSD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "15-20",
+   "tip_note": "Often added automatically"
+  },
+  "BIH": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 88,
+    "code": "BAM"
+   },
+   "friendly": 5,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Bosnian, Serbian, Croatian",
+   "religion": "Islam",
+   "religion_pct": 50,
+   "tip": "10"
+  },
+  "BLR": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 148,
+    "code": "BYN"
+   },
+   "friendly": 4,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Belarusian, Russian",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "10"
+  },
+  "BLZ": {
+   "budget_eur": 80,
+   "budget_local": {
+    "amount": 174,
+    "code": "BZD"
+   },
+   "friendly": 5,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English, Spanish, Kriol",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10-15"
+  },
+  "BOL": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 521,
+    "code": "BOB"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "BRA": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 371,
+    "code": "BRL"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Portuguese",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10",
+   "tip_note": "10% \"serviço\" is usually on the bill"
+  },
+  "BRB": {
+   "budget_eur": 170,
+   "budget_local": {
+    "amount": 368,
+    "code": "BBD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10-15",
+   "tip_note": "Check for service charge"
+  },
+  "BRN": {
+   "budget_eur": 80,
+   "budget_local": {
+    "amount": 112,
+    "code": "BND"
+   },
+   "friendly": 4,
+   "lang_branch": "Malayic",
+   "lang_family": "Austronesian",
+   "main_lang": "Malay",
+   "religion": "Islam",
+   "religion_pct": 80,
+   "tip": "none",
+   "tip_note": "Service charge often included"
+  },
+  "BTN": {
+   "budget_eur": 250,
+   "budget_local": {
+    "amount": 25148,
+    "code": "BTN"
+   },
+   "friendly": 5,
+   "lang_branch": "Tibetic",
+   "lang_family": "Sino-Tibetan",
+   "main_lang": "Dzongkha",
+   "religion": "Buddhism",
+   "religion_pct": 75,
+   "tip": "round",
+   "tip_note": "Tour guides and drivers expect tips; daily SDF included in budget"
+  },
+  "BWA": {
+   "budget_eur": 130,
+   "budget_local": {
+    "amount": 2008,
+    "code": "BWP"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Setswana, English",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "10"
+  },
+  "CAF": {
+   "budget_eur": 90,
+   "budget_local": {
+    "amount": 59036,
+    "code": "XAF"
+   },
+   "friendly": 3,
+   "lang_branch": "Ubangian",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Sango, French",
+   "religion": "Christianity",
+   "religion_pct": 75,
+   "tip": "round"
+  },
+  "CAN": {
+   "budget_eur": 140,
+   "budget_local": {
+    "amount": 216,
+    "code": "CAD"
+   },
+   "friendly": 5,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English, French",
+   "religion": "Christianity",
+   "religion_pct": 55,
+   "tip": "15-20"
+  },
+  "CHE": {
+   "budget_eur": 220,
+   "budget_local": {
+    "amount": 203,
+    "code": "CHF"
+   },
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "Swiss German, French",
+   "religion": "Christianity",
+   "religion_pct": 60,
+   "tip": "round",
+   "tip_note": "Service included; round up"
+  },
+  "CHL": {
+   "budget_eur": 80,
+   "budget_local": {
+    "amount": 89552,
+    "code": "CLP"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "10",
+   "tip_note": "You'll be asked \"¿incluye propina?\""
+  },
+  "CHN": {
+   "budget_eur": 65,
+   "budget_local": {
+    "amount": 469,
+    "code": "CNY"
+   },
+   "friendly": 4,
+   "lang_branch": "Sinitic",
+   "lang_family": "Sino-Tibetan",
+   "main_lang": "Mandarin Chinese",
+   "religion": "Unaffiliated",
+   "religion_pct": 50,
+   "tip": "none",
+   "tip_note": "Not expected, except tour guides"
+  },
+  "CIV": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 45917,
+    "code": "XOF"
+   },
+   "friendly": 4,
+   "lang_branch": "Mande",
+   "lang_family": "Niger-Congo",
+   "main_lang": "French, Dyula",
+   "religion": "Christianity",
+   "religion_pct": 45,
+   "tip": "round"
+  },
+  "CMR": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 39358,
+    "code": "XAF"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "French, English",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "round"
+  },
+  "COD": {
+   "budget_eur": 90,
+   "budget_local": {
+    "amount": 225855,
+    "code": "CDF"
+   },
+   "friendly": 3,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Lingala, Swahili, French",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "round"
+  },
+  "COG": {
+   "budget_eur": 90,
+   "budget_local": {
+    "amount": 59036,
+    "code": "XAF"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Lingala, French",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "round"
+  },
+  "COL": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 170392,
+    "code": "COP"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10",
+   "tip_note": "10% is suggested on the bill; you may decline"
+  },
+  "COM": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 29518,
+    "code": "KMF"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Comorian",
+   "religion": "Islam",
+   "religion_pct": 98,
+   "tip": "round"
+  },
+  "CPV": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 7719,
+    "code": "CVE"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "Kabuverdianu, Portuguese",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "round"
+  },
+  "CRI": {
+   "budget_eur": 85,
+   "budget_local": {
+    "amount": 40763,
+    "code": "CRC"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "round",
+   "tip_note": "10% service is included by law"
+  },
+  "CUB": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 1557,
+    "code": "CUP"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Unaffiliated",
+   "religion_pct": 55,
+   "tip": "10",
+   "tip_note": "Tips in cash matter a lot to workers"
+  },
+  "CYN": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 2763,
+    "code": "TRY"
+   },
+   "friendly": 4,
+   "lang_branch": "Oghuz",
+   "lang_family": "Turkic",
+   "main_lang": "Turkish",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "CYP": {
+   "budget_eur": 90,
+   "friendly": 4,
+   "lang_branch": "Hellenic",
+   "lang_family": "Indo-European",
+   "main_lang": "Greek",
+   "religion": "Christianity",
+   "religion_pct": 75,
+   "tip": "10",
+   "tip_note": "Sometimes included"
+  },
+  "CZE": {
+   "budget_eur": 75,
+   "budget_local": {
+    "amount": 1830,
+    "code": "CZK"
+   },
+   "friendly": 3,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Czech",
+   "religion": "Unaffiliated",
+   "religion_pct": 75,
+   "tip": "10"
+  },
+  "DEU": {
+   "budget_eur": 120,
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "German",
+   "religion": "Christianity",
+   "religion_pct": 55,
+   "tip": "5-10",
+   "tip_note": "Round up when paying, say the total"
+  },
+  "DJI": {
+   "budget_eur": 100,
+   "budget_local": {
+    "amount": 19275,
+    "code": "DJF"
+   },
+   "friendly": 3,
+   "lang_branch": "Cushitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Somali, Afar, French",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "round"
+  },
+  "DMA": {
+   "budget_eur": 120,
+   "budget_local": {
+    "amount": 352,
+    "code": "XCD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "DNK": {
+   "budget_eur": 170,
+   "budget_local": {
+    "amount": 1271,
+    "code": "DKK"
+   },
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "Danish",
+   "religion": "Christianity",
+   "religion_pct": 75,
+   "tip": "none",
+   "tip_note": "Service included; round up for great service"
+  },
+  "DOM": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 4657,
+    "code": "DOP"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "10",
+   "tip_note": "10% service charge plus a little extra"
+  },
+  "DZA": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 7516,
+    "code": "DZD"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic, Berber",
+   "religion": "Islam",
+   "religion_pct": 98,
+   "tip": "round"
+  },
+  "ECU": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 54,
+    "code": "USD"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10",
+   "tip_note": "Often included"
+  },
+  "EGY": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 2336,
+    "code": "EGP"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 90,
+   "tip": "10",
+   "tip_note": "Small tips (\"baksheesh\") for many services"
+  },
+  "ERI": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 975,
+    "code": "ERN"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Tigrinya",
+   "religion": "Christianity",
+   "religion_pct": 60,
+   "tip": "round"
+  },
+  "ESP": {
+   "budget_eur": 100,
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 70,
+   "tip": "round",
+   "tip_note": "Leave a few coins; 5-10% for great service"
+  },
+  "EST": {
+   "budget_eur": 85,
+   "friendly": 3,
+   "lang_branch": "Finnic",
+   "lang_family": "Uralic",
+   "main_lang": "Estonian",
+   "religion": "Unaffiliated",
+   "religion_pct": 60,
+   "tip": "5-10"
+  },
+  "ETH": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 8887,
+    "code": "ETB"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Amharic, Oromo",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "10"
+  },
+  "FIN": {
+   "budget_eur": 140,
+   "friendly": 3,
+   "lang_branch": "Finnic",
+   "lang_family": "Uralic",
+   "main_lang": "Finnish",
+   "religion": "Christianity",
+   "religion_pct": 70,
+   "tip": "none",
+   "tip_note": "Not expected"
+  },
+  "FJI": {
+   "budget_eur": 100,
+   "budget_local": {
+    "amount": 250,
+    "code": "FJD"
+   },
+   "friendly": 5,
+   "lang_branch": "Oceanic",
+   "lang_family": "Austronesian",
+   "main_lang": "English, Fijian",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "none",
+   "tip_note": "Not expected; resorts have staff funds"
+  },
+  "FRA": {
+   "budget_eur": 130,
+   "friendly": 3,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "French",
+   "religion": "Christianity",
+   "religion_pct": 50,
+   "tip": "round",
+   "tip_note": "Service included; leave small change"
+  },
+  "FSM": {
+   "budget_eur": 130,
+   "budget_local": {
+    "amount": 141,
+    "code": "USD"
+   },
+   "friendly": 4,
+   "lang_branch": "Oceanic",
+   "lang_family": "Austronesian",
+   "main_lang": "English, Chuukese",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "round"
+  },
+  "GAB": {
+   "budget_eur": 110,
+   "budget_local": {
+    "amount": 72156,
+    "code": "XAF"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "French",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "round"
+  },
+  "GBR": {
+   "budget_eur": 150,
+   "budget_local": {
+    "amount": 125,
+    "code": "GBP"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 45,
+   "tip": "10-15",
+   "tip_note": "Often a 12.5% service charge on the bill"
+  },
+  "GEO": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 126,
+    "code": "GEL"
+   },
+   "friendly": 5,
+   "lang_branch": "Karto-Zan",
+   "lang_family": "Kartvelian",
+   "main_lang": "Georgian",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10",
+   "tip_note": "Often included"
+  },
+  "GHA": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 769,
+    "code": "GHS"
+   },
+   "friendly": 5,
+   "lang_branch": "Kwa",
+   "lang_family": "Niger-Congo",
+   "main_lang": "English, Twi",
+   "religion": "Christianity",
+   "religion_pct": 70,
+   "tip": "10"
+  },
+  "GIN": {
+   "budget_eur": 55,
+   "budget_local": {
+    "amount": 528451,
+    "code": "GNF"
+   },
+   "friendly": 4,
+   "lang_branch": "Atlantic",
+   "lang_family": "Niger-Congo",
+   "main_lang": "French, Fula",
+   "religion": "Islam",
+   "religion_pct": 85,
+   "tip": "round"
+  },
+  "GMB": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 4020,
+    "code": "GMD"
+   },
+   "friendly": 5,
+   "lang_branch": "Mande",
+   "lang_family": "Niger-Congo",
+   "main_lang": "English, Mandinka",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "GNB": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 32798,
+    "code": "XOF"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "Portuguese, Kriol",
+   "religion": "Islam",
+   "religion_pct": 45,
+   "tip": "round"
+  },
+  "GNQ": {
+   "budget_eur": 110,
+   "budget_local": {
+    "amount": 72156,
+    "code": "XAF"
+   },
+   "friendly": 3,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Spanish, Fang",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "round"
+  },
+  "GRC": {
+   "budget_eur": 90,
+   "friendly": 4,
+   "lang_branch": "Hellenic",
+   "lang_family": "Indo-European",
+   "main_lang": "Greek",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "5-10"
+  },
+  "GRD": {
+   "budget_eur": 140,
+   "budget_local": {
+    "amount": 410,
+    "code": "XCD"
+   },
+   "friendly": 5,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "10",
+   "tip_note": "Check for service charge"
+  },
+  "GTM": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 373,
+    "code": "GTQ"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "GUY": {
+   "budget_eur": 90,
+   "budget_local": {
+    "amount": 20363,
+    "code": "GYD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "10"
+  },
+  "HND": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 1454,
+    "code": "HNL"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "HRV": {
+   "budget_eur": 90,
+   "friendly": 4,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Croatian",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "HTI": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 9930,
+    "code": "HTG"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "Haitian Creole, French",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10"
+  },
+  "HUN": {
+   "budget_eur": 65,
+   "budget_local": {
+    "amount": 23964,
+    "code": "HUF"
+   },
+   "friendly": 3,
+   "lang_branch": "Ugric",
+   "lang_family": "Uralic",
+   "main_lang": "Hungarian",
+   "religion": "Christianity",
+   "religion_pct": 55,
+   "tip": "10-15",
+   "tip_note": "Check for a service charge first"
+  },
+  "IDN": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 897390,
+    "code": "IDR"
+   },
+   "friendly": 5,
+   "lang_branch": "Malayic",
+   "lang_family": "Austronesian",
+   "main_lang": "Indonesian",
+   "religion": "Islam",
+   "religion_pct": 85,
+   "tip": "5-10",
+   "tip_note": "Often 5-10% service on bills"
+  },
+  "IND": {
+   "budget_eur": 35,
+   "budget_local": {
+    "amount": 3521,
+    "code": "INR"
+   },
+   "friendly": 4,
+   "lang_branch": "Indo-Aryan",
+   "lang_family": "Indo-European",
+   "main_lang": "Hindi, English",
+   "religion": "Hinduism",
+   "religion_pct": 80,
+   "tip": "10"
+  },
+  "IRL": {
+   "budget_eur": 160,
+   "friendly": 5,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "10-15"
+  },
+  "IRN": {
+   "budget_eur": 35,
+   "budget_local": {
+    "amount": 75201000,
+    "code": "IRR"
+   },
+   "friendly": 5,
+   "lang_branch": "Iranian",
+   "lang_family": "Indo-European",
+   "main_lang": "Persian",
+   "religion": "Islam",
+   "religion_pct": 99,
+   "tip": "10"
+  },
+  "IRQ": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 98388,
+    "code": "IQD"
+   },
+   "friendly": 5,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic, Kurdish",
+   "religion": "Islam",
+   "religion_pct": 98,
+   "tip": "10"
+  },
+  "ISL": {
+   "budget_eur": 210,
+   "budget_local": {
+    "amount": 28772,
+    "code": "ISK"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "Icelandic",
+   "religion": "Christianity",
+   "religion_pct": 75,
+   "tip": "none",
+   "tip_note": "Not expected"
+  },
+  "ISR": {
+   "budget_eur": 160,
+   "budget_local": {
+    "amount": 567,
+    "code": "ILS"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Hebrew",
+   "religion": "Judaism",
+   "religion_pct": 75,
+   "tip": "10-15"
+  },
+  "ITA": {
+   "budget_eur": 120,
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Italian",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "round",
+   "tip_note": "Cover charge (\"coperto\") is common; round up"
+  },
+  "JAM": {
+   "budget_eur": 100,
+   "budget_local": {
+    "amount": 17109,
+    "code": "JMD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "English, Patois",
+   "religion": "Christianity",
+   "religion_pct": 70,
+   "tip": "10-15",
+   "tip_note": "Check for service charge"
+  },
+  "JOR": {
+   "budget_eur": 85,
+   "budget_local": {
+    "amount": 65,
+    "code": "JOD"
+   },
+   "friendly": 5,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "10",
+   "tip_note": "Often included"
+  },
+  "JPN": {
+   "budget_eur": 110,
+   "budget_local": {
+    "amount": 19144,
+    "code": "JPY"
+   },
+   "friendly": 4,
+   "lang_branch": "Japanese",
+   "lang_family": "Japonic",
+   "main_lang": "Japanese",
+   "religion": "Unaffiliated",
+   "religion_pct": 55,
+   "tip": "none",
+   "tip_note": "Not done; can cause confusion"
+  },
+  "KAZ": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 24822,
+    "code": "KZT"
+   },
+   "friendly": 4,
+   "lang_branch": "Kipchak",
+   "lang_family": "Turkic",
+   "main_lang": "Kazakh, Russian",
+   "religion": "Islam",
+   "religion_pct": 70,
+   "tip": "10",
+   "tip_note": "Often included"
+  },
+  "KEN": {
+   "budget_eur": 90,
+   "budget_local": {
+    "amount": 12682,
+    "code": "KES"
+   },
+   "friendly": 5,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Swahili, English",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10",
+   "tip_note": "Tip safari guides separately"
+  },
+  "KGZ": {
+   "budget_eur": 35,
+   "budget_local": {
+    "amount": 3315,
+    "code": "KGS"
+   },
+   "friendly": 5,
+   "lang_branch": "Kipchak",
+   "lang_family": "Turkic",
+   "main_lang": "Kyrgyz, Russian",
+   "religion": "Islam",
+   "religion_pct": 90,
+   "tip": "10",
+   "tip_note": "Often included"
+  },
+  "KHM": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 176300,
+    "code": "KHR"
+   },
+   "friendly": 5,
+   "lang_branch": "Khmeric",
+   "lang_family": "Austroasiatic",
+   "main_lang": "Khmer",
+   "religion": "Buddhism",
+   "religion_pct": 97,
+   "tip": "round",
+   "tip_note": "Appreciated, not expected"
+  },
+  "KIR": {
+   "budget_eur": 120,
+   "budget_local": {
+    "amount": 197,
+    "code": "AUD"
+   },
+   "friendly": 5,
+   "lang_branch": "Oceanic",
+   "lang_family": "Austronesian",
+   "main_lang": "Gilbertese, English",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "none"
+  },
+  "KNA": {
+   "budget_eur": 170,
+   "budget_local": {
+    "amount": 498,
+    "code": "XCD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10-15",
+   "tip_note": "Check for service charge"
+  },
+  "KOR": {
+   "budget_eur": 95,
+   "budget_local": {
+    "amount": 135204,
+    "code": "KRW"
+   },
+   "friendly": 4,
+   "lang_branch": "Korean",
+   "lang_family": "Koreanic",
+   "main_lang": "Korean",
+   "religion": "Unaffiliated",
+   "religion_pct": 50,
+   "tip": "none",
+   "tip_note": "Not expected"
+  },
+  "KWT": {
+   "budget_eur": 120,
+   "budget_local": {
+    "amount": 41,
+    "code": "KWD"
+   },
+   "friendly": 3,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 75,
+   "tip": "10"
+  },
+  "LAO": {
+   "budget_eur": 35,
+   "budget_local": {
+    "amount": 855330,
+    "code": "LAK"
+   },
+   "friendly": 5,
+   "lang_branch": "Tai",
+   "lang_family": "Kra-Dai",
+   "main_lang": "Lao",
+   "religion": "Buddhism",
+   "religion_pct": 65,
+   "tip": "round",
+   "tip_note": "Appreciated, not expected"
+  },
+  "LBN": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 6714960,
+    "code": "LBP"
+   },
+   "friendly": 5,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 60,
+   "tip": "10-15"
+  },
+  "LBR": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 12373,
+    "code": "LRD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "round"
+  },
+  "LBY": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 420,
+    "code": "LYD"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 97,
+   "tip": "round"
+  },
+  "LCA": {
+   "budget_eur": 160,
+   "budget_local": {
+    "amount": 469,
+    "code": "XCD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English, Kwéyòl",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10",
+   "tip_note": "Check for service charge"
+  },
+  "LIE": {
+   "budget_eur": 200,
+   "budget_local": {
+    "amount": 185,
+    "code": "CHF"
+   },
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "German",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "round",
+   "tip_note": "Service included"
+  },
+  "LKA": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 16214,
+    "code": "LKR"
+   },
+   "friendly": 5,
+   "lang_branch": "Indo-Aryan",
+   "lang_family": "Indo-European",
+   "main_lang": "Sinhala, Tamil",
+   "religion": "Buddhism",
+   "religion_pct": 70,
+   "tip": "10",
+   "tip_note": "10% service charge is common; add a little"
+  },
+  "LSO": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 942,
+    "code": "LSL"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Sesotho, English",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "LTU": {
+   "budget_eur": 65,
+   "friendly": 3,
+   "lang_branch": "Baltic",
+   "lang_family": "Indo-European",
+   "main_lang": "Lithuanian",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10"
+  },
+  "LUX": {
+   "budget_eur": 170,
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "Luxembourgish, French",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "round",
+   "tip_note": "Service included"
+  },
+  "LVA": {
+   "budget_eur": 70,
+   "friendly": 3,
+   "lang_branch": "Baltic",
+   "lang_family": "Indo-European",
+   "main_lang": "Latvian",
+   "religion": "Christianity",
+   "religion_pct": 60,
+   "tip": "10"
+  },
+  "MAR": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 550,
+    "code": "MAD"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic, Berber",
+   "religion": "Islam",
+   "religion_pct": 99,
+   "tip": "10",
+   "tip_note": "Small tips expected for many services"
+  },
+  "MCO": {
+   "budget_eur": 250,
+   "friendly": 3,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "French",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "round",
+   "tip_note": "Service included"
+  },
+  "MDA": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 806,
+    "code": "MDL"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Romanian",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "MDG": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 222957,
+    "code": "MGA"
+   },
+   "friendly": 5,
+   "lang_branch": "Barito",
+   "lang_family": "Austronesian",
+   "main_lang": "Malagasy, French",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "round"
+  },
+  "MDV": {
+   "budget_eur": 180,
+   "budget_local": {
+    "amount": 3011,
+    "code": "MVR"
+   },
+   "friendly": 4,
+   "lang_branch": "Indo-Aryan",
+   "lang_family": "Indo-European",
+   "main_lang": "Dhivehi",
+   "religion": "Islam",
+   "religion_pct": 99,
+   "tip": "round",
+   "tip_note": "10% service charge is added"
+  },
+  "MEX": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 1288,
+    "code": "MXN"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10-15"
+  },
+  "MHL": {
+   "budget_eur": 140,
+   "budget_local": {
+    "amount": 152,
+    "code": "USD"
+   },
+   "friendly": 4,
+   "lang_branch": "Oceanic",
+   "lang_family": "Austronesian",
+   "main_lang": "Marshallese, English",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "none"
+  },
+  "MKD": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 2463,
+    "code": "MKD"
+   },
+   "friendly": 5,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Macedonian",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "10"
+  },
+  "MLI": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 32798,
+    "code": "XOF"
+   },
+   "friendly": 4,
+   "lang_branch": "Mande",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Bambara, French",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "round"
+  },
+  "MLT": {
+   "budget_eur": 95,
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Maltese, English",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "5-10"
+  },
+  "MMR": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 90952,
+    "code": "MMK"
+   },
+   "friendly": 5,
+   "lang_branch": "Lolo-Burmese",
+   "lang_family": "Sino-Tibetan",
+   "main_lang": "Burmese",
+   "religion": "Buddhism",
+   "religion_pct": 85,
+   "tip": "round",
+   "tip_note": "Not expected; appreciated"
+  },
+  "MNE": {
+   "budget_eur": 60,
+   "friendly": 4,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Montenegrin",
+   "religion": "Christianity",
+   "religion_pct": 75,
+   "tip": "10"
+  },
+  "MNG": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 195735,
+    "code": "MNT"
+   },
+   "friendly": 4,
+   "lang_branch": "Mongolic",
+   "lang_family": "Mongolic",
+   "main_lang": "Mongolian",
+   "religion": "Buddhism",
+   "religion_pct": 55,
+   "tip": "10",
+   "tip_note": "Tip tour guides and drivers"
+  },
+  "MOZ": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 4151,
+    "code": "MZN"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Portuguese",
+   "religion": "Christianity",
+   "religion_pct": 60,
+   "tip": "10"
+  },
+  "MRT": {
+   "budget_eur": 55,
+   "budget_local": {
+    "amount": 2436,
+    "code": "MRU"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Hassaniya Arabic",
+   "religion": "Islam",
+   "religion_pct": 99,
+   "tip": "round"
+  },
+  "MUS": {
+   "budget_eur": 100,
+   "budget_local": {
+    "amount": 5049,
+    "code": "MUR"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "Mauritian Creole",
+   "religion": "Hinduism",
+   "religion_pct": 50,
+   "tip": "round"
+  },
+  "MWI": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 84388,
+    "code": "MWK"
+   },
+   "friendly": 5,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Chichewa, English",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "10"
+  },
+  "MYS": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 226,
+    "code": "MYR"
+   },
+   "friendly": 5,
+   "lang_branch": "Malayic",
+   "lang_family": "Austronesian",
+   "main_lang": "Malay",
+   "religion": "Islam",
+   "religion_pct": 65,
+   "tip": "none",
+   "tip_note": "Service charge often included"
+  },
+  "NAM": {
+   "budget_eur": 90,
+   "budget_local": {
+    "amount": 1696,
+    "code": "NAD"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "English, Oshiwambo",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "NER": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 32798,
+    "code": "XOF"
+   },
+   "friendly": 4,
+   "lang_branch": "Chadic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Hausa, French",
+   "religion": "Islam",
+   "religion_pct": 99,
+   "tip": "round"
+  },
+  "NGA": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 102788,
+    "code": "NGN"
+   },
+   "friendly": 4,
+   "lang_branch": "Volta-Niger",
+   "lang_family": "Niger-Congo",
+   "main_lang": "English, Hausa",
+   "religion": "Christianity",
+   "religion_pct": 50,
+   "tip": "10"
+  },
+  "NIC": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 1593,
+    "code": "NIO"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "10",
+   "tip_note": "Often included"
+  },
+  "NLD": {
+   "budget_eur": 140,
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "Dutch",
+   "religion": "Unaffiliated",
+   "religion_pct": 55,
+   "tip": "round",
+   "tip_note": "Service included; round up"
+  },
+  "NOR": {
+   "budget_eur": 200,
+   "budget_local": {
+    "amount": 2146,
+    "code": "NOK"
+   },
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "Norwegian",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "none",
+   "tip_note": "Not expected"
+  },
+  "NPL": {
+   "budget_eur": 30,
+   "budget_local": {
+    "amount": 4831,
+    "code": "NPR"
+   },
+   "friendly": 5,
+   "lang_branch": "Indo-Aryan",
+   "lang_family": "Indo-European",
+   "main_lang": "Nepali",
+   "religion": "Hinduism",
+   "religion_pct": 80,
+   "tip": "10",
+   "tip_note": "Tip trekking guides and porters separately"
+  },
+  "NRU": {
+   "budget_eur": 150,
+   "budget_local": {
+    "amount": 247,
+    "code": "AUD"
+   },
+   "friendly": 4,
+   "lang_branch": "Oceanic",
+   "lang_family": "Austronesian",
+   "main_lang": "Nauruan, English",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "none"
+  },
+  "NZL": {
+   "budget_eur": 130,
+   "budget_local": {
+    "amount": 261,
+    "code": "NZD"
+   },
+   "friendly": 5,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Unaffiliated",
+   "religion_pct": 50,
+   "tip": "none",
+   "tip_note": "Not expected"
+  },
+  "OMN": {
+   "budget_eur": 110,
+   "budget_local": {
+    "amount": 46,
+    "code": "OMR"
+   },
+   "friendly": 5,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 85,
+   "tip": "10",
+   "tip_note": "Often included in hotels"
+  },
+  "PAK": {
+   "budget_eur": 35,
+   "budget_local": {
+    "amount": 10457,
+    "code": "PKR"
+   },
+   "friendly": 5,
+   "lang_branch": "Indo-Aryan",
+   "lang_family": "Indo-European",
+   "main_lang": "Urdu, Punjabi",
+   "religion": "Islam",
+   "religion_pct": 96,
+   "tip": "10"
+  },
+  "PAN": {
+   "budget_eur": 75,
+   "budget_local": {
+    "amount": 81,
+    "code": "USD"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "PER": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 189,
+    "code": "PEN"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish, Quechua",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "PHL": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 3476,
+    "code": "PHP"
+   },
+   "friendly": 5,
+   "lang_branch": "Philippine",
+   "lang_family": "Austronesian",
+   "main_lang": "Filipino, English",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10",
+   "tip_note": "Check for service charge"
+  },
+  "PLW": {
+   "budget_eur": 170,
+   "budget_local": {
+    "amount": 184,
+    "code": "USD"
+   },
+   "friendly": 4,
+   "lang_branch": "Palauan",
+   "lang_family": "Austronesian",
+   "main_lang": "Palauan, English",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10-15"
+  },
+  "PNG": {
+   "budget_eur": 120,
+   "budget_local": {
+    "amount": 586,
+    "code": "PGK"
+   },
+   "friendly": 3,
+   "lang_branch": "Germanic (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "Tok Pisin, English",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "none",
+   "tip_note": "Not expected"
+  },
+  "POL": {
+   "budget_eur": 65,
+   "budget_local": {
+    "amount": 289,
+    "code": "PLN"
+   },
+   "friendly": 4,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Polish",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "PRK": {
+   "budget_eur": 200,
+   "budget_local": {
+    "amount": 194948,
+    "code": "KPW"
+   },
+   "friendly": 3,
+   "lang_branch": "Korean",
+   "lang_family": "Koreanic",
+   "main_lang": "Korean",
+   "religion": "Unaffiliated",
+   "religion_pct": 70,
+   "tip": "none",
+   "tip_note": "Organised tours only; guides get a tip at the end"
+  },
+  "PRT": {
+   "budget_eur": 85,
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Portuguese",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "5-10"
+  },
+  "PRY": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 308340,
+    "code": "PYG"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish, Guaraní",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "PSE": {
+   "budget_eur": 55,
+   "budget_local": {
+    "amount": 3212,
+    "code": "EGP"
+   },
+   "friendly": 5,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "QAT": {
+   "budget_eur": 150,
+   "budget_local": {
+    "amount": 591,
+    "code": "QAR"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 65,
+   "tip": "10",
+   "tip_note": "Service charge often included"
+  },
+  "ROU": {
+   "budget_eur": 55,
+   "budget_local": {
+    "amount": 294,
+    "code": "RON"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Romanian",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "RUS": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 5420,
+    "code": "RUB"
+   },
+   "friendly": 3,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Russian",
+   "religion": "Christianity",
+   "religion_pct": 70,
+   "tip": "10"
+  },
+  "RWA": {
+   "budget_eur": 90,
+   "budget_local": {
+    "amount": 144099,
+    "code": "RWF"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Kinyarwanda",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "SAU": {
+   "budget_eur": 130,
+   "budget_local": {
+    "amount": 528,
+    "code": "SAR"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "SDN": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 32502,
+    "code": "SDG"
+   },
+   "friendly": 5,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "round"
+  },
+  "SEN": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 39358,
+    "code": "XOF"
+   },
+   "friendly": 5,
+   "lang_branch": "Atlantic",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Wolof, French",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "round",
+   "tip_note": "\"Teranga\" (hospitality) is a point of pride"
+  },
+  "SGP": {
+   "budget_eur": 160,
+   "budget_local": {
+    "amount": 224,
+    "code": "SGD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English, Mandarin",
+   "religion": "Buddhism",
+   "religion_pct": 30,
+   "tip": "none",
+   "tip_note": "10% service charge is added"
+  },
+  "SLB": {
+   "budget_eur": 110,
+   "budget_local": {
+    "amount": 973,
+    "code": "SBD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "Pijin, English",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "none"
+  },
+  "SLE": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 1499,
+    "code": "SLE"
+   },
+   "friendly": 5,
+   "lang_branch": "Germanic (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "Krio, English",
+   "religion": "Islam",
+   "religion_pct": 75,
+   "tip": "round"
+  },
+  "SLV": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 54,
+    "code": "USD"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10"
+  },
+  "SMR": {
+   "budget_eur": 110,
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Italian",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "round"
+  },
+  "SOM": {
+   "budget_eur": 80,
+   "budget_local": {
+    "amount": 49389,
+    "code": "SOS"
+   },
+   "friendly": 3,
+   "lang_branch": "Cushitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Somali",
+   "religion": "Islam",
+   "religion_pct": 99,
+   "tip": "round"
+  },
+  "SRB": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 5883,
+    "code": "RSD"
+   },
+   "friendly": 5,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Serbian",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "SSD": {
+   "budget_eur": 120,
+   "budget_local": {
+    "amount": 786228,
+    "code": "SSP"
+   },
+   "friendly": 3,
+   "lang_branch": "Semitic (creole)",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "English, Arabic",
+   "religion": "Christianity",
+   "religion_pct": 60,
+   "tip": "round"
+  },
+  "STP": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 1727,
+    "code": "STN"
+   },
+   "friendly": 5,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Portuguese",
+   "religion": "Christianity",
+   "religion_pct": 80,
+   "tip": "round"
+  },
+  "SUR": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 2833,
+    "code": "SRD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "Dutch, Sranan Tongo",
+   "religion": "Christianity",
+   "religion_pct": 50,
+   "tip": "10"
+  },
+  "SVK": {
+   "budget_eur": 65,
+   "friendly": 3,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Slovak",
+   "religion": "Christianity",
+   "religion_pct": 75,
+   "tip": "10"
+  },
+  "SVN": {
+   "budget_eur": 85,
+   "friendly": 4,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Slovene",
+   "religion": "Christianity",
+   "religion_pct": 75,
+   "tip": "10"
+  },
+  "SWE": {
+   "budget_eur": 150,
+   "budget_local": {
+    "amount": 1685,
+    "code": "SEK"
+   },
+   "friendly": 3,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "Swedish",
+   "religion": "Unaffiliated",
+   "religion_pct": 55,
+   "tip": "round",
+   "tip_note": "Not expected; round up for great service"
+  },
+  "SWZ": {
+   "budget_eur": 55,
+   "budget_local": {
+    "amount": 1037,
+    "code": "SZL"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Siswati, English",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "SYC": {
+   "budget_eur": 200,
+   "budget_local": {
+    "amount": 3055,
+    "code": "SCR"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "Seychellois Creole",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "round",
+   "tip_note": "Service charge often included"
+  },
+  "SYR": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 563280,
+    "code": "SYP"
+   },
+   "friendly": 5,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "TCD": {
+   "budget_eur": 80,
+   "budget_local": {
+    "amount": 52477,
+    "code": "XAF"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Chadian Arabic, French",
+   "religion": "Islam",
+   "religion_pct": 55,
+   "tip": "round"
+  },
+  "TGO": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 29518,
+    "code": "XOF"
+   },
+   "friendly": 4,
+   "lang_branch": "Gbe",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Ewe, French",
+   "religion": "Christianity",
+   "religion_pct": 45,
+   "tip": "round"
+  },
+  "THA": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 1833,
+    "code": "THB"
+   },
+   "friendly": 5,
+   "lang_branch": "Tai",
+   "lang_family": "Kra-Dai",
+   "main_lang": "Thai",
+   "religion": "Buddhism",
+   "religion_pct": 93,
+   "tip": "round",
+   "tip_note": "Leave small change; tip massage staff"
+  },
+  "TJK": {
+   "budget_eur": 35,
+   "budget_local": {
+    "amount": 351,
+    "code": "TJS"
+   },
+   "friendly": 5,
+   "lang_branch": "Iranian",
+   "lang_family": "Indo-European",
+   "main_lang": "Tajik",
+   "religion": "Islam",
+   "religion_pct": 97,
+   "tip": "10"
+  },
+  "TKM": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 227,
+    "code": "TMT"
+   },
+   "friendly": 3,
+   "lang_branch": "Oghuz",
+   "lang_family": "Turkic",
+   "main_lang": "Turkmen",
+   "religion": "Islam",
+   "religion_pct": 93,
+   "tip": "10"
+  },
+  "TLS": {
+   "budget_eur": 60,
+   "budget_local": {
+    "amount": 65,
+    "code": "USD"
+   },
+   "friendly": 5,
+   "lang_branch": "Timoric",
+   "lang_family": "Austronesian",
+   "main_lang": "Tetum, Portuguese",
+   "religion": "Christianity",
+   "religion_pct": 98,
+   "tip": "round"
+  },
+  "TON": {
+   "budget_eur": 100,
+   "budget_local": {
+    "amount": 261,
+    "code": "TOP"
+   },
+   "friendly": 5,
+   "lang_branch": "Oceanic",
+   "lang_family": "Austronesian",
+   "main_lang": "Tongan, English",
+   "religion": "Christianity",
+   "religion_pct": 98,
+   "tip": "none"
+  },
+  "TTO": {
+   "budget_eur": 110,
+   "budget_local": {
+    "amount": 808,
+    "code": "TTD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "10-15",
+   "tip_note": "Check for service charge"
+  },
+  "TUN": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 150,
+    "code": "TND"
+   },
+   "friendly": 4,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 99,
+   "tip": "10"
+  },
+  "TUR": {
+   "budget_eur": 55,
+   "budget_local": {
+    "amount": 3040,
+    "code": "TRY"
+   },
+   "friendly": 5,
+   "lang_branch": "Oghuz",
+   "lang_family": "Turkic",
+   "main_lang": "Turkish",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "TUV": {
+   "budget_eur": 130,
+   "budget_local": {
+    "amount": 214,
+    "code": "AUD"
+   },
+   "friendly": 5,
+   "lang_branch": "Oceanic",
+   "lang_family": "Austronesian",
+   "main_lang": "Tuvaluan, English",
+   "religion": "Christianity",
+   "religion_pct": 97,
+   "tip": "none"
+  },
+  "TWN": {
+   "budget_eur": 80,
+   "budget_local": {
+    "amount": 2860,
+    "code": "TWD"
+   },
+   "friendly": 5,
+   "lang_branch": "Sinitic",
+   "lang_family": "Sino-Tibetan",
+   "main_lang": "Mandarin Chinese",
+   "religion": "Folk religion",
+   "religion_pct": 45,
+   "tip": "none",
+   "tip_note": "10% service charge in hotels and nicer restaurants"
+  },
+  "TZA": {
+   "budget_eur": 110,
+   "budget_local": {
+    "amount": 320111,
+    "code": "TZS"
+   },
+   "friendly": 5,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Swahili, English",
+   "religion": "Christianity",
+   "religion_pct": 60,
+   "tip": "10",
+   "tip_note": "Tip safari guides separately"
+  },
+  "UGA": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 326284,
+    "code": "UGX"
+   },
+   "friendly": 5,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "English, Luganda",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10"
+  },
+  "UKR": {
+   "budget_eur": 45,
+   "budget_local": {
+    "amount": 2199,
+    "code": "UAH"
+   },
+   "friendly": 4,
+   "lang_branch": "Slavic",
+   "lang_family": "Indo-European",
+   "main_lang": "Ukrainian",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10"
+  },
+  "URY": {
+   "budget_eur": 85,
+   "budget_local": {
+    "amount": 3763,
+    "code": "UYU"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Unaffiliated",
+   "religion_pct": 45,
+   "tip": "10"
+  },
+  "USA": {
+   "budget_eur": 170,
+   "budget_local": {
+    "amount": 184,
+    "code": "USD"
+   },
+   "friendly": 5,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 65,
+   "tip": "15-20",
+   "tip_note": "Also tip bartenders, taxis and hotel staff"
+  },
+  "UZB": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 521760,
+    "code": "UZS"
+   },
+   "friendly": 5,
+   "lang_branch": "Karluk",
+   "lang_family": "Turkic",
+   "main_lang": "Uzbek",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "10",
+   "tip_note": "Often included"
+  },
+  "VAT": {
+   "budget_eur": 120,
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Italian",
+   "religion": "Christianity",
+   "religion_pct": 100,
+   "tip": "round"
+  },
+  "VCT": {
+   "budget_eur": 140,
+   "budget_local": {
+    "amount": 410,
+    "code": "XCD"
+   },
+   "friendly": 4,
+   "lang_branch": "Germanic",
+   "lang_family": "Indo-European",
+   "main_lang": "English",
+   "religion": "Christianity",
+   "religion_pct": 90,
+   "tip": "10"
+  },
+  "VEN": {
+   "budget_eur": 50,
+   "budget_local": {
+    "amount": 50615,
+    "code": "VES"
+   },
+   "friendly": 4,
+   "lang_branch": "Romance",
+   "lang_family": "Indo-European",
+   "main_lang": "Spanish",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10"
+  },
+  "VNM": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 1127280,
+    "code": "VND"
+   },
+   "friendly": 5,
+   "lang_branch": "Vietic",
+   "lang_family": "Austroasiatic",
+   "main_lang": "Vietnamese",
+   "religion": "Unaffiliated",
+   "religion_pct": 70,
+   "tip": "round",
+   "tip_note": "Appreciated, not expected"
+  },
+  "VUT": {
+   "budget_eur": 120,
+   "budget_local": {
+    "amount": 15960,
+    "code": "VUV"
+   },
+   "friendly": 5,
+   "lang_branch": "Germanic (creole)",
+   "lang_family": "Indo-European",
+   "main_lang": "Bislama",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "none",
+   "tip_note": "Not part of the culture"
+  },
+  "WSM": {
+   "budget_eur": 100,
+   "budget_local": {
+    "amount": 309,
+    "code": "WST"
+   },
+   "friendly": 5,
+   "lang_branch": "Oceanic",
+   "lang_family": "Austronesian",
+   "main_lang": "Samoan, English",
+   "religion": "Christianity",
+   "religion_pct": 98,
+   "tip": "none"
+  },
+  "XKX": {
+   "budget_eur": 40,
+   "friendly": 5,
+   "lang_branch": "Albanian",
+   "lang_family": "Indo-European",
+   "main_lang": "Albanian",
+   "religion": "Islam",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "YEM": {
+   "budget_eur": 40,
+   "budget_local": {
+    "amount": 10250,
+    "code": "YER"
+   },
+   "friendly": 5,
+   "lang_branch": "Semitic",
+   "lang_family": "Afro-Asiatic",
+   "main_lang": "Arabic",
+   "religion": "Islam",
+   "religion_pct": 99,
+   "tip": "round"
+  },
+  "ZAF": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 1319,
+    "code": "ZAR"
+   },
+   "friendly": 4,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Zulu, Xhosa, English",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10-15",
+   "tip_note": "Also tip car guards and petrol attendants"
+  },
+  "ZMB": {
+   "budget_eur": 70,
+   "budget_local": {
+    "amount": 1609,
+    "code": "ZMW"
+   },
+   "friendly": 5,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Bemba, English",
+   "religion": "Christianity",
+   "religion_pct": 95,
+   "tip": "10"
+  },
+  "ZWE": {
+   "budget_eur": 80,
+   "budget_local": {
+    "amount": 87,
+    "code": "USD"
+   },
+   "friendly": 5,
+   "lang_branch": "Bantu",
+   "lang_family": "Niger-Congo",
+   "main_lang": "Shona, English",
+   "religion": "Christianity",
+   "religion_pct": 85,
+   "tip": "10"
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-08",
+  "source": "Researched estimates (language, religion ~Pew 2020, budget, tipping, friendliness)",
+  "topic": "research"
+ }
+}

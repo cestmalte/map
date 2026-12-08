@@ -39,6 +39,9 @@ window.Card = (() => {
         rows.push(["Exchange rate", esc(FX.rate(c.fx)) + ` <span class="small">7 Dec 2026</span>`]);
         rows.push(["Favourable?", esc(FX.verdict(c.fx))]);
       }
+      const est = `<span class="estimate">Estimate</span>`;
+      if (c.budget_eur != null) rows.push(["Daily budget", `${esc(budgetText(c))}${est}<br><span class="small">Mid-range, per person</span>`]);
+      if (c.tip) rows.push(["Tipping", `${esc(TIP.text[c.tip])}${est}${c.tip_note ? `<br><span class="small">${esc(c.tip_note)}</span>` : ""}`]);
       return rows;
     } },
     { title: "Health", rows: c => [] },
@@ -56,7 +59,18 @@ window.Card = (() => {
       if (c.drive) rows.push(["Driving", `On the ${c.drive}`]);
       return rows;
     } },
-    { title: "People & culture", rows: c => [] },
+    { title: "People & culture", rows: c => {
+      const langs = c.languages || [];
+      const shown = langs.slice(0, 4).join(", ") + (langs.length > 4 ? ` and ${langs.length - 4} more` : "");
+      const dots = n => "●".repeat(n) + "○".repeat(5 - n);
+      return [
+        ["Most spoken", c.main_lang ? esc(c.main_lang) : null],
+        ["Official languages", shown ? esc(shown) : null],
+        ["Language family", c.lang_family ? esc(c.lang_family) + (c.lang_branch && c.lang_branch !== c.lang_family ? ` <span class="small">(${esc(c.lang_branch)})</span>` : "") : null],
+        ["Religion", c.religion ? `${esc(c.religion)} <span class="small">~${c.religion_pct}%</span>` : null],
+        ["Friendliness", c.friendly ? `<span title="${c.friendly} of 5">${dots(c.friendly)}</span><span class="estimate">Estimate</span>` : null],
+      ];
+    } },
     { title: "Economy & population", rows: c => {
       const INCOME = { LIC: "Low income", LMC: "Lower-middle income", UMC: "Upper-middle income", HIC: "High income" };
       const f = (v, fn) => (v == null ? null : esc(fn(v)));

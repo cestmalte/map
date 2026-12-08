@@ -194,3 +194,71 @@ MODES.push({
   value: c => (c.drive ? `Drive on the ${c.drive}` : null),
   filterable: true,
 });
+
+/* ---- Researched estimates --------------------------------------------- */
+window.TIP = {
+  band: { none: "0", round: "1", "5-10": "2", "10": "3", "10-15": "3", "15-20": "4" },
+  text: {
+    none: "Not expected", round: "Round up / small change", "5-10": "5–10% in restaurants",
+    "10": "About 10% in restaurants", "10-15": "10–15% in restaurants", "15-20": "15–20% expected in restaurants",
+  },
+};
+window.money = (amount, code) => {
+  const n = amount >= 1000 ? Math.round(amount / 10) * 10 : Math.round(amount);
+  return `${code} ${n.toLocaleString("en-US")}`;
+};
+window.budgetText = c => {
+  if (c.budget_eur == null) return null;
+  return c.budget_local ? `${money(c.budget_local.amount, c.budget_local.code)} (€${c.budget_eur})` : `€${c.budget_eur}`;
+};
+function categoricalMode({ id, label, title, field, top, note }) {
+  const colors = ["var(--cat-1)", "var(--cat-2)", "var(--cat-3)"];
+  const counts = {};
+  const mode = {
+    id, label, title, note, filterable: true,
+    classify: c => c[field] ?? null,
+    value: c => c[field] ?? null,
+    get legend() {
+      if (!this._legend) {
+        for (const c of Object.values(window.COUNTRIES || {})) if (c[field]) counts[c[field]] = (counts[c[field]] || 0) + 1;
+        const keys = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
+        this._legend = keys.map(k => ({ key: k, label: k, color: top.includes(k) ? colors[top.indexOf(k)] : "var(--cat-other)" }));
+      }
+      return this._legend;
+    },
+  };
+  return mode;
+}
+MODES.push(bandMode({
+  id: "budget", label: "Daily budget (estimate)", title: "Daily budget · mid-range, per person", field: "budget_eur",
+  cuts: [45, 65, 100, 150],
+  labels: ["Under €45", "€45 – 65", "€65 – 100", "€100 – 150", "Over €150"],
+  fmt: v => `€${v} per day`, note: "Estimate: simple hotel (shared double), local restaurants, transport, one sight.",
+}));
+MODES.push({
+  id: "tipping", label: "Tipping culture (estimate)", title: "Tipping in restaurants", filterable: true,
+  legend: [
+    { key: "0", label: "Not expected", color: "var(--seq-1)" },
+    { key: "1", label: "Round up", color: "var(--seq-2)" },
+    { key: "2", label: "5–10%", color: "var(--seq-3)" },
+    { key: "3", label: "10–15%", color: "var(--seq-4)" },
+    { key: "4", label: "15–20%", color: "var(--seq-5)" },
+  ],
+  classify: c => (c.tip ? TIP.band[c.tip] : null),
+  value: c => (c.tip ? TIP.text[c.tip] : null),
+});
+MODES.push(categoricalMode({
+  id: "langfamily", label: "Language family", title: "Language family (most spoken language)",
+  field: "lang_family", top: ["Indo-European", "Afro-Asiatic", "Niger-Congo"],
+  note: "Grey = smaller families.",
+}));
+MODES.push(categoricalMode({
+  id: "religion", label: "Religion (largest group)", title: "Largest religious group",
+  field: "religion", top: ["Christianity", "Islam", "Buddhism"], note: "Pew Research Center 2020 estimates, rounded.",
+}));
+MODES.push(bandMode({
+  id: "friendly", label: "Friendliness (estimate)", title: "Friendliness towards visitors", field: "friendly",
+  cuts: [2, 3, 4, 5],
+  labels: ["1 · Reserved", "2", "3 · Polite but reserved", "4 · Friendly", "5 · Very warm"],
+  fmt: v => `${v} / 5`, note: "Subjective estimate from expat surveys and travel reports.",
+}));

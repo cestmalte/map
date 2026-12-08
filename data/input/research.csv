@@ -1,0 +1,205 @@
+# Researched estimates (written for this map, Dec 2026). Not official data: the site labels these as estimates.
+# main_lang = most widely spoken language; family/branch = its language family.
+# religion = largest group with approximate share (Pew Research Center 2020 estimates, rounded).
+# budget_eur = mid-range traveller, per person per day, sharing a double room: simple hotel, eating out in local restaurants, local transport, one paid sight.
+# tip codes: none = not expected (can be awkward); round = round up / small change; 5-10, 10, 10-15, 15-20 = % in sit-down restaurants.
+# friendly = how welcoming people tend to be towards visitors, 1 (reserved) to 5 (very warm). Subjective; drawn from InterNations Expat Insider friendliness rankings and travel reports.
+id|main_lang|family|branch|religion|rel_pct|budget_eur|tip|tip_note|friendly
+AFG|Dari, Pashto|Indo-European|Iranian|Islam|99|35|round||4
+AGO|Portuguese|Indo-European|Romance|Christianity|90|100|10|Often added to the bill in Luanda|4
+ALB|Albanian|Indo-European|Albanian|Islam|55|45|10||5
+AND|Catalan|Indo-European|Romance|Christianity|85|110|5-10||3
+ARE|Arabic|Afro-Asiatic|Semitic|Islam|75|150|10|Service charge often included|4
+ARG|Spanish|Indo-European|Romance|Christianity|80|60|10|Leave cash; card tips often not possible|4
+ARM|Armenian|Indo-European|Armenian|Christianity|95|50|10|Service charge often included|5
+ATG|English|Indo-European|Germanic|Christianity|90|180|10-15|Check for 10% service charge|4
+AUS|English|Indo-European|Germanic|Christianity|45|140|none|Not expected; round up for great service|4
+AUT|German|Indo-European|Germanic|Christianity|70|130|5-10|Round up when paying, say the total|3
+AZE|Azerbaijani|Turkic|Oghuz|Islam|95|55|10||4
+BDI|Kirundi|Niger-Congo|Bantu|Christianity|90|40|round||4
+BEL|Dutch, French|Indo-European|Germanic|Christianity|55|130|round|Service included; round up|3
+BEN|French, Fon|Niger-Congo|Gbe|Christianity|50|50|round||4
+BFA|Mooré, French|Niger-Congo|Gur|Islam|60|45|round||4
+BGD|Bengali|Indo-European|Indo-Aryan|Islam|90|35|10||4
+BGR|Bulgarian|Indo-European|Slavic|Christianity|80|50|10||4
+BHR|Arabic|Afro-Asiatic|Semitic|Islam|75|110|10|Service charge often included|4
+BHS|English|Indo-European|Germanic|Christianity|95|220|15-20|Often added automatically|4
+BIH|Bosnian, Serbian, Croatian|Indo-European|Slavic|Islam|50|45|10||5
+BLR|Belarusian, Russian|Indo-European|Slavic|Christianity|80|45|10||4
+BLZ|English, Spanish, Kriol|Indo-European|Germanic|Christianity|85|80|10-15||5
+BOL|Spanish|Indo-European|Romance|Christianity|90|40|10||4
+BRA|Portuguese|Indo-European|Romance|Christianity|85|60|10|10% "serviço" is usually on the bill|5
+BRB|English|Indo-European|Germanic|Christianity|90|170|10-15|Check for service charge|4
+BRN|Malay|Austronesian|Malayic|Islam|80|80|none|Service charge often included|4
+BTN|Dzongkha|Sino-Tibetan|Tibetic|Buddhism|75|250|round|Tour guides and drivers expect tips; daily SDF included in budget|5
+BWA|Setswana, English|Niger-Congo|Bantu|Christianity|80|130|10||4
+CAF|Sango, French|Niger-Congo|Ubangian|Christianity|75|90|round||3
+CAN|English, French|Indo-European|Germanic|Christianity|55|140|15-20||5
+CHE|Swiss German, French|Indo-European|Germanic|Christianity|60|220|round|Service included; round up|3
+CHL|Spanish|Indo-European|Romance|Christianity|65|80|10|You'll be asked "¿incluye propina?"|4
+CHN|Mandarin Chinese|Sino-Tibetan|Sinitic|Unaffiliated|50|65|none|Not expected, except tour guides|4
+CIV|French, Dyula|Niger-Congo|Mande|Christianity|45|70|round||4
+CMR|French, English|Niger-Congo|Bantu|Christianity|65|60|round||4
+COD|Lingala, Swahili, French|Niger-Congo|Bantu|Christianity|95|90|round||3
+COG|Lingala, French|Niger-Congo|Bantu|Christianity|85|90|round||4
+COL|Spanish|Indo-European|Romance|Christianity|90|45|10|10% is suggested on the bill; you may decline|5
+COM|Comorian|Niger-Congo|Bantu|Islam|98|60|round||4
+CPV|Kabuverdianu, Portuguese|Indo-European|Romance (creole)|Christianity|90|70|round||5
+CRI|Spanish|Indo-European|Romance|Christianity|85|85|round|10% service is included by law|5
+CUB|Spanish|Indo-European|Romance|Unaffiliated|55|60|10|Tips in cash matter a lot to workers|5
+CYN|Turkish|Turkic|Oghuz|Islam|95|50|10||4
+CYP|Greek|Indo-European|Hellenic|Christianity|75|90|10|Sometimes included|4
+CZE|Czech|Indo-European|Slavic|Unaffiliated|75|75|10||3
+DEU|German|Indo-European|Germanic|Christianity|55|120|5-10|Round up when paying, say the total|3
+DJI|Somali, Afar, French|Afro-Asiatic|Cushitic|Islam|95|100|round||3
+DMA|English|Indo-European|Germanic|Christianity|90|120|10||4
+DNK|Danish|Indo-European|Germanic|Christianity|75|170|none|Service included; round up for great service|3
+DOM|Spanish|Indo-European|Romance|Christianity|80|70|10|10% service charge plus a little extra|5
+DZA|Arabic, Berber|Afro-Asiatic|Semitic|Islam|98|50|round||4
+ECU|Spanish|Indo-European|Romance|Christianity|90|50|10|Often included|4
+EGY|Arabic|Afro-Asiatic|Semitic|Islam|90|40|10|Small tips ("baksheesh") for many services|4
+ERI|Tigrinya|Afro-Asiatic|Semitic|Christianity|60|60|round||4
+ESP|Spanish|Indo-European|Romance|Christianity|70|100|round|Leave a few coins; 5-10% for great service|4
+EST|Estonian|Uralic|Finnic|Unaffiliated|60|85|5-10||3
+ETH|Amharic, Oromo|Afro-Asiatic|Semitic|Christianity|65|50|10||4
+FIN|Finnish|Uralic|Finnic|Christianity|70|140|none|Not expected|3
+FJI|English, Fijian|Austronesian|Oceanic|Christianity|65|100|none|Not expected; resorts have staff funds|5
+FRA|French|Indo-European|Romance|Christianity|50|130|round|Service included; leave small change|3
+FSM|English, Chuukese|Austronesian|Oceanic|Christianity|95|130|round||4
+GAB|French|Indo-European|Romance|Christianity|80|110|round||4
+GBR|English|Indo-European|Germanic|Christianity|45|150|10-15|Often a 12.5% service charge on the bill|4
+GEO|Georgian|Kartvelian|Karto-Zan|Christianity|85|45|10|Often included|5
+GHA|English, Twi|Niger-Congo|Kwa|Christianity|70|60|10||5
+GIN|French, Fula|Niger-Congo|Atlantic|Islam|85|55|round||4
+GMB|English, Mandinka|Niger-Congo|Mande|Islam|95|50|10||5
+GNB|Portuguese, Kriol|Indo-European|Romance (creole)|Islam|45|50|round||4
+GNQ|Spanish, Fang|Niger-Congo|Bantu|Christianity|90|110|round||3
+GRC|Greek|Indo-European|Hellenic|Christianity|90|90|5-10||4
+GRD|English|Indo-European|Germanic|Christianity|95|140|10|Check for service charge|5
+GTM|Spanish|Indo-European|Romance|Christianity|95|45|10||4
+GUY|English|Indo-European|Germanic|Christianity|65|90|10||4
+HND|Spanish|Indo-European|Romance|Christianity|90|50|10||4
+HRV|Croatian|Indo-European|Slavic|Christianity|90|90|10||4
+HTI|Haitian Creole, French|Indo-European|Romance (creole)|Christianity|85|70|10||4
+HUN|Hungarian|Uralic|Ugric|Christianity|55|65|10-15|Check for a service charge first|3
+IDN|Indonesian|Austronesian|Malayic|Islam|85|45|5-10|Often 5-10% service on bills|5
+IND|Hindi, English|Indo-European|Indo-Aryan|Hinduism|80|35|10||4
+IRL|English|Indo-European|Germanic|Christianity|80|160|10-15||5
+IRN|Persian|Indo-European|Iranian|Islam|99|35|10||5
+IRQ|Arabic, Kurdish|Afro-Asiatic|Semitic|Islam|98|60|10||5
+ISL|Icelandic|Indo-European|Germanic|Christianity|75|210|none|Not expected|4
+ISR|Hebrew|Afro-Asiatic|Semitic|Judaism|75|160|10-15||4
+ITA|Italian|Indo-European|Romance|Christianity|80|120|round|Cover charge ("coperto") is common; round up|4
+JAM|English, Patois|Indo-European|Germanic (creole)|Christianity|70|100|10-15|Check for service charge|4
+JOR|Arabic|Afro-Asiatic|Semitic|Islam|95|85|10|Often included|5
+JPN|Japanese|Japonic|Japanese|Unaffiliated|55|110|none|Not done; can cause confusion|4
+KAZ|Kazakh, Russian|Turkic|Kipchak|Islam|70|50|10|Often included|4
+KEN|Swahili, English|Niger-Congo|Bantu|Christianity|85|90|10|Tip safari guides separately|5
+KGZ|Kyrgyz, Russian|Turkic|Kipchak|Islam|90|35|10|Often included|5
+KHM|Khmer|Austroasiatic|Khmeric|Buddhism|97|40|round|Appreciated, not expected|5
+KIR|Gilbertese, English|Austronesian|Oceanic|Christianity|95|120|none||5
+KNA|English|Indo-European|Germanic|Christianity|90|170|10-15|Check for service charge|4
+KOR|Korean|Koreanic|Korean|Unaffiliated|50|95|none|Not expected|4
+KWT|Arabic|Afro-Asiatic|Semitic|Islam|75|120|10||3
+LAO|Lao|Kra-Dai|Tai|Buddhism|65|35|round|Appreciated, not expected|5
+LBN|Arabic|Afro-Asiatic|Semitic|Islam|60|70|10-15||5
+LBR|English|Indo-European|Germanic|Christianity|85|70|round||4
+LBY|Arabic|Afro-Asiatic|Semitic|Islam|97|60|round||4
+LCA|English, Kwéyòl|Indo-European|Germanic|Christianity|90|160|10|Check for service charge|4
+LIE|German|Indo-European|Germanic|Christianity|85|200|round|Service included|3
+LKA|Sinhala, Tamil|Indo-European|Indo-Aryan|Buddhism|70|45|10|10% service charge is common; add a little|5
+LSO|Sesotho, English|Niger-Congo|Bantu|Christianity|95|50|10||4
+LTU|Lithuanian|Indo-European|Baltic|Christianity|85|65|10||3
+LUX|Luxembourgish, French|Indo-European|Germanic|Christianity|65|170|round|Service included|3
+LVA|Latvian|Indo-European|Baltic|Christianity|60|70|10||3
+MAR|Arabic, Berber|Afro-Asiatic|Semitic|Islam|99|50|10|Small tips expected for many services|4
+MCO|French|Indo-European|Romance|Christianity|85|250|round|Service included|3
+MDA|Romanian|Indo-European|Romance|Christianity|95|40|10||4
+MDG|Malagasy, French|Austronesian|Barito|Christianity|85|45|round||5
+MDV|Dhivehi|Indo-European|Indo-Aryan|Islam|99|180|round|10% service charge is added|4
+MEX|Spanish|Indo-European|Romance|Christianity|90|60|10-15||5
+MHL|Marshallese, English|Austronesian|Oceanic|Christianity|95|140|none||4
+MKD|Macedonian|Indo-European|Slavic|Christianity|65|40|10||5
+MLI|Bambara, French|Niger-Congo|Mande|Islam|95|50|round||4
+MLT|Maltese, English|Afro-Asiatic|Semitic|Christianity|90|95|5-10||4
+MMR|Burmese|Sino-Tibetan|Lolo-Burmese|Buddhism|85|40|round|Not expected; appreciated|5
+MNE|Montenegrin|Indo-European|Slavic|Christianity|75|60|10||4
+MNG|Mongolian|Mongolic|Mongolic|Buddhism|55|50|10|Tip tour guides and drivers|4
+MOZ|Portuguese|Indo-European|Romance|Christianity|60|60|10||4
+MRT|Hassaniya Arabic|Afro-Asiatic|Semitic|Islam|99|55|round||4
+MUS|Mauritian Creole|Indo-European|Romance (creole)|Hinduism|50|100|round||5
+MWI|Chichewa, English|Niger-Congo|Bantu|Christianity|80|45|10||5
+MYS|Malay|Austronesian|Malayic|Islam|65|50|none|Service charge often included|5
+NAM|English, Oshiwambo|Niger-Congo|Bantu|Christianity|90|90|10||4
+NER|Hausa, French|Afro-Asiatic|Chadic|Islam|99|50|round||4
+NGA|English, Hausa|Niger-Congo|Volta-Niger|Christianity|50|70|10||4
+NIC|Spanish|Indo-European|Romance|Christianity|80|40|10|Often included|5
+NLD|Dutch|Indo-European|Germanic|Unaffiliated|55|140|round|Service included; round up|3
+NOR|Norwegian|Indo-European|Germanic|Christianity|65|200|none|Not expected|3
+NPL|Nepali|Indo-European|Indo-Aryan|Hinduism|80|30|10|Tip trekking guides and porters separately|5
+NRU|Nauruan, English|Austronesian|Oceanic|Christianity|95|150|none||4
+NZL|English|Indo-European|Germanic|Unaffiliated|50|130|none|Not expected|5
+OMN|Arabic|Afro-Asiatic|Semitic|Islam|85|110|10|Often included in hotels|5
+PAK|Urdu, Punjabi|Indo-European|Indo-Aryan|Islam|96|35|10||5
+PAN|Spanish|Indo-European|Romance|Christianity|90|75|10||5
+PER|Spanish, Quechua|Indo-European|Romance|Christianity|90|50|10||4
+PHL|Filipino, English|Austronesian|Philippine|Christianity|90|50|10|Check for service charge|5
+PLW|Palauan, English|Austronesian|Palauan|Christianity|90|170|10-15||4
+PNG|Tok Pisin, English|Indo-European|Germanic (creole)|Christianity|95|120|none|Not expected|3
+POL|Polish|Indo-European|Slavic|Christianity|90|65|10||4
+PRK|Korean|Koreanic|Korean|Unaffiliated|70|200|none|Organised tours only; guides get a tip at the end|3
+PRT|Portuguese|Indo-European|Romance|Christianity|85|85|5-10||5
+PRY|Spanish, Guaraní|Indo-European|Romance|Christianity|95|45|10||4
+PSE|Arabic|Afro-Asiatic|Semitic|Islam|95|55|10||5
+QAT|Arabic|Afro-Asiatic|Semitic|Islam|65|150|10|Service charge often included|4
+ROU|Romanian|Indo-European|Romance|Christianity|95|55|10||4
+RUS|Russian|Indo-European|Slavic|Christianity|70|60|10||3
+RWA|Kinyarwanda|Niger-Congo|Bantu|Christianity|95|90|10||4
+SAU|Arabic|Afro-Asiatic|Semitic|Islam|95|130|10||4
+SDN|Arabic|Afro-Asiatic|Semitic|Islam|95|50|round||5
+SEN|Wolof, French|Niger-Congo|Atlantic|Islam|95|60|round|"Teranga" (hospitality) is a point of pride|5
+SGP|English, Mandarin|Indo-European|Germanic|Buddhism|30|160|none|10% service charge is added|4
+SLB|Pijin, English|Indo-European|Germanic (creole)|Christianity|95|110|none||4
+SLE|Krio, English|Indo-European|Germanic (creole)|Islam|75|60|round||5
+SLV|Spanish|Indo-European|Romance|Christianity|85|50|10||4
+SMR|Italian|Indo-European|Romance|Christianity|90|110|round||4
+SOM|Somali|Afro-Asiatic|Cushitic|Islam|99|80|round||3
+SRB|Serbian|Indo-European|Slavic|Christianity|90|50|10||5
+SSD|English, Arabic|Afro-Asiatic|Semitic (creole)|Christianity|60|120|round||3
+STP|Portuguese|Indo-European|Romance|Christianity|80|70|round||5
+SUR|Dutch, Sranan Tongo|Indo-European|Germanic|Christianity|50|70|10||4
+SVK|Slovak|Indo-European|Slavic|Christianity|75|65|10||3
+SVN|Slovene|Indo-European|Slavic|Christianity|75|85|10||4
+SWE|Swedish|Indo-European|Germanic|Unaffiliated|55|150|round|Not expected; round up for great service|3
+SWZ|Siswati, English|Niger-Congo|Bantu|Christianity|90|55|10||4
+SYC|Seychellois Creole|Indo-European|Romance (creole)|Christianity|90|200|round|Service charge often included|4
+SYR|Arabic|Afro-Asiatic|Semitic|Islam|90|40|10||5
+TCD|Chadian Arabic, French|Afro-Asiatic|Semitic|Islam|55|80|round||4
+TGO|Ewe, French|Niger-Congo|Gbe|Christianity|45|45|round||4
+THA|Thai|Kra-Dai|Tai|Buddhism|93|50|round|Leave small change; tip massage staff|5
+TJK|Tajik|Indo-European|Iranian|Islam|97|35|10||5
+TKM|Turkmen|Turkic|Oghuz|Islam|93|60|10||3
+TLS|Tetum, Portuguese|Austronesian|Timoric|Christianity|98|60|round||5
+TON|Tongan, English|Austronesian|Oceanic|Christianity|98|100|none||5
+TTO|English|Indo-European|Germanic|Christianity|65|110|10-15|Check for service charge|4
+TUN|Arabic|Afro-Asiatic|Semitic|Islam|99|45|10||4
+TUR|Turkish|Turkic|Oghuz|Islam|95|55|10||5
+TUV|Tuvaluan, English|Austronesian|Oceanic|Christianity|97|130|none||5
+TWN|Mandarin Chinese|Sino-Tibetan|Sinitic|Folk religion|45|80|none|10% service charge in hotels and nicer restaurants|5
+TZA|Swahili, English|Niger-Congo|Bantu|Christianity|60|110|10|Tip safari guides separately|5
+UGA|English, Luganda|Niger-Congo|Bantu|Christianity|85|70|10||5
+UKR|Ukrainian|Indo-European|Slavic|Christianity|85|45|10||4
+URY|Spanish|Indo-European|Romance|Unaffiliated|45|85|10||4
+USA|English|Indo-European|Germanic|Christianity|65|170|15-20|Also tip bartenders, taxis and hotel staff|5
+UZB|Uzbek|Turkic|Karluk|Islam|95|40|10|Often included|5
+VAT|Italian|Indo-European|Romance|Christianity|100|120|round||4
+VCT|English|Indo-European|Germanic|Christianity|90|140|10||4
+VEN|Spanish|Indo-European|Romance|Christianity|85|50|10||4
+VNM|Vietnamese|Austroasiatic|Vietic|Unaffiliated|70|40|round|Appreciated, not expected|5
+VUT|Bislama|Indo-European|Germanic (creole)|Christianity|95|120|none|Not part of the culture|5
+WSM|Samoan, English|Austronesian|Oceanic|Christianity|98|100|none||5
+XKX|Albanian|Indo-European|Albanian|Islam|95|40|10||5
+YEM|Arabic|Afro-Asiatic|Semitic|Islam|99|40|round||5
+ZAF|Zulu, Xhosa, English|Niger-Congo|Bantu|Christianity|85|70|10-15|Also tip car guards and petrol attendants|4
+ZMB|Bemba, English|Niger-Congo|Bantu|Christianity|95|70|10||5
+ZWE|Shona, English|Niger-Congo|Bantu|Christianity|85|80|10||5

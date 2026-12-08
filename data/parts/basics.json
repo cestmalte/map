@@ -16,6 +16,11 @@
    "income": "LIC",
    "inflation_pct": -6.6,
    "landlocked": true,
+   "languages": [
+    "Dari",
+    "Pashto",
+    "Turkmen"
+   ],
    "life_expectancy": 66.29,
    "population": 43844111,
    "region": "Asia",
@@ -39,6 +44,9 @@
    "income": "LMC",
    "inflation_pct": 20.16,
    "landlocked": false,
+   "languages": [
+    "Portuguese"
+   ],
    "life_expectancy": 64.81,
    "population": 39040039,
    "region": "Africa",
@@ -62,6 +70,9 @@
    "income": "UMC",
    "inflation_pct": 2.15,
    "landlocked": false,
+   "languages": [
+    "Albanian"
+   ],
    "life_expectancy": 79.78,
    "population": 2349580,
    "region": "Europe",
@@ -84,6 +95,9 @@
    "gdp_pc_usd": 54292,
    "income": "HIC",
    "landlocked": true,
+   "languages": [
+    "Catalan"
+   ],
    "life_expectancy": 84.19,
    "population": 82904,
    "region": "Europe",
@@ -106,6 +120,9 @@
    "income": "HIC",
    "inflation_pct": 1.25,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 83.07,
    "population": 11513149,
    "region": "Asia",
@@ -129,6 +146,10 @@
    "income": "UMC",
    "inflation_pct": 219.88,
    "landlocked": false,
+   "languages": [
+    "Guaraní",
+    "Spanish"
+   ],
    "life_expectancy": 77.54,
    "population": 45851378,
    "region": "Americas",
@@ -152,6 +173,9 @@
    "income": "UMC",
    "inflation_pct": 3.31,
    "landlocked": true,
+   "languages": [
+    "Armenian"
+   ],
    "life_expectancy": 78.32,
    "population": 3086700,
    "region": "Asia",
@@ -175,6 +199,9 @@
    "income": "HIC",
    "inflation_pct": 1.37,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 77.77,
    "population": 94209,
    "region": "Americas",
@@ -197,6 +224,9 @@
    "income": "HIC",
    "inflation_pct": 2.87,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 83.05,
    "population": 27614411,
    "region": "Oceania",
@@ -220,6 +250,9 @@
    "income": "HIC",
    "inflation_pct": 3.53,
    "landlocked": true,
+   "languages": [
+    "Austro-Bavarian German"
+   ],
    "life_expectancy": 82,
    "population": 9208163,
    "region": "Europe",
@@ -243,6 +276,10 @@
    "income": "UMC",
    "inflation_pct": 5.62,
    "landlocked": true,
+   "languages": [
+    "Azerbaijani",
+    "Russian"
+   ],
    "life_expectancy": 74.58,
    "population": 10246996,
    "region": "Asia",
@@ -266,6 +303,10 @@
    "income": "LIC",
    "inflation_pct": 34.13,
    "landlocked": true,
+   "languages": [
+    "French",
+    "Kirundi"
+   ],
    "life_expectancy": 63.82,
    "population": 14390003,
    "region": "Africa",
@@ -289,6 +330,11 @@
    "income": "HIC",
    "inflation_pct": 2.47,
    "landlocked": false,
+   "languages": [
+    "German",
+    "French",
+    "Dutch"
+   ],
    "life_expectancy": 82.3,
    "population": 11941781,
    "region": "Europe",
@@ -312,6 +358,9 @@
    "income": "LMC",
    "inflation_pct": 1.1,
    "landlocked": false,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 60.96,
    "population": 14814460,
    "region": "Africa",
@@ -335,6 +384,9 @@
    "income": "LIC",
    "inflation_pct": -0.59,
    "landlocked": true,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 61.29,
    "population": 24074580,
    "region": "Africa",
@@ -358,6 +410,9 @@
    "income": "LMC",
    "inflation_pct": 8.77,
    "landlocked": false,
+   "languages": [
+    "Bengali"
+   ],
    "life_expectancy": 74.93,
    "population": 175686899,
    "region": "Asia",
@@ -381,6 +436,9 @@
    "income": "HIC",
    "inflation_pct": 4.58,
    "landlocked": false,
+   "languages": [
+    "Bulgarian"
+   ],
    "life_expectancy": 75.76,
    "population": 6433302,
    "region": "Europe",
@@ -404,6 +462,9 @@
    "income": "HIC",
    "inflation_pct": -0.14,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 81.42,
    "population": 1600366,
    "region": "Asia",
@@ -432,6 +493,9 @@
    "income": "HIC",
    "inflation_pct": 1.11,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 74.71,
    "population": 403033,
    "region": "Americas",
@@ -455,6 +519,11 @@
    "income": "UMC",
    "inflation_pct": 3.98,
    "landlocked": false,
+   "languages": [
+    "Bosnian",
+    "Croatian",
+    "Serbian"
+   ],
    "life_expectancy": 78.04,
    "population": 3140095,
    "region": "Europe",
@@ -478,6 +547,10 @@
    "income": "UMC",
    "inflation_pct": 6.6,
    "landlocked": true,
+   "languages": [
+    "Belarusian",
+    "Russian"
+   ],
    "life_expectancy": 74.37,
    "population": 9085991,
    "region": "Europe",
@@ -501,6 +574,11 @@
    "income": "UMC",
    "inflation_pct": 1.06,
    "landlocked": false,
+   "languages": [
+    "Belizean Creole",
+    "English",
+    "Spanish"
+   ],
    "life_expectancy": 73.74,
    "population": 422924,
    "region": "Americas",
@@ -524,6 +602,12 @@
    "income": "LMC",
    "inflation_pct": 19.52,
    "landlocked": true,
+   "languages": [
+    "Aymara",
+    "Guaraní",
+    "Quechua",
+    "Spanish"
+   ],
    "life_expectancy": 68.74,
    "population": 12581843,
    "region": "Americas",
@@ -547,6 +631,9 @@
    "income": "UMC",
    "inflation_pct": 5.02,
    "landlocked": false,
+   "languages": [
+    "Portuguese"
+   ],
    "life_expectancy": 76.02,
    "population": 212812405,
    "region": "Americas",
@@ -570,6 +657,9 @@
    "income": "HIC",
    "inflation_pct": 0.85,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 76.33,
    "population": 282623,
    "region": "Americas",
@@ -598,6 +688,9 @@
    "income": "HIC",
    "inflation_pct": -0.3,
    "landlocked": false,
+   "languages": [
+    "Malay"
+   ],
    "life_expectancy": 75.5,
    "population": 466330,
    "region": "Asia",
@@ -626,6 +719,9 @@
    "income": "LMC",
    "inflation_pct": 3.56,
    "landlocked": true,
+   "languages": [
+    "Dzongkha"
+   ],
    "life_expectancy": 73.26,
    "population": 796682,
    "region": "Asia",
@@ -649,6 +745,10 @@
    "income": "UMC",
    "inflation_pct": 2.66,
    "landlocked": true,
+   "languages": [
+    "English",
+    "Tswana"
+   ],
    "life_expectancy": 69.29,
    "population": 2562122,
    "region": "Africa",
@@ -672,6 +772,10 @@
    "income": "LIC",
    "inflation_pct": 1,
    "landlocked": true,
+   "languages": [
+    "French",
+    "Sango"
+   ],
    "life_expectancy": 57.67,
    "population": 5513282,
    "region": "Africa",
@@ -695,6 +799,10 @@
    "income": "HIC",
    "inflation_pct": 2.07,
    "landlocked": false,
+   "languages": [
+    "English",
+    "French"
+   ],
    "life_expectancy": 82.11,
    "population": 41651653,
    "region": "Americas",
@@ -718,6 +826,12 @@
    "income": "HIC",
    "inflation_pct": 0.15,
    "landlocked": true,
+   "languages": [
+    "French",
+    "Swiss German",
+    "Italian",
+    "Romansh"
+   ],
    "life_expectancy": 84.41,
    "population": 9092436,
    "region": "Europe",
@@ -741,6 +855,9 @@
    "income": "HIC",
    "inflation_pct": 4.21,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 81.36,
    "population": 19859921,
    "region": "Americas",
@@ -764,6 +881,9 @@
    "income": "UMC",
    "inflation_pct": 0.06,
    "landlocked": false,
+   "languages": [
+    "Chinese"
+   ],
    "life_expectancy": 78.02,
    "population": 1406585000,
    "region": "Asia",
@@ -787,6 +907,9 @@
    "income": "LMC",
    "inflation_pct": 0.13,
    "landlocked": false,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 62.11,
    "population": 32711547,
    "region": "Africa",
@@ -810,6 +933,10 @@
    "income": "LMC",
    "inflation_pct": 3.4,
    "landlocked": false,
+   "languages": [
+    "English",
+    "French"
+   ],
    "life_expectancy": 63.97,
    "population": 29879337,
    "region": "Africa",
@@ -833,6 +960,13 @@
    "income": "LIC",
    "inflation_pct": 2.89,
    "landlocked": false,
+   "languages": [
+    "French",
+    "Kikongo",
+    "Lingala",
+    "Tshiluba",
+    "Swahili"
+   ],
    "life_expectancy": 62.07,
    "population": 112832473,
    "region": "Africa",
@@ -856,6 +990,11 @@
    "income": "LMC",
    "inflation_pct": 2.4,
    "landlocked": false,
+   "languages": [
+    "French",
+    "Kikongo",
+    "Lingala"
+   ],
    "life_expectancy": 66,
    "population": 6484437,
    "region": "Africa",
@@ -879,6 +1018,9 @@
    "income": "UMC",
    "inflation_pct": 5.14,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 77.91,
    "population": 53425635,
    "region": "Americas",
@@ -902,6 +1044,11 @@
    "income": "LMC",
    "inflation_pct": 3.25,
    "landlocked": false,
+   "languages": [
+    "Arabic",
+    "French",
+    "Comorian"
+   ],
    "life_expectancy": 67.02,
    "population": 882847,
    "region": "Africa",
@@ -925,6 +1072,9 @@
    "income": "UMC",
    "inflation_pct": 2.34,
    "landlocked": false,
+   "languages": [
+    "Portuguese"
+   ],
    "life_expectancy": 76.22,
    "population": 527326,
    "region": "Africa",
@@ -948,6 +1098,9 @@
    "income": "HIC",
    "inflation_pct": -0.07,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 81,
    "population": 5152950,
    "region": "Americas",
@@ -970,6 +1123,9 @@
    "gdp_pc_usd": 9605,
    "income": "UMC",
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 78.26,
    "population": 10937203,
    "region": "Americas",
@@ -1008,6 +1164,10 @@
    "income": "HIC",
    "inflation_pct": 0.13,
    "landlocked": false,
+   "languages": [
+    "Greek",
+    "Turkish"
+   ],
    "life_expectancy": 81.82,
    "population": 1370754,
    "region": "Europe",
@@ -1031,6 +1191,10 @@
    "income": "HIC",
    "inflation_pct": 2.46,
    "landlocked": true,
+   "languages": [
+    "Czech",
+    "Slovak"
+   ],
    "life_expectancy": 79.98,
    "population": 10886878,
    "region": "Europe",
@@ -1054,6 +1218,9 @@
    "income": "HIC",
    "inflation_pct": 2.17,
    "landlocked": false,
+   "languages": [
+    "German"
+   ],
    "life_expectancy": 80.79,
    "population": 83491249,
    "region": "Europe",
@@ -1077,6 +1244,10 @@
    "income": "LMC",
    "inflation_pct": -0.31,
    "landlocked": false,
+   "languages": [
+    "Arabic",
+    "French"
+   ],
    "life_expectancy": 66.2,
    "population": 1184076,
    "region": "Africa",
@@ -1100,6 +1271,9 @@
    "income": "UMC",
    "inflation_pct": 2.53,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 71.29,
    "population": 65871,
    "region": "Americas",
@@ -1122,6 +1296,9 @@
    "income": "HIC",
    "inflation_pct": 1.89,
    "landlocked": false,
+   "languages": [
+    "Danish"
+   ],
    "life_expectancy": 82.25,
    "population": 6009169,
    "region": "Europe",
@@ -1145,6 +1322,9 @@
    "income": "UMC",
    "inflation_pct": 3.87,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 73.87,
    "population": 11520487,
    "region": "Americas",
@@ -1168,6 +1348,9 @@
    "income": "UMC",
    "inflation_pct": 1.42,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 76.47,
    "population": 47435312,
    "region": "Africa",
@@ -1191,6 +1374,9 @@
    "income": "UMC",
    "inflation_pct": 0.71,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 77.58,
    "population": 18289896,
    "region": "Americas",
@@ -1214,6 +1400,9 @@
    "income": "LMC",
    "inflation_pct": 14.07,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 71.81,
    "population": 118365995,
    "region": "Africa",
@@ -1236,6 +1425,11 @@
    "gdp_pc_usd": 688.68,
    "income": "LIC",
    "landlocked": false,
+   "languages": [
+    "Arabic",
+    "English",
+    "Tigrinya"
+   ],
    "life_expectancy": 68.89,
    "population": 3607003,
    "region": "Africa",
@@ -1259,6 +1453,9 @@
    "income": "HIC",
    "inflation_pct": 2.67,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 83.89,
    "population": 49355143,
    "region": "Europe",
@@ -1282,6 +1479,9 @@
    "income": "HIC",
    "inflation_pct": 4.83,
    "landlocked": false,
+   "languages": [
+    "Estonian"
+   ],
    "life_expectancy": 79.3,
    "population": 1366475,
    "region": "Europe",
@@ -1305,6 +1505,9 @@
    "income": "LIC",
    "inflation_pct": 13.23,
    "landlocked": true,
+   "languages": [
+    "Amharic"
+   ],
    "life_expectancy": 67.6,
    "population": 135472051,
    "region": "Africa",
@@ -1328,6 +1531,10 @@
    "income": "HIC",
    "inflation_pct": 0.33,
    "landlocked": false,
+   "languages": [
+    "Finnish",
+    "Swedish"
+   ],
    "life_expectancy": 82.34,
    "population": 5646436,
    "region": "Europe",
@@ -1351,6 +1558,11 @@
    "income": "UMC",
    "inflation_pct": -1.38,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Fijian",
+    "Fiji Hindi"
+   ],
    "life_expectancy": 67.46,
    "population": 933154,
    "region": "Oceania",
@@ -1374,6 +1586,9 @@
    "income": "HIC",
    "inflation_pct": 0.94,
    "landlocked": false,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 82.98,
    "population": 68720337,
    "region": "Europe",
@@ -1390,6 +1605,9 @@
    "income": "UMC",
    "inflation_pct": 5.41,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 67.36,
    "population": 113683,
    "region": "Oceania",
@@ -1412,6 +1630,9 @@
    "income": "UMC",
    "inflation_pct": 1.77,
    "landlocked": false,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 68.51,
    "population": 2593130,
    "region": "Africa",
@@ -1435,6 +1656,9 @@
    "income": "HIC",
    "inflation_pct": 3.88,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 81.39,
    "population": 69487000,
    "region": "Europe",
@@ -1458,6 +1682,9 @@
    "income": "UMC",
    "inflation_pct": 3.87,
    "landlocked": false,
+   "languages": [
+    "Georgian"
+   ],
    "life_expectancy": 74.66,
    "population": 3935766,
    "region": "Asia",
@@ -1481,6 +1708,9 @@
    "income": "LMC",
    "inflation_pct": 14.2,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 65.69,
    "population": 35064272,
    "region": "Africa",
@@ -1504,6 +1734,9 @@
    "income": "LMC",
    "inflation_pct": 3.57,
    "landlocked": false,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 60.9,
    "population": 15099727,
    "region": "Africa",
@@ -1527,6 +1760,9 @@
    "income": "LIC",
    "inflation_pct": 11.56,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 66.06,
    "population": 2822093,
    "region": "Africa",
@@ -1550,6 +1786,10 @@
    "income": "LIC",
    "inflation_pct": 0.87,
    "landlocked": false,
+   "languages": [
+    "Portuguese",
+    "Upper Guinea Creole"
+   ],
    "life_expectancy": 64.25,
    "population": 2249515,
    "region": "Africa",
@@ -1573,6 +1813,11 @@
    "income": "UMC",
    "inflation_pct": 2.92,
    "landlocked": false,
+   "languages": [
+    "French",
+    "Portuguese",
+    "Spanish"
+   ],
    "life_expectancy": 63.91,
    "population": 1938431,
    "region": "Africa",
@@ -1596,6 +1841,9 @@
    "income": "HIC",
    "inflation_pct": 2.48,
    "landlocked": false,
+   "languages": [
+    "Greek"
+   ],
    "life_expectancy": 81.84,
    "population": 10413962,
    "region": "Europe",
@@ -1619,6 +1867,9 @@
    "income": "UMC",
    "inflation_pct": 0.61,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 75.37,
    "population": 117303,
    "region": "Americas",
@@ -1641,6 +1892,9 @@
    "income": "UMC",
    "inflation_pct": 1.49,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 72.75,
    "population": 18687881,
    "region": "Americas",
@@ -1664,6 +1918,9 @@
    "income": "HIC",
    "inflation_pct": 3.33,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 70.32,
    "population": 835986,
    "region": "Americas",
@@ -1687,6 +1944,9 @@
    "income": "LMC",
    "inflation_pct": 4.6,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 73.04,
    "population": 11005850,
    "region": "Americas",
@@ -1710,6 +1970,9 @@
    "income": "HIC",
    "inflation_pct": 3.69,
    "landlocked": false,
+   "languages": [
+    "Croatian"
+   ],
    "life_expectancy": 78.93,
    "population": 3876200,
    "region": "Europe",
@@ -1733,6 +1996,10 @@
    "income": "LMC",
    "inflation_pct": 28.64,
    "landlocked": false,
+   "languages": [
+    "French",
+    "Haitian Creole"
+   ],
    "life_expectancy": 65.12,
    "population": 11906095,
    "region": "Americas",
@@ -1756,6 +2023,9 @@
    "income": "HIC",
    "inflation_pct": 4.41,
    "landlocked": true,
+   "languages": [
+    "Hungarian"
+   ],
    "life_expectancy": 76.72,
    "population": 9514251,
    "region": "Europe",
@@ -1779,6 +2049,9 @@
    "income": "UMC",
    "inflation_pct": 1.91,
    "landlocked": false,
+   "languages": [
+    "Indonesian"
+   ],
    "life_expectancy": 71.29,
    "population": 285721236,
    "region": "Asia",
@@ -1802,6 +2075,11 @@
    "income": "LMC",
    "inflation_pct": 2.4,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Hindi",
+    "Tamil"
+   ],
    "life_expectancy": 72.23,
    "population": 1463865525,
    "region": "Asia",
@@ -1825,6 +2103,10 @@
    "income": "HIC",
    "inflation_pct": 2.21,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Irish"
+   ],
    "life_expectancy": 83.01,
    "population": 5484367,
    "region": "Europe",
@@ -1848,6 +2130,9 @@
    "income": "UMC",
    "inflation_pct": 42.17,
    "landlocked": false,
+   "languages": [
+    "Persian (Farsi)"
+   ],
    "life_expectancy": 77.85,
    "population": 92417681,
    "region": "Asia",
@@ -1871,6 +2156,11 @@
    "income": "UMC",
    "inflation_pct": 0.3,
    "landlocked": false,
+   "languages": [
+    "Arabic",
+    "Aramaic",
+    "Sorani"
+   ],
    "life_expectancy": 72.42,
    "population": 47020774,
    "region": "Asia",
@@ -1894,6 +2184,9 @@
    "income": "HIC",
    "inflation_pct": 4.09,
    "landlocked": false,
+   "languages": [
+    "Icelandic"
+   ],
    "life_expectancy": 82.81,
    "population": 392404,
    "region": "Europe",
@@ -1917,6 +2210,10 @@
    "income": "HIC",
    "inflation_pct": 3.04,
    "landlocked": false,
+   "languages": [
+    "Arabic",
+    "Hebrew"
+   ],
    "life_expectancy": 83.2,
    "population": 10122800,
    "region": "Asia",
@@ -1940,6 +2237,9 @@
    "income": "HIC",
    "inflation_pct": 1.53,
    "landlocked": false,
+   "languages": [
+    "Italian"
+   ],
    "life_expectancy": 83.95,
    "population": 58915656,
    "region": "Europe",
@@ -1963,6 +2263,10 @@
    "income": "UMC",
    "inflation_pct": 4,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Jamaican Patois"
+   ],
    "life_expectancy": 71.61,
    "population": 2837077,
    "region": "Americas",
@@ -1986,6 +2290,9 @@
    "income": "UMC",
    "inflation_pct": 1.77,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 77.98,
    "population": 11520684,
    "region": "Asia",
@@ -2009,6 +2316,9 @@
    "income": "HIC",
    "inflation_pct": 3.17,
    "landlocked": false,
+   "languages": [
+    "Japanese"
+   ],
    "life_expectancy": 84.04,
    "population": 123366734,
    "region": "Asia",
@@ -2032,6 +2342,10 @@
    "income": "UMC",
    "inflation_pct": 11.38,
    "landlocked": true,
+   "languages": [
+    "Kazakh",
+    "Russian"
+   ],
    "life_expectancy": 74.53,
    "population": 20843754,
    "region": "Asia",
@@ -2055,6 +2369,10 @@
    "income": "LMC",
    "inflation_pct": 4.07,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Swahili"
+   ],
    "life_expectancy": 63.83,
    "population": 57532493,
    "region": "Africa",
@@ -2078,6 +2396,10 @@
    "income": "LMC",
    "inflation_pct": 8.21,
    "landlocked": true,
+   "languages": [
+    "Kyrgyz",
+    "Russian"
+   ],
    "life_expectancy": 72.4,
    "population": 7343064,
    "region": "Asia",
@@ -2106,6 +2428,9 @@
    "income": "LMC",
    "inflation_pct": 2.35,
    "landlocked": false,
+   "languages": [
+    "Khmer"
+   ],
    "life_expectancy": 70.82,
    "population": 17847982,
    "region": "Asia",
@@ -2134,6 +2459,10 @@
    "income": "LMC",
    "inflation_pct": 6.51,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Gilbertese"
+   ],
    "life_expectancy": 66.6,
    "population": 136488,
    "region": "Oceania",
@@ -2156,6 +2485,9 @@
    "income": "HIC",
    "inflation_pct": 3.56,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 72.28,
    "population": 46922,
    "region": "Americas",
@@ -2178,6 +2510,9 @@
    "income": "HIC",
    "inflation_pct": 2.12,
    "landlocked": false,
+   "languages": [
+    "Korean"
+   ],
    "life_expectancy": 83.63,
    "population": 51684564,
    "region": "Asia",
@@ -2201,6 +2536,9 @@
    "income": "HIC",
    "inflation_pct": 2.36,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 84.58,
    "population": 4865298,
    "region": "Asia",
@@ -2224,6 +2562,9 @@
    "income": "LMC",
    "inflation_pct": 7.74,
    "landlocked": true,
+   "languages": [
+    "Lao"
+   ],
    "life_expectancy": 69.22,
    "population": 7873046,
    "region": "Asia",
@@ -2247,6 +2588,10 @@
    "income": "LMC",
    "inflation_pct": 14.6,
    "landlocked": false,
+   "languages": [
+    "Arabic",
+    "French"
+   ],
    "life_expectancy": 77.94,
    "population": 5849421,
    "region": "Asia",
@@ -2270,6 +2615,9 @@
    "income": "LIC",
    "inflation_pct": 8.32,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 62.32,
    "population": 5731206,
    "region": "Africa",
@@ -2293,6 +2641,9 @@
    "income": "UMC",
    "inflation_pct": 1.84,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 71.12,
    "population": 7458555,
    "region": "Africa",
@@ -2316,6 +2667,9 @@
    "income": "UMC",
    "inflation_pct": 2.03,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 72.85,
    "population": 180149,
    "region": "Americas",
@@ -2338,6 +2692,9 @@
    "gdp_pc_usd": 220167,
    "income": "HIC",
    "landlocked": true,
+   "languages": [
+    "German"
+   ],
    "life_expectancy": 84.2,
    "population": 41024,
    "region": "Europe",
@@ -2360,6 +2717,10 @@
    "income": "UMC",
    "inflation_pct": -4.76,
    "landlocked": false,
+   "languages": [
+    "Sinhala",
+    "Tamil"
+   ],
    "life_expectancy": 77.67,
    "population": 21756000,
    "region": "Asia",
@@ -2388,6 +2749,10 @@
    "income": "LMC",
    "inflation_pct": 4.27,
    "landlocked": true,
+   "languages": [
+    "English",
+    "Sotho"
+   ],
    "life_expectancy": 57.8,
    "population": 2363325,
    "region": "Africa",
@@ -2411,6 +2776,9 @@
    "income": "HIC",
    "inflation_pct": 3.79,
    "landlocked": false,
+   "languages": [
+    "Lithuanian"
+   ],
    "life_expectancy": 77.2,
    "population": 2888774,
    "region": "Europe",
@@ -2434,6 +2802,11 @@
    "income": "HIC",
    "inflation_pct": 2.26,
    "landlocked": true,
+   "languages": [
+    "German",
+    "French",
+    "Luxembourgish"
+   ],
    "life_expectancy": 83.2,
    "population": 686970,
    "region": "Europe",
@@ -2457,6 +2830,9 @@
    "income": "HIC",
    "inflation_pct": 3.75,
    "landlocked": false,
+   "languages": [
+    "Latvian"
+   ],
    "life_expectancy": 76.43,
    "population": 1847785,
    "region": "Europe",
@@ -2480,6 +2856,10 @@
    "income": "LMC",
    "inflation_pct": 0.7,
    "landlocked": false,
+   "languages": [
+    "Arabic",
+    "Berber"
+   ],
    "life_expectancy": 75.49,
    "population": 38430770,
    "region": "Africa",
@@ -2502,6 +2882,9 @@
    "gdp_pc_usd": 288002,
    "income": "HIC",
    "landlocked": false,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 86.5,
    "population": 38341,
    "region": "Europe",
@@ -2524,6 +2907,9 @@
    "income": "UMC",
    "inflation_pct": 7.76,
    "landlocked": true,
+   "languages": [
+    "Moldavian"
+   ],
    "life_expectancy": 71.33,
    "population": 2360527,
    "region": "Europe",
@@ -2547,6 +2933,10 @@
    "income": "LIC",
    "inflation_pct": 8.05,
    "landlocked": false,
+   "languages": [
+    "French",
+    "Malagasy"
+   ],
    "life_expectancy": 63.84,
    "population": 32740678,
    "region": "Africa",
@@ -2570,6 +2960,9 @@
    "income": "UMC",
    "inflation_pct": 4.01,
    "landlocked": false,
+   "languages": [
+    "Maldivian"
+   ],
    "life_expectancy": 81.28,
    "population": 529676,
    "region": "Asia",
@@ -2593,6 +2986,9 @@
    "income": "UMC",
    "inflation_pct": 3.81,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 75.26,
    "population": 131946900,
    "region": "Americas",
@@ -2615,6 +3011,10 @@
    "gdp_pc_usd": 8489,
    "income": "UMC",
    "landlocked": false,
+   "languages": [
+    "English",
+    "Marshallese"
+   ],
    "life_expectancy": 67.08,
    "population": 36282,
    "region": "Oceania",
@@ -2637,6 +3037,9 @@
    "income": "UMC",
    "inflation_pct": 4.07,
    "landlocked": true,
+   "languages": [
+    "Macedonian"
+   ],
    "life_expectancy": 76.62,
    "population": 1820909,
    "region": "Europe",
@@ -2660,6 +3063,9 @@
    "income": "LIC",
    "inflation_pct": 3.28,
    "landlocked": true,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 60.67,
    "population": 25198821,
    "region": "Africa",
@@ -2683,6 +3089,10 @@
    "income": "HIC",
    "inflation_pct": 2.36,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Maltese"
+   ],
    "life_expectancy": 82.96,
    "population": 579704,
    "region": "Europe",
@@ -2706,6 +3116,9 @@
    "income": "LMC",
    "inflation_pct": 8.83,
    "landlocked": false,
+   "languages": [
+    "Burmese"
+   ],
    "life_expectancy": 67.09,
    "population": 54850648,
    "region": "Asia",
@@ -2729,6 +3142,9 @@
    "income": "UMC",
    "inflation_pct": 3.9,
    "landlocked": false,
+   "languages": [
+    "Montenegrin"
+   ],
    "life_expectancy": 77.89,
    "population": 623129,
    "region": "Europe",
@@ -2752,6 +3168,9 @@
    "income": "UMC",
    "inflation_pct": 8.61,
    "landlocked": true,
+   "languages": [
+    "Mongolian"
+   ],
    "life_expectancy": 72.4,
    "population": 3568978,
    "region": "Asia",
@@ -2775,6 +3194,9 @@
    "income": "LIC",
    "inflation_pct": 4.37,
    "landlocked": false,
+   "languages": [
+    "Portuguese"
+   ],
    "life_expectancy": 63.8,
    "population": 35631653,
    "region": "Africa",
@@ -2798,6 +3220,9 @@
    "income": "LMC",
    "inflation_pct": 1.55,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 68.71,
    "population": 5315065,
    "region": "Africa",
@@ -2821,6 +3246,11 @@
    "income": "UMC",
    "inflation_pct": 3.67,
    "landlocked": false,
+   "languages": [
+    "English",
+    "French",
+    "Mauritian Creole"
+   ],
    "life_expectancy": 73.79,
    "population": 1243741,
    "region": "Africa",
@@ -2844,6 +3274,10 @@
    "income": "LIC",
    "inflation_pct": 28.37,
    "landlocked": true,
+   "languages": [
+    "English",
+    "Chewa"
+   ],
    "life_expectancy": 67.56,
    "population": 22216120,
    "region": "Africa",
@@ -2867,6 +3301,10 @@
    "income": "UMC",
    "inflation_pct": 1.38,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Malay"
+   ],
    "life_expectancy": 76.82,
    "population": 35977838,
    "region": "Asia",
@@ -2895,6 +3333,17 @@
    "income": "LMC",
    "inflation_pct": 3.51,
    "landlocked": false,
+   "languages": [
+    "Afrikaans",
+    "German",
+    "English",
+    "Herero",
+    "Khoekhoe",
+    "Kwangali",
+    "Lozi",
+    "Ndonga",
+    "Tswana"
+   ],
    "life_expectancy": 67.52,
    "population": 3092816,
    "region": "Africa",
@@ -2918,6 +3367,9 @@
    "income": "LIC",
    "inflation_pct": -4.45,
    "landlocked": true,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 61.43,
    "population": 27917831,
    "region": "Africa",
@@ -2941,6 +3393,9 @@
    "income": "LMC",
    "inflation_pct": 23.01,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 54.63,
    "population": 237527782,
    "region": "Africa",
@@ -2964,6 +3419,9 @@
    "income": "LMC",
    "inflation_pct": 2.08,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 75.1,
    "population": 7007502,
    "region": "Americas",
@@ -2987,6 +3445,9 @@
    "income": "HIC",
    "inflation_pct": 3.2,
    "landlocked": false,
+   "languages": [
+    "Dutch"
+   ],
    "life_expectancy": 81.97,
    "population": 18087633,
    "region": "Europe",
@@ -3010,6 +3471,11 @@
    "income": "HIC",
    "inflation_pct": 3.04,
    "landlocked": false,
+   "languages": [
+    "Norwegian Nynorsk",
+    "Norwegian Bokmål",
+    "Sami"
+   ],
    "life_expectancy": 83.16,
    "population": 5610870,
    "region": "Europe",
@@ -3033,6 +3499,9 @@
    "income": "LMC",
    "inflation_pct": 2.65,
    "landlocked": true,
+   "languages": [
+    "Nepali"
+   ],
    "life_expectancy": 70.64,
    "population": 29618118,
    "region": "Asia",
@@ -3056,6 +3525,10 @@
    "income": "HIC",
    "inflation_pct": -0.12,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Nauru"
+   ],
    "life_expectancy": 62.28,
    "population": 12025,
    "region": "Oceania",
@@ -3078,6 +3551,11 @@
    "income": "HIC",
    "inflation_pct": 2.84,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Māori",
+    "New Zealand Sign Language"
+   ],
    "life_expectancy": 82.01,
    "population": 5324700,
    "region": "Oceania",
@@ -3101,6 +3579,9 @@
    "income": "HIC",
    "inflation_pct": 0.97,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 80.25,
    "population": 5494691,
    "region": "Asia",
@@ -3124,6 +3605,10 @@
    "income": "LMC",
    "inflation_pct": 3.55,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Urdu"
+   ],
    "life_expectancy": 67.8,
    "population": 255219554,
    "region": "Asia",
@@ -3152,6 +3637,9 @@
    "income": "HIC",
    "inflation_pct": -0.19,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 79.78,
    "population": 4571189,
    "region": "Americas",
@@ -3175,6 +3663,11 @@
    "income": "UMC",
    "inflation_pct": 1.53,
    "landlocked": false,
+   "languages": [
+    "Aymara",
+    "Quechua",
+    "Spanish"
+   ],
    "life_expectancy": 77.94,
    "population": 34576665,
    "region": "Americas",
@@ -3198,6 +3691,10 @@
    "income": "UMC",
    "inflation_pct": 1.66,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Filipino"
+   ],
    "life_expectancy": 69.95,
    "population": 116786962,
    "region": "Asia",
@@ -3221,6 +3718,10 @@
    "income": "HIC",
    "inflation_pct": -0.42,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Palauan"
+   ],
    "life_expectancy": 69.38,
    "population": 17663,
    "region": "Oceania",
@@ -3243,6 +3744,11 @@
    "income": "LMC",
    "inflation_pct": 4.42,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Hiri Motu",
+    "Tok Pisin"
+   ],
    "life_expectancy": 66.26,
    "population": 10762817,
    "region": "Oceania",
@@ -3266,6 +3772,9 @@
    "income": "HIC",
    "inflation_pct": 3.81,
    "landlocked": false,
+   "languages": [
+    "Polish"
+   ],
    "life_expectancy": 78.41,
    "population": 36435861,
    "region": "Europe",
@@ -3287,6 +3796,9 @@
    "flag": "🇰🇵",
    "income": "LIC",
    "landlocked": false,
+   "languages": [
+    "Korean"
+   ],
    "life_expectancy": 73.74,
    "population": 26571036,
    "region": "Asia",
@@ -3310,6 +3822,9 @@
    "income": "HIC",
    "inflation_pct": 2.34,
    "landlocked": false,
+   "languages": [
+    "Portuguese"
+   ],
    "life_expectancy": 82.38,
    "population": 10804871,
    "region": "Europe",
@@ -3333,6 +3848,10 @@
    "income": "UMC",
    "inflation_pct": 4.04,
    "landlocked": true,
+   "languages": [
+    "Guaraní",
+    "Spanish"
+   ],
    "life_expectancy": 73.98,
    "population": 7013078,
    "region": "Americas",
@@ -3366,6 +3885,9 @@
    "income": "LMC",
    "inflation_pct": 9.81,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 69.21,
    "population": 5413596,
    "region": "Asia",
@@ -3389,6 +3911,9 @@
    "income": "HIC",
    "inflation_pct": 1.27,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 82.52,
    "population": 2972215,
    "region": "Asia",
@@ -3412,6 +3937,9 @@
    "income": "HIC",
    "inflation_pct": 7.19,
    "landlocked": false,
+   "languages": [
+    "Romanian"
+   ],
    "life_expectancy": 76.46,
    "population": 19020271,
    "region": "Europe",
@@ -3435,6 +3963,9 @@
    "income": "HIC",
    "inflation_pct": 8.72,
    "landlocked": false,
+   "languages": [
+    "Russian"
+   ],
    "life_expectancy": 73.44,
    "population": 143513328,
    "region": "Europe",
@@ -3458,6 +3989,11 @@
    "income": "LIC",
    "inflation_pct": 5.91,
    "landlocked": true,
+   "languages": [
+    "English",
+    "French",
+    "Kinyarwanda"
+   ],
    "life_expectancy": 68.02,
    "population": 14569341,
    "region": "Africa",
@@ -3481,6 +4017,9 @@
    "income": "HIC",
    "inflation_pct": 2.04,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 78.98,
    "population": 36973555,
    "region": "Asia",
@@ -3504,6 +4043,10 @@
    "income": "LIC",
    "inflation_pct": 138.81,
    "landlocked": false,
+   "languages": [
+    "Arabic",
+    "English"
+   ],
    "life_expectancy": 66.52,
    "population": 51662147,
    "region": "Africa",
@@ -3527,6 +4070,9 @@
    "income": "LMC",
    "inflation_pct": 1.46,
    "landlocked": false,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 68.92,
    "population": 18931966,
    "region": "Africa",
@@ -3550,6 +4096,12 @@
    "income": "HIC",
    "inflation_pct": 0.9,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Malay",
+    "Tamil",
+    "Chinese"
+   ],
    "life_expectancy": 83.35,
    "population": 6111175,
    "region": "Asia",
@@ -3573,6 +4125,9 @@
    "income": "LMC",
    "inflation_pct": 3.36,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 70.69,
    "population": 838645,
    "region": "Oceania",
@@ -3596,6 +4151,9 @@
    "income": "LIC",
    "inflation_pct": 7.49,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 61.96,
    "population": 8819794,
    "region": "Africa",
@@ -3619,6 +4177,9 @@
    "income": "UMC",
    "inflation_pct": 0.26,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 72.3,
    "population": 6365503,
    "region": "Americas",
@@ -3642,6 +4203,9 @@
    "income": "HIC",
    "inflation_pct": 2.3,
    "landlocked": true,
+   "languages": [
+    "Italian"
+   ],
    "life_expectancy": 85.82,
    "population": 34109,
    "region": "Europe",
@@ -3663,6 +4227,10 @@
    "gdp_pc_usd": 661.17,
    "income": "LIC",
    "landlocked": false,
+   "languages": [
+    "Arabic",
+    "Somali"
+   ],
    "life_expectancy": 58.97,
    "population": 19654739,
    "region": "Africa",
@@ -3686,6 +4254,9 @@
    "income": "UMC",
    "inflation_pct": 3.89,
    "landlocked": true,
+   "languages": [
+    "Serbian"
+   ],
    "life_expectancy": 75.97,
    "population": 6549143,
    "region": "Europe",
@@ -3709,6 +4280,9 @@
    "income": "LIC",
    "inflation_pct": 91.44,
    "landlocked": true,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 57.74,
    "population": 12188788,
    "region": "Africa",
@@ -3732,6 +4306,9 @@
    "income": "LMC",
    "inflation_pct": 11.05,
    "landlocked": false,
+   "languages": [
+    "Portuguese"
+   ],
    "life_expectancy": 69.91,
    "population": 240254,
    "region": "Africa",
@@ -3755,6 +4332,9 @@
    "income": "UMC",
    "inflation_pct": 9.21,
    "landlocked": false,
+   "languages": [
+    "Dutch"
+   ],
    "life_expectancy": 73.76,
    "population": 639850,
    "region": "Americas",
@@ -3778,6 +4358,9 @@
    "income": "HIC",
    "inflation_pct": 4,
    "landlocked": true,
+   "languages": [
+    "Slovak"
+   ],
    "life_expectancy": 78.37,
    "population": 5413813,
    "region": "Europe",
@@ -3801,6 +4384,9 @@
    "income": "HIC",
    "inflation_pct": 2.37,
    "landlocked": false,
+   "languages": [
+    "Slovene"
+   ],
    "life_expectancy": 82.29,
    "population": 2130986,
    "region": "Europe",
@@ -3824,6 +4410,9 @@
    "income": "HIC",
    "inflation_pct": 0.68,
    "landlocked": false,
+   "languages": [
+    "Swedish"
+   ],
    "life_expectancy": 84.06,
    "population": 10596620,
    "region": "Europe",
@@ -3852,6 +4441,10 @@
    "income": "LMC",
    "inflation_pct": 2.6,
    "landlocked": true,
+   "languages": [
+    "English",
+    "Swazi"
+   ],
    "life_expectancy": 64.26,
    "population": 1256174,
    "region": "Africa",
@@ -3875,6 +4468,11 @@
    "income": "HIC",
    "inflation_pct": 0.3,
    "landlocked": false,
+   "languages": [
+    "Seychellois Creole",
+    "English",
+    "French"
+   ],
    "life_expectancy": 76.3,
    "population": 122730,
    "region": "Africa",
@@ -3897,6 +4495,9 @@
    "income": "LIC",
    "inflation_pct": 13.42,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 72.56,
    "population": 25620427,
    "region": "Asia",
@@ -3920,6 +4521,10 @@
    "income": "LIC",
    "inflation_pct": -3.91,
    "landlocked": true,
+   "languages": [
+    "Arabic",
+    "French"
+   ],
    "life_expectancy": 55.24,
    "population": 21003705,
    "region": "Africa",
@@ -3943,6 +4548,9 @@
    "income": "LMC",
    "inflation_pct": 0.43,
    "landlocked": false,
+   "languages": [
+    "French"
+   ],
    "life_expectancy": 62.94,
    "population": 8591626,
    "region": "Africa",
@@ -3966,6 +4574,9 @@
    "income": "UMC",
    "inflation_pct": -0.13,
    "landlocked": false,
+   "languages": [
+    "Thai"
+   ],
    "life_expectancy": 76.56,
    "population": 71619863,
    "region": "Asia",
@@ -3989,6 +4600,10 @@
    "income": "LMC",
    "inflation_pct": 3.39,
    "landlocked": true,
+   "languages": [
+    "Russian",
+    "Tajik"
+   ],
    "life_expectancy": 71.93,
    "population": 10786734,
    "region": "Asia",
@@ -4011,6 +4626,10 @@
    "gdp_pc_usd": 6540,
    "income": "UMC",
    "landlocked": true,
+   "languages": [
+    "Russian",
+    "Turkmen"
+   ],
    "life_expectancy": 70.2,
    "population": 7618847,
    "region": "Asia",
@@ -4034,6 +4653,10 @@
    "income": "LMC",
    "inflation_pct": 0.43,
    "landlocked": false,
+   "languages": [
+    "Portuguese",
+    "Tetum"
+   ],
    "life_expectancy": 67.9,
    "population": 1418517,
    "region": "Asia",
@@ -4057,6 +4680,10 @@
    "income": "UMC",
    "inflation_pct": 5.59,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Tongan"
+   ],
    "life_expectancy": 73.07,
    "population": 103742,
    "region": "Oceania",
@@ -4080,6 +4707,9 @@
    "income": "HIC",
    "inflation_pct": 0.99,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 73.62,
    "population": 1367764,
    "region": "Americas",
@@ -4103,6 +4733,9 @@
    "income": "LMC",
    "inflation_pct": 5.15,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 76.71,
    "population": 12348573,
    "region": "Africa",
@@ -4126,6 +4759,9 @@
    "income": "UMC",
    "inflation_pct": 34.88,
    "landlocked": false,
+   "languages": [
+    "Turkish"
+   ],
    "life_expectancy": 77.42,
    "population": 85878556,
    "region": "Asia",
@@ -4154,6 +4790,10 @@
    "income": "UMC",
    "inflation_pct": 0.5,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Tuvaluan"
+   ],
    "life_expectancy": 67.26,
    "population": 9492,
    "region": "Oceania",
@@ -4174,6 +4814,9 @@
    "gdp_pc_usd": 34000,
    "income": "HIC",
    "landlocked": false,
+   "languages": [
+    "Chinese"
+   ],
    "life_expectancy": 80.2,
    "population": 23400000,
    "region": "Asia",
@@ -4195,6 +4838,10 @@
    "income": "LMC",
    "inflation_pct": 3.33,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Swahili"
+   ],
    "life_expectancy": 67.21,
    "population": 70545865,
    "region": "Africa",
@@ -4218,6 +4865,10 @@
    "income": "LIC",
    "inflation_pct": 3.58,
    "landlocked": true,
+   "languages": [
+    "English",
+    "Swahili"
+   ],
    "life_expectancy": 68.49,
    "population": 51384894,
    "region": "Africa",
@@ -4241,6 +4892,9 @@
    "income": "UMC",
    "inflation_pct": 12.73,
    "landlocked": false,
+   "languages": [
+    "Ukrainian"
+   ],
    "life_expectancy": 74.69,
    "population": 38980376,
    "region": "Europe",
@@ -4264,6 +4918,9 @@
    "income": "HIC",
    "inflation_pct": 4.65,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 78.29,
    "population": 3384688,
    "region": "Americas",
@@ -4287,6 +4944,9 @@
    "income": "HIC",
    "inflation_pct": 2.95,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 78.89,
    "population": 341784857,
    "region": "Americas",
@@ -4310,6 +4970,10 @@
    "income": "LMC",
    "inflation_pct": 8.8,
    "landlocked": true,
+   "languages": [
+    "Russian",
+    "Uzbek"
+   ],
    "life_expectancy": 72.53,
    "population": 37053428,
    "region": "Asia",
@@ -4329,6 +4993,10 @@
    ],
    "flag": "🇻🇦",
    "landlocked": true,
+   "languages": [
+    "Italian",
+    "Latin"
+   ],
    "population": 800,
    "region": "Europe",
    "subregion": "Southern Europe"
@@ -4349,6 +5017,9 @@
    "income": "UMC",
    "inflation_pct": 0.82,
    "landlocked": false,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 71.38,
    "population": 99924,
    "region": "Americas",
@@ -4372,6 +5043,9 @@
    "income": "LMC",
    "inflation_pct": 254.95,
    "landlocked": false,
+   "languages": [
+    "Spanish"
+   ],
    "life_expectancy": 72.67,
    "population": 28516896,
    "region": "Americas",
@@ -4395,6 +5069,9 @@
    "income": "UMC",
    "inflation_pct": 3.31,
    "landlocked": false,
+   "languages": [
+    "Vietnamese"
+   ],
    "life_expectancy": 74.74,
    "population": 101598527,
    "region": "Asia",
@@ -4418,6 +5095,11 @@
    "income": "LMC",
    "inflation_pct": 0.66,
    "landlocked": false,
+   "languages": [
+    "Bislama",
+    "English",
+    "French"
+   ],
    "life_expectancy": 71.65,
    "population": 335169,
    "region": "Oceania",
@@ -4441,6 +5123,10 @@
    "income": "UMC",
    "inflation_pct": 2.21,
    "landlocked": false,
+   "languages": [
+    "English",
+    "Samoan"
+   ],
    "life_expectancy": 71.83,
    "population": 219306,
    "region": "Oceania",
@@ -4464,6 +5150,10 @@
    "income": "UMC",
    "inflation_pct": 3.86,
    "landlocked": true,
+   "languages": [
+    "Albanian",
+    "Serbian"
+   ],
    "life_expectancy": 78.22,
    "population": 1576876,
    "region": "Europe",
@@ -4486,6 +5176,9 @@
    "income": "LIC",
    "inflation_pct": 8.1,
    "landlocked": false,
+   "languages": [
+    "Arabic"
+   ],
    "life_expectancy": 69.44,
    "population": 41773878,
    "region": "Asia",
@@ -4509,6 +5202,19 @@
    "income": "UMC",
    "inflation_pct": 3.21,
    "landlocked": false,
+   "languages": [
+    "Afrikaans",
+    "English",
+    "Southern Ndebele",
+    "Northern Sotho",
+    "Southern Sotho",
+    "Swazi",
+    "Tswana",
+    "Tsonga",
+    "Venda",
+    "Xhosa",
+    "Zulu"
+   ],
    "life_expectancy": 66.31,
    "population": 64747319,
    "region": "Africa",
@@ -4532,6 +5238,9 @@
    "income": "LMC",
    "inflation_pct": 13.91,
    "landlocked": true,
+   "languages": [
+    "English"
+   ],
    "life_expectancy": 66.53,
    "population": 21913874,
    "region": "Africa",
@@ -4595,6 +5304,23 @@
    "income": "LMC",
    "inflation_pct": 104.71,
    "landlocked": true,
+   "languages": [
+    "Chibarwe",
+    "English",
+    "Kalanga",
+    "Khoisan",
+    "Ndau",
+    "Northern Ndebele",
+    "Chewa",
+    "Shona",
+    "Sotho",
+    "Tonga",
+    "Tswana",
+    "Tsonga",
+    "Venda",
+    "Xhosa",
+    "Zimbabwean Sign Language"
+   ],
    "life_expectancy": 63.06,
    "population": 16950795,
    "region": "Africa",
