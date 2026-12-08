@@ -118,6 +118,27 @@ MODES.push(bandMode({
   labels: ["Under 2%", "2 – 5%", "5 – 10%", "10 – 30%", "Over 30%"],
   fmt: FMT.pct, note: "Yearly change, World Bank (mostly 2025).",
 }));
+MODES.push(bandMode({
+  id: "hdi", label: "Development (HDI)", title: "Human Development Index 2025", field: "hdi",
+  cuts: [0.55, 0.7, 0.8, 0.9],
+  labels: ["Low (under 0.550)", "Medium (0.550–0.699)", "High (0.700–0.799)", "Very high (0.800–0.899)", "Very high, top (0.900+)"],
+  fmt: v => `${v.toFixed(3)} · ${v >= 0.8 ? "very high" : v >= 0.7 ? "high" : v >= 0.55 ? "medium" : "low"} human development`,
+  note: "UNDP Human Development Report 2026: health, education and income in one number. UNDP's top tier is 0.800+, split here at 0.900 because most of Europe sits above it. Not rated: Taiwan, Kosovo, North Korea, Monaco, Vatican, N. Cyprus.",
+}));
+MODES.push(bandMode({
+  id: "gini", label: "Inequality (Gini)", title: "Income inequality · Gini index", field: "gini",
+  cuts: [30, 35, 40, 45],
+  labels: ["Under 30 (very equal)", "30–35", "35–40", "40–45", "Over 45 (very unequal)"],
+  fmt: v => `${v.toFixed(1)}`,
+  note: "World Bank, latest survey (years vary; see the card). 0 = everyone has the same income, 100 = one person has all of it. Many poorer countries measure consumption, which reads a bit more equal.",
+}));
+MODES.at(-1).value = c => (c.gini == null ? null : `${c.gini.toFixed(1)} (${c.gini_year}${c.gini_year < 2010 ? ", old survey" : ""})`);
+MODES.push(bandMode({
+  id: "urban", label: "Urbanisation", title: "Share of people living in cities and towns", field: "urban_pct",
+  cuts: [30, 50, 70, 85],
+  labels: ["Under 30%", "30–50%", "50–70%", "70–85%", "Over 85%"],
+  fmt: FMT.pct, note: "World Bank (UN World Urbanization Prospects), latest year. Each country defines 'urban' its own way, so compare loosely.",
+}));
 
 /* ---- Exchange rate: is it favourable? (diverging, DESIGN.md §2) ------- */
 window.FX = {

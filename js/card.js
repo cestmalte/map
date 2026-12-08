@@ -118,6 +118,8 @@ window.Card = (() => {
         ["Life expectancy", f(c.life_expectancy, v => v.toFixed(1) + " years")],
         ["GDP per capita", f(c.gdp_pc_usd, FMT.usd)],
         ["Income group", c.income ? esc(INCOME[c.income] || c.income) : null],
+        ["Development (HDI)", f(c.hdi, v => v.toFixed(3) + (v >= 0.8 ? " · very high" : v >= 0.7 ? " · high" : v >= 0.55 ? " · medium" : " · low"))],
+        ["Inequality (Gini)", c.gini == null ? null : esc(c.gini.toFixed(1)) + ` <span class="small">${c.gini_year} survey</span>`],
         ["Inflation", f(c.inflation_pct, FMT.pct)],
         ["Unemployment", f(c.unemployment_pct, FMT.pct)],
         ["Area", f(c.area_km2, v => FMT.int(v) + " km²")],
