@@ -1,0 +1,235 @@
+/* World map: drawing, zoom, hover, selection, legend. Data-agnostic:
+   everything country-specific comes from data/*.json and js/modes.js. */
+(async function () {
+  const [topo, entities, visited, countryData] = await Promise.all([
+    d3.json("data/world.topo.json"),
+    d3.json("data/entities.json"),
+    d3.json("data/visited.json"),
+    d3.json("data/countries.json").catch(() => ({})),
+  ]);
+
+  // ---- data model -------------------------------------------------------
+  const visitedSet = new Set(visited);
+  const COUNTRIES = {};
+  for (const e of entities) {
+    COUNTRIES[e.id] = { ...e, ...(countryData.countries?.[e.id] || {}), visited: visitedSet.has(e.id) };
+  }
+  window.COUNTRIES = COUNTRIES;
+  window.DATA_META = countryData.meta || null;
+
+  const shapes = topojson.feature(topo, topo.objects[Object.keys(topo.objects)[0]]).features;
+
+  // ---- elements ---------------------------------------------------------
+  const svg = d3.select("#map");
+  const tooltip = document.getElementById("tooltip");
+  const cardEl = document.getElementById("card");
+  const legendEl = document.getElementById("legend");
+  const modeSelect = document.getElementById("mode");
+  const visitedToggle = document.getElementById("visited-toggle");
+  const search = document.getElementById("search");
+
+  const state = { mode: MODES[0], selected: null, highlight: null, showVisited: false, k: 1 };
+
+  // ---- projection & layers ---------------------------------------------
+  const defs = svg.append("defs");
+  defs.append("pattern").attr("id", "hatch-visited").attr("patternUnits", "userSpaceOnUse")
+    .attr("width", 5).attr("height", 5).attr("patternTransform", "rotate(45)")
+    .append("line").attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 5)
+    .attr("stroke", "var(--ink)").attr("stroke-width", 1.2).attr("stroke-opacity", .35);
+  const nd = defs.append("pattern").attr("id", "hatch-nodata").attr("patternUnits", "userSpaceOnUse")
+    .attr("width", 4).attr("height", 4).attr("patternTransform", "rotate(45)");
+  nd.append("rect").attr("width", 4).attr("height", 4).attr("fill", "var(--land-empty)");
+  nd.append("line").attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 4)
+    .attr("stroke", "var(--rule)").attr("stroke-width", 1);
+
+  const g = svg.append("g");
+  const projection = d3.geoEqualEarth();
+  const path = d3.geoPath(projection);
+  const sphere = g.append("path").datum({ type: "Sphere" }).attr("class", "sphere");
+  const graticule = g.append("path").datum(d3.geoGraticule10()).attr("class", "graticule");
+  const countryLayer = g.append("g");
+  const hatchLayer = g.append("g").attr("class", "visited-hatch");
+  const dotLayer = g.append("g");
+
+  const countryPaths = countryLayer.selectAll("path").data(shapes).join("path")
+    .attr("class", d => "country" + (d.properties.id ? " clickable" : " inactive"))
+    .attr("data-id", d => d.properties.id);
+
+  const hatchPaths = hatchLayer.selectAll("path")
+    .data(shapes.filter(d => d.properties.id && COUNTRIES[d.properties.id].visited)).join("path")
+    .attr("fill", "url(#hatch-visited)");
+
+  function layout() {
+    const { width, height } = svg.node().getBoundingClientRect();
+    // fit to the inhabited world (Antarctica would waste a third of the height)
+    const land = { type: "FeatureCollection", features: shapes.filter(d => d.properties.part !== "ATA") };
+    projection.fitExtent([[16, 16], [width - 16, height - 16]], land);
+    sphere.attr("d", path);
+    graticule.attr("d", path);
+    countryPaths.attr("d", path);
+    hatchPaths.attr("d", path);
+    buildDots();
+  }
+
+  // Tiny countries get a clickable dot (DESIGN.md §5)
+  let dots;
+  function buildDots() {
+    const areaById = d3.rollup(shapes.filter(d => d.properties.id), v => d3.sum(v, s => path.area(s)), d => d.properties.id);
+    const mainShape = new Map(shapes.filter(d => d.properties.id && d.properties.part === d.properties.id).map(d => [d.properties.id, d]));
+    const tiny = [...areaById].filter(([id, a]) => a < 25 && mainShape.has(id)).map(([id]) => {
+      const f = mainShape.get(id);
+      // centroid of the largest polygon, so island groups get a sensible spot
+      let geom = f.geometry;
+      if (geom.type === "MultiPolygon") {
+        const best = d3.greatest(geom.coordinates, c => d3.geoArea({ type: "Polygon", coordinates: c }));
+        geom = { type: "Polygon", coordinates: best };
+      }
+      return { id, area: areaById.get(id), xy: projection(d3.geoCentroid(geom)) };
+    });
+    dots = dotLayer.selectAll("circle").data(tiny, d => d.id).join("circle")
+      .attr("class", "dot").attr("data-id", d => d.id)
+      .attr("cx", d => d.xy[0]).attr("cy", d => d.xy[1]);
+    sizeDots();
+    bindEvents(dots);
+    paint();
+  }
+  // dots shrink with zoom and disappear once the real shape is big enough to click
+  function sizeDots() {
+    if (dots) dots.attr("r", 3.5 / state.k).style("display", d => d.area * state.k * state.k > 60 ? "none" : null);
+  }
+
+  // ---- zoom -------------------------------------------------------------
+  const zoom = d3.zoom().scaleExtent([1, 16]).on("zoom", ev => {
+    state.k = ev.transform.k;
+    g.attr("transform", ev.transform);
+    sizeDots();
+  });
+  svg.call(zoom).on("dblclick.zoom", null);
+  document.getElementById("zoom-in").onclick = () => svg.transition().call(zoom.scaleBy, 1.6);
+  document.getElementById("zoom-out").onclick = () => svg.transition().call(zoom.scaleBy, 1 / 1.6);
+  document.getElementById("zoom-reset").onclick = () => svg.transition().call(zoom.transform, d3.zoomIdentity);
+
+  function zoomTo(id) {
+    const fs = shapes.filter(d => d.properties.id === id && d.properties.part === id);
+    if (!fs.length) return;
+    const { width, height } = svg.node().getBoundingClientRect();
+    const [[x0, y0], [x1, y1]] = path.bounds({ type: "FeatureCollection", features: fs });
+    const k = Math.min(8, 0.5 / Math.max((x1 - x0) / width, (y1 - y0) / height));
+    svg.transition().duration(600).call(zoom.transform,
+      d3.zoomIdentity.translate(width / 2, height / 2).scale(Math.max(1, k)).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
+  }
+
+  // ---- colouring --------------------------------------------------------
+  function colorFor(id) {
+    if (!id) return null;
+    const key = state.mode.classify(COUNTRIES[id]);
+    if (key == null) return "url(#hatch-nodata)";
+    const item = state.mode.legend.find(l => l.key === key);
+    return item ? item.color : "var(--cat-other)";
+  }
+  function paint() {
+    countryPaths.filter(d => d.properties.id).style("fill", d => colorFor(d.properties.id))
+      .classed("dimmed", d => state.highlight != null && state.mode.classify(COUNTRIES[d.properties.id]) !== state.highlight);
+    if (dots) dots.style("fill", d => colorFor(d.id))
+      .classed("dimmed", d => state.highlight != null && state.mode.classify(COUNTRIES[d.id]) !== state.highlight);
+    hatchLayer.style("display", state.showVisited && state.mode.showVisitedToggle !== false ? null : "none");
+    countryPaths.classed("selected", d => d.properties.id && d.properties.id === state.selected);
+    if (dots) dots.classed("selected", d => d.id === state.selected);
+    // draw the selected country on top so its outline is not hidden by neighbours
+    countryPaths.filter(".selected").raise();
+    renderLegend();
+  }
+
+  function renderLegend() {
+    const m = state.mode;
+    const counts = d3.rollup(Object.values(COUNTRIES), v => v.length, c => m.classify(c));
+    const items = m.legend.map(l => `
+      <li class="${m.filterable ? "clickable" : ""} ${state.highlight === l.key ? "active" : ""}" data-key="${Card.esc(l.key)}">
+        <span class="sw" style="background:${l.color}"></span>${Card.esc(l.label)}
+        <span class="count">${counts.get(l.key) || 0}</span></li>`).join("");
+    const nodata = counts.get(null) || counts.get(undefined) || 0;
+    legendEl.innerHTML = `<h2>${Card.esc(m.title)}</h2><ul>${items}
+      ${nodata ? `<li><span class="sw" style="background:repeating-linear-gradient(45deg,var(--rule) 0 1px,var(--land-empty) 1px 4px)"></span>No data<span class="count">${nodata}</span></li>` : ""}
+      </ul>${m.note ? `<p class="note">${m.note}</p>` : ""}${m.filterable ? `<p class="note">Click a row to highlight it.</p>` : ""}`;
+    if (m.filterable) legendEl.querySelectorAll("li.clickable").forEach(li => li.onclick = () => {
+      state.highlight = state.highlight === li.dataset.key ? null : li.dataset.key;
+      paint();
+    });
+  }
+
+  // ---- interaction ------------------------------------------------------
+  function idOf(d) { return d.properties ? d.properties.id : d.id; }
+  function setHover(id) {
+    countryPaths.classed("hover", d => id && d.properties.id === id);
+    if (dots) dots.classed("hover", d => d.id === id);
+  }
+  function bindEvents(sel) {
+    sel.on("mousemove", (ev, d) => {
+      const id = idOf(d);
+      if (!id) { tooltip.hidden = true; setHover(null); return; }
+      const c = COUNTRIES[id];
+      const part = d.properties && d.properties.part !== id ? ` <span class="tt-value">(${Card.esc(d.properties.partName)})</span>` : "";
+      tooltip.innerHTML = `<strong>${Card.esc(c.name)}</strong>${part}<br><span class="tt-value">${Card.esc(state.mode.value(c) ?? "No data")}</span>`;
+      const box = svg.node().getBoundingClientRect();
+      tooltip.style.left = (ev.clientX - box.left + 14) + "px";
+      tooltip.style.top = (ev.clientY - box.top + 14) + "px";
+      tooltip.hidden = false;
+      setHover(id);
+    }).on("mouseleave", () => { tooltip.hidden = true; setHover(null); })
+      .on("click", (ev, d) => { const id = idOf(d); if (id) select(id); });
+  }
+  bindEvents(countryPaths);
+
+  function select(id, { zoomIn = false } = {}) {
+    state.selected = id;
+    Card.render(cardEl, id ? COUNTRIES[id] : null);
+    paint();
+    if (zoomIn && id) zoomTo(id);
+    writeHash();
+  }
+  svg.on("click", ev => { if (ev.target === svg.node() || ev.target.classList.contains("sphere")) select(null); });
+
+  // Mode picker
+  modeSelect.innerHTML = MODES.map(m => `<option value="${m.id}">${Card.esc(m.label)}</option>`).join("");
+  modeSelect.onchange = () => setMode(modeSelect.value);
+  function setMode(id) {
+    state.mode = MODES.find(m => m.id === id) || MODES[0];
+    state.highlight = null;
+    modeSelect.value = state.mode.id;
+    document.getElementById("visited-toggle-wrap").classList.toggle("disabled", state.mode.showVisitedToggle === false);
+    paint();
+    writeHash();
+  }
+  visitedToggle.onchange = () => { state.showVisited = visitedToggle.checked; paint(); };
+
+  // Search
+  const byName = new Map(Object.values(COUNTRIES).map(c => [c.name.toLowerCase(), c.id]));
+  document.getElementById("country-list").innerHTML = Object.values(COUNTRIES)
+    .sort((a, b) => a.name.localeCompare(b.name)).map(c => `<option value="${Card.esc(c.name)}">`).join("");
+  search.addEventListener("change", () => {
+    const id = byName.get(search.value.trim().toLowerCase());
+    if (id) { select(id, { zoomIn: true }); search.value = ""; search.blur(); }
+  });
+  document.addEventListener("keydown", ev => {
+    if (ev.key === "Escape") select(null);
+    if (ev.key === "/" && document.activeElement !== search) { ev.preventDefault(); search.focus(); }
+  });
+
+  // URL hash keeps mode + country, so a view can be bookmarked
+  function writeHash() {
+    const p = new URLSearchParams();
+    p.set("mode", state.mode.id);
+    if (state.selected) p.set("c", state.selected);
+    history.replaceState(null, "", "#" + p.toString());
+  }
+  function readHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    setMode(p.get("mode") || MODES[0].id);
+    const c = p.get("c");
+    select(COUNTRIES[c] ? c : null, { zoomIn: !!COUNTRIES[c] });
+  }
+
+  window.addEventListener("resize", layout);
+  layout();
+  readHash();
+})();

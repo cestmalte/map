@@ -131,7 +131,7 @@ Only these sizes. No other fonts are loaded (fast, no external requests).
 
 - Top bar: 56 px, `--panel`, hairline bottom border.
 - Card panel: 400 px wide, right side, `--panel`, hairline left border. Empty
-  state shows a short "Click a country" hint plus visited count (e.g. 68 / 198).
+  state shows a short "Click a country" hint plus visited count (e.g. 67 / 198).
 - Legend: bottom-left over the map, `--panel`, 8 px radius, hairline border.
 - Spacing scale: 4, 8, 12, 16, 24, 32 px only. Corner radius: 8 px (panels), 4 px (badges).
 

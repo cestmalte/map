@@ -1,0 +1,26 @@
+/* Design tokens: see DESIGN.md. Use roles, never raw hex, elsewhere. */
+:root {
+  --paper: #f7f4ed;
+  --panel: #fffdf8;
+  --land-empty: #e6dfd3;
+  --ink: #25211f;
+  --muted: #675d56;
+  --rule: #d5ccc0;
+  --red: #a22720;
+
+  --seq-1: #6aabf1; --seq-2: #338ced; --seq-3: #2370cd; --seq-4: #1757ac; --seq-5: #0e3d7e;
+
+  --div-pos-3: #0f4a96; --div-pos-2: #2370cd; --div-pos-1: #6aabf1;
+  --div-mid: #e3ddd2;
+  --div-neg-1: #ec837b; --div-neg-2: #d9534c; --div-neg-3: #b0302a;
+
+  --cat-1: #257de0; --cat-2: #f47230; --cat-3: #00b894; --cat-other: #b9b0a4;
+
+  --risk-partial: #f18a59; --risk-full: #dc3c3d;
+
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  --radius: 8px; --radius-sm: 4px;
+}
