@@ -166,11 +166,15 @@
     const item = state.mode.legend.find(l => l.key === key);
     return item ? item.color : "var(--cat-other)";
   }
+  function matches(c) {
+    return state.mode.matches ? state.mode.matches(c, state.highlight) : state.mode.classify(c) === state.highlight;
+  }
+  const expanded = new Set();  // legend rows opened into sub-rows (religion branches)
   function paint() {
     countryPaths.filter(d => d.properties.id).style("fill", d => colorFor(d.properties.id))
-      .classed("dimmed", d => state.highlight != null && state.mode.classify(COUNTRIES[d.properties.id]) !== state.highlight);
+      .classed("dimmed", d => state.highlight != null && !matches(COUNTRIES[d.properties.id]));
     if (dots) dots.style("fill", d => colorFor(d.id))
-      .classed("dimmed", d => state.highlight != null && state.mode.classify(COUNTRIES[d.id]) !== state.highlight);
+      .classed("dimmed", d => state.highlight != null && !matches(COUNTRIES[d.id]));
     hatchLayer.style("display", state.showVisited && state.mode.showVisitedToggle !== false ? null : "none");
     countryPaths.classed("selected", d => d.properties.id && d.properties.id === state.selected);
     if (dots) dots.classed("selected", d => d.id === state.selected);
@@ -182,14 +186,28 @@
   function renderLegend() {
     const m = state.mode;
     const counts = d3.rollup(Object.values(COUNTRIES), v => v.length, c => m.classify(c));
-    const items = m.legend.map(l => `
+    const items = m.legend.map(l => {
+      const kids = m.children ? m.children(l.key) : [];
+      const open = expanded.has(l.key);
+      const toggle = kids.length ? `<button class="expand" data-parent="${Card.esc(l.key)}" aria-expanded="${open}" title="Show branches">${open ? "▾" : "▸"}</button>` : "";
+      const row = `
       <li class="${m.filterable ? "clickable" : ""} ${state.highlight === l.key ? "active" : ""}" data-key="${Card.esc(l.key)}">
-        <span class="sw" style="background:${l.color}"></span>${Card.esc(l.label)}
-        <span class="count">${counts.get(l.key) || 0}</span></li>`).join("");
+        <span class="sw" style="background:${l.color}"></span>${Card.esc(l.label)}${toggle}
+        <span class="count">${counts.get(l.key) || 0}</span></li>`;
+      const sub = open ? kids.map(k => `
+      <li class="sub clickable ${state.highlight === k.key ? "active" : ""}" data-key="${Card.esc(k.key)}">${Card.esc(k.label)}<span class="count">${k.count}</span></li>`).join("") : "";
+      return row + sub;
+    }).join("");
     const nodata = counts.get(null) || counts.get(undefined) || 0;
     legendEl.innerHTML = `<h2>${Card.esc(m.title)}</h2><ul>${items}
       ${nodata ? `<li><span class="sw" style="background:repeating-linear-gradient(45deg,var(--rule) 0 1px,var(--land-empty) 1px 4px)"></span>No data<span class="count">${nodata}</span></li>` : ""}
       </ul>${m.note ? `<p class="note">${m.note}</p>` : ""}${m.filterable ? `<p class="note">Click a row to highlight it.</p>` : ""}`;
+    legendEl.querySelectorAll("button.expand").forEach(b => b.onclick = ev => {
+      ev.stopPropagation();
+      const k = b.dataset.parent;
+      expanded.has(k) ? expanded.delete(k) : expanded.add(k);
+      renderLegend();
+    });
     if (m.filterable) legendEl.querySelectorAll("li.clickable").forEach(li => li.onclick = () => {
       state.highlight = state.highlight === li.dataset.key ? null : li.dataset.key;
       paint();

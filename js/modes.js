@@ -283,10 +283,43 @@ MODES.push(categoricalMode({
   field: "lang_family", top: ["Indo-European", "Afro-Asiatic", "Niger-Congo"],
   note: "Grey = smaller families.",
 }));
-MODES.push(categoricalMode({
-  id: "religion", label: "Religion (largest group)", title: "Largest religious group",
-  field: "religion", top: ["Christianity", "Islam", "Buddhism"], note: "Pew Research Center 2020 estimates, rounded.",
-}));
+window.BRANCH_OF = {
+  Catholic: "Christianity", Protestant: "Christianity", Orthodox: "Christianity", "Armenian Apostolic": "Christianity",
+  Sunni: "Islam", Shia: "Islam", Ibadi: "Islam", Theravada: "Buddhism", Mahayana: "Buddhism", Vajrayana: "Buddhism",
+};
+// branch of the largest religion, if known ("mixed" = no clear leader)
+window.mainBranch = c => {
+  const b = c.religion_branch;
+  if (!b) return null;
+  if (b === "mixed") return "Mixed branches";
+  return BRANCH_OF[b] === c.religion ? b : null;
+};
+(() => {
+  const m = categoricalMode({
+    id: "religion", label: "Religion (largest group)", title: "Largest religious group",
+    field: "religion", top: ["Christianity", "Islam", "Buddhism"],
+    note: "Pew Research Center 2020. Click ▸ to split a religion into its branches.",
+  });
+  m.expandable = true;
+  m.children = parent => {
+    const counts = {};
+    for (const c of Object.values(window.COUNTRIES || {})) {
+      if (c.religion !== parent) continue;
+      const b = mainBranch(c) || "Not specified";
+      counts[b] = (counts[b] || 0) + 1;
+    }
+    const keys = Object.keys(counts);
+    if (keys.length < 2 && keys[0] === "Not specified") return [];
+    return keys.sort((a, b) => counts[b] - counts[a]).map(k => ({ key: `${parent}/${k}`, label: k, count: counts[k] }));
+  };
+  m.matches = (c, key) => {
+    const [parent, sub] = key.split("/");
+    if (c.religion !== parent) return false;
+    return sub == null || (mainBranch(c) || "Not specified") === sub;
+  };
+  m.value = c => { const b = mainBranch(c); return c.religion ? c.religion + (b && b !== "Mixed branches" ? ` (mostly ${b})` : "") : null; };
+  MODES.push(m);
+})();
 MODES.push(bandMode({
   id: "friendly", label: "Friendliness (estimate)", title: "Friendliness towards visitors", field: "friendly",
   cuts: [2, 3, 4, 5],

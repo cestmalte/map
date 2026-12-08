@@ -101,7 +101,7 @@ window.Card = (() => {
         ["Most spoken", c.main_lang ? esc(c.main_lang) : null],
         ["Official languages", shown ? esc(shown) : null],
         ["Language family", c.lang_family ? esc(c.lang_family) + (c.lang_branch && c.lang_branch !== c.lang_family ? ` <span class="small">(${esc(c.lang_branch)})</span>` : "") : null],
-        ["Religion", c.religion ? `${esc(c.religion)} <span class="small">~${c.religion_pct}%</span>` : null],
+        ["Religion", c.religion ? religionHtml(c) : null],
         ["English", c.english ? esc(ENGLISH[c.english]) + (c.english_score ? ` <span class="small">EF score ${c.english_score}</span>` : c.english_official ? ` <span class="small">official language</span>` : "") : null],
         ["Friendliness", c.friendly ? `<span title="${c.friendly} of 5">${dots(c.friendly)}</span><span class="estimate">Estimate</span>` : null],
       ];
@@ -141,6 +141,19 @@ window.Card = (() => {
       ${SECTIONS.map(s => `<h3>${s.title}${fr(s.title)}</h3>${kv(s.rows(c))}`).join("")}
       <h3>Sources${fr("Sources")}</h3><p class="small">${sourcesHtml()}</p>`;
     el.scrollTop = 0;
+  }
+
+  // Largest religion, with an expandable breakdown (Pew 2020) and branches
+  function religionHtml(c) {
+    const b = mainBranch(c);
+    const top = (c.religion_mix || []).find(([n]) => n === c.religion);
+    const share = top ? Math.round(top[1]) : c.religion_pct;
+    const head = `${esc(c.religion)} <span class="small">~${share}%${b ? (b === "Mixed branches" ? ", mixed branches" : `, mostly ${esc(b)}`) : ""}</span>`;
+    if (!c.religion_mix || !c.religion_mix.length) return head;
+    const branchFor = name => (c.religion_branch && BRANCH_OF[c.religion_branch] === name ? ` <span class="small">(mostly ${esc(c.religion_branch)})</span>` : "");
+    const rows = c.religion_mix.map(([n, v]) => `<li><span class="rel-name">${esc(n)}${branchFor(n)}</span>` +
+      `<span class="rel-bar"><span style="width:${Math.max(1, v)}%"></span></span><span class="rel-pct">${v < 1 ? "<1" : Math.round(v)}%</span></li>`).join("");
+    return `<details class="religion"><summary>${head}</summary><ul>${rows}</ul><span class="small">Pew Research Center, 2020 estimates</span></details>`;
   }
 
   // map2 sets window.FR to add French twins to headings, like the homepage

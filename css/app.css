@@ -141,3 +141,17 @@ input[type="search"] { width: 220px; }
 .climate td.now { background: var(--rule); font-weight: 600; border-radius: 2px; }
 .kv dd:has(table.climate) { grid-column: 1 / -1; margin-left: 0; }
 .climate th { width: 62px; }
+/* Religion: expandable legend rows and card breakdown */
+.legend .expand { all: unset; cursor: pointer; color: var(--muted); padding: 0 4px; margin-left: 2px; font-size: 11px; }
+.legend .expand:hover { color: var(--ink); }
+.legend li.sub { padding-left: 26px; color: var(--muted); }
+.legend li.sub.active, .legend li.sub:hover { color: var(--ink); }
+details.religion summary { cursor: pointer; list-style: none; }
+details.religion summary::-webkit-details-marker { display: none; }
+details.religion summary::after { content: " ▸"; color: var(--muted); font-size: 11px; }
+details.religion[open] summary::after { content: " ▾"; }
+details.religion ul { list-style: none; margin: 6px 0 2px; padding: 0; }
+details.religion li { display: grid; grid-template-columns: 1fr 60px 34px; gap: 6px; align-items: center; font-size: 12px; }
+.rel-bar { height: 6px; background: var(--rule); border-radius: 3px; overflow: hidden; }
+.rel-bar span { display: block; height: 100%; background: var(--ink); opacity: .55; }
+.rel-pct { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }

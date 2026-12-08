@@ -1,0 +1,3485 @@
+{
+ "countries": {
+  "AFG": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     99.9
+    ]
+   ]
+  },
+  "AGO": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     93.0
+    ],
+    [
+     "Unaffiliated",
+     6.1
+    ],
+    [
+     "Other / folk",
+     0.6
+    ]
+   ]
+  },
+  "ALB": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     74.5
+    ],
+    [
+     "Christianity",
+     17.8
+    ],
+    [
+     "Unaffiliated",
+     7.7
+    ]
+   ]
+  },
+  "AND": {
+   "religion_branch": "Catholic"
+  },
+  "ARE": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     72.9
+    ],
+    [
+     "Christianity",
+     14.3
+    ],
+    [
+     "Hinduism",
+     11.8
+    ],
+    [
+     "Other / folk",
+     0.5
+    ]
+   ]
+  },
+  "ARG": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     88.5
+    ],
+    [
+     "Unaffiliated",
+     9.2
+    ],
+    [
+     "Other / folk",
+     1.0
+    ],
+    [
+     "Islam",
+     0.9
+    ]
+   ]
+  },
+  "ARM": {
+   "religion_branch": "Armenian Apostolic",
+   "religion_mix": [
+    [
+     "Christianity",
+     97.3
+    ],
+    [
+     "Unaffiliated",
+     1.2
+    ],
+    [
+     "Other / folk",
+     1.2
+    ]
+   ]
+  },
+  "ATG": {
+   "religion_branch": "Protestant"
+  },
+  "AUS": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     46.8
+    ],
+    [
+     "Unaffiliated",
+     42.3
+    ],
+    [
+     "Islam",
+     3.5
+    ],
+    [
+     "Hinduism",
+     3.0
+    ],
+    [
+     "Buddhism",
+     2.6
+    ],
+    [
+     "Other / folk",
+     1.4
+    ]
+   ]
+  },
+  "AUT": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     68.2
+    ],
+    [
+     "Unaffiliated",
+     22.4
+    ],
+    [
+     "Islam",
+     8.3
+    ],
+    [
+     "Other / folk",
+     0.6
+    ]
+   ]
+  },
+  "AZE": {
+   "religion_branch": "Shia",
+   "religion_mix": [
+    [
+     "Islam",
+     94.7
+    ],
+    [
+     "Unaffiliated",
+     4.8
+    ]
+   ]
+  },
+  "BDI": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     95.0
+    ],
+    [
+     "Islam",
+     3.0
+    ],
+    [
+     "Unaffiliated",
+     1.3
+    ],
+    [
+     "Other / folk",
+     0.8
+    ]
+   ]
+  },
+  "BEL": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     51.0
+    ],
+    [
+     "Unaffiliated",
+     39.0
+    ],
+    [
+     "Islam",
+     6.8
+    ],
+    [
+     "Other / folk",
+     2.6
+    ]
+   ]
+  },
+  "BEN": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     53.2
+    ],
+    [
+     "Islam",
+     31.4
+    ],
+    [
+     "Other / folk",
+     10.5
+    ],
+    [
+     "Unaffiliated",
+     4.9
+    ]
+   ]
+  },
+  "BFA": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     67.4
+    ],
+    [
+     "Christianity",
+     28.0
+    ],
+    [
+     "Other / folk",
+     4.0
+    ],
+    [
+     "Unaffiliated",
+     0.6
+    ]
+   ]
+  },
+  "BGD": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     91.1
+    ],
+    [
+     "Hinduism",
+     7.9
+    ],
+    [
+     "Buddhism",
+     0.6
+    ]
+   ]
+  },
+  "BGR": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     79.5
+    ],
+    [
+     "Islam",
+     10.3
+    ],
+    [
+     "Unaffiliated",
+     10.0
+    ]
+   ]
+  },
+  "BHR": {
+   "religion_branch": "Shia",
+   "religion_mix": [
+    [
+     "Islam",
+     74.0
+    ],
+    [
+     "Christianity",
+     13.7
+    ],
+    [
+     "Hinduism",
+     11.2
+    ],
+    [
+     "Other / folk",
+     0.6
+    ]
+   ]
+  },
+  "BHS": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     97.6
+    ],
+    [
+     "Unaffiliated",
+     1.9
+    ]
+   ]
+  },
+  "BIH": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     53.6
+    ],
+    [
+     "Christianity",
+     44.7
+    ],
+    [
+     "Unaffiliated",
+     1.0
+    ],
+    [
+     "Other / folk",
+     0.6
+    ]
+   ]
+  },
+  "BLR": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     85.1
+    ],
+    [
+     "Unaffiliated",
+     13.8
+    ],
+    [
+     "Other / folk",
+     0.7
+    ]
+   ]
+  },
+  "BLZ": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     74.4
+    ],
+    [
+     "Unaffiliated",
+     15.6
+    ],
+    [
+     "Other / folk",
+     9.2
+    ]
+   ]
+  },
+  "BOL": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     88.9
+    ],
+    [
+     "Unaffiliated",
+     9.5
+    ],
+    [
+     "Other / folk",
+     1.5
+    ]
+   ]
+  },
+  "BRA": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     80.7
+    ],
+    [
+     "Unaffiliated",
+     13.5
+    ],
+    [
+     "Other / folk",
+     5.7
+    ]
+   ]
+  },
+  "BRB": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     77.3
+    ],
+    [
+     "Unaffiliated",
+     20.1
+    ],
+    [
+     "Other / folk",
+     1.2
+    ],
+    [
+     "Islam",
+     0.7
+    ],
+    [
+     "Hinduism",
+     0.5
+    ]
+   ]
+  },
+  "BRN": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     82.2
+    ],
+    [
+     "Christianity",
+     6.7
+    ],
+    [
+     "Buddhism",
+     6.3
+    ],
+    [
+     "Other / folk",
+     3.4
+    ],
+    [
+     "Hinduism",
+     1.3
+    ]
+   ]
+  },
+  "BTN": {
+   "religion_branch": "Vajrayana",
+   "religion_mix": [
+    [
+     "Buddhism",
+     74.7
+    ],
+    [
+     "Hinduism",
+     22.5
+    ],
+    [
+     "Other / folk",
+     1.9
+    ],
+    [
+     "Christianity",
+     0.6
+    ]
+   ]
+  },
+  "BWA": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     82.3
+    ],
+    [
+     "Unaffiliated",
+     14.7
+    ],
+    [
+     "Other / folk",
+     2.3
+    ]
+   ]
+  },
+  "CAF": {
+   "religion_branch": "mixed",
+   "religion_mix": [
+    [
+     "Christianity",
+     90.7
+    ],
+    [
+     "Islam",
+     6.2
+    ],
+    [
+     "Other / folk",
+     2.6
+    ],
+    [
+     "Unaffiliated",
+     0.5
+    ]
+   ]
+  },
+  "CAN": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     53.3
+    ],
+    [
+     "Unaffiliated",
+     34.6
+    ],
+    [
+     "Islam",
+     4.9
+    ],
+    [
+     "Other / folk",
+     3.0
+    ],
+    [
+     "Buddhism",
+     1.7
+    ],
+    [
+     "Hinduism",
+     1.5
+    ],
+    [
+     "Judaism",
+     0.9
+    ]
+   ]
+  },
+  "CHE": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     61.6
+    ],
+    [
+     "Unaffiliated",
+     30.8
+    ],
+    [
+     "Islam",
+     6.1
+    ],
+    [
+     "Buddhism",
+     0.6
+    ],
+    [
+     "Hinduism",
+     0.5
+    ]
+   ]
+  },
+  "CHL": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     68.3
+    ],
+    [
+     "Unaffiliated",
+     30.3
+    ],
+    [
+     "Other / folk",
+     1.2
+    ]
+   ]
+  },
+  "CHN": {
+   "religion_mix": [
+    [
+     "Unaffiliated",
+     89.6
+    ],
+    [
+     "Buddhism",
+     3.7
+    ],
+    [
+     "Other / folk",
+     3.0
+    ],
+    [
+     "Christianity",
+     1.8
+    ],
+    [
+     "Islam",
+     1.8
+    ]
+   ]
+  },
+  "CIV": {
+   "religion_mix": [
+    [
+     "Islam",
+     46.3
+    ],
+    [
+     "Christianity",
+     44.9
+    ],
+    [
+     "Unaffiliated",
+     5.6
+    ],
+    [
+     "Other / folk",
+     3.2
+    ]
+   ]
+  },
+  "CMR": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     69.8
+    ],
+    [
+     "Islam",
+     25.2
+    ],
+    [
+     "Other / folk",
+     2.9
+    ],
+    [
+     "Unaffiliated",
+     2.1
+    ]
+   ]
+  },
+  "COD": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     96.3
+    ],
+    [
+     "Islam",
+     1.3
+    ],
+    [
+     "Other / folk",
+     1.3
+    ],
+    [
+     "Unaffiliated",
+     1.2
+    ]
+   ]
+  },
+  "COG": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     92.2
+    ],
+    [
+     "Unaffiliated",
+     5.2
+    ],
+    [
+     "Islam",
+     1.5
+    ],
+    [
+     "Other / folk",
+     1.1
+    ]
+   ]
+  },
+  "COL": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     86.2
+    ],
+    [
+     "Unaffiliated",
+     9.9
+    ],
+    [
+     "Other / folk",
+     3.8
+    ]
+   ]
+  },
+  "COM": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     98.3
+    ],
+    [
+     "Other / folk",
+     1.1
+    ],
+    [
+     "Christianity",
+     0.5
+    ]
+   ]
+  },
+  "CPV": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     78.3
+    ],
+    [
+     "Unaffiliated",
+     20.6
+    ],
+    [
+     "Other / folk",
+     0.8
+    ]
+   ]
+  },
+  "CRI": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     87.9
+    ],
+    [
+     "Unaffiliated",
+     10.1
+    ],
+    [
+     "Other / folk",
+     1.9
+    ]
+   ]
+  },
+  "CUB": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     60.7
+    ],
+    [
+     "Unaffiliated",
+     21.6
+    ],
+    [
+     "Other / folk",
+     17.4
+    ]
+   ]
+  },
+  "CYN": {
+   "religion_branch": "Sunni"
+  },
+  "CYP": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     67.7
+    ],
+    [
+     "Islam",
+     24.4
+    ],
+    [
+     "Unaffiliated",
+     6.6
+    ],
+    [
+     "Buddhism",
+     0.6
+    ],
+    [
+     "Other / folk",
+     0.5
+    ]
+   ]
+  },
+  "CZE": {
+   "religion_mix": [
+    [
+     "Unaffiliated",
+     72.8
+    ],
+    [
+     "Christianity",
+     26.4
+    ]
+   ]
+  },
+  "DEU": {
+   "religion_branch": "mixed",
+   "religion_mix": [
+    [
+     "Christianity",
+     56.2
+    ],
+    [
+     "Unaffiliated",
+     36.1
+    ],
+    [
+     "Islam",
+     6.5
+    ]
+   ]
+  },
+  "DJI": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     97.7
+    ],
+    [
+     "Christianity",
+     1.1
+    ],
+    [
+     "Unaffiliated",
+     1.1
+    ]
+   ]
+  },
+  "DMA": {
+   "religion_branch": "Catholic"
+  },
+  "DNK": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     76.9
+    ],
+    [
+     "Unaffiliated",
+     16.6
+    ],
+    [
+     "Islam",
+     4.2
+    ],
+    [
+     "Other / folk",
+     1.0
+    ],
+    [
+     "Buddhism",
+     0.7
+    ]
+   ]
+  },
+  "DOM": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     77.6
+    ],
+    [
+     "Unaffiliated",
+     19.6
+    ],
+    [
+     "Other / folk",
+     2.7
+    ]
+   ]
+  },
+  "DZA": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     98.4
+    ],
+    [
+     "Unaffiliated",
+     1.3
+    ]
+   ]
+  },
+  "ECU": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     88.5
+    ],
+    [
+     "Unaffiliated",
+     8.4
+    ],
+    [
+     "Other / folk",
+     3.0
+    ]
+   ]
+  },
+  "EGY": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     95.2
+    ],
+    [
+     "Christianity",
+     4.8
+    ]
+   ]
+  },
+  "ERI": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Islam",
+     51.7
+    ],
+    [
+     "Christianity",
+     46.7
+    ],
+    [
+     "Unaffiliated",
+     1.1
+    ],
+    [
+     "Other / folk",
+     0.6
+    ]
+   ]
+  },
+  "ESP": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     69.5
+    ],
+    [
+     "Unaffiliated",
+     26.4
+    ],
+    [
+     "Islam",
+     3.6
+    ]
+   ]
+  },
+  "EST": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     52.6
+    ],
+    [
+     "Unaffiliated",
+     43.6
+    ],
+    [
+     "Other / folk",
+     2.8
+    ],
+    [
+     "Islam",
+     0.6
+    ]
+   ]
+  },
+  "ETH": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     61.6
+    ],
+    [
+     "Islam",
+     36.2
+    ],
+    [
+     "Other / folk",
+     2.1
+    ]
+   ]
+  },
+  "FIN": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     72.3
+    ],
+    [
+     "Unaffiliated",
+     25.0
+    ],
+    [
+     "Islam",
+     1.6
+    ],
+    [
+     "Other / folk",
+     0.5
+    ]
+   ]
+  },
+  "FJI": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     69.5
+    ],
+    [
+     "Hinduism",
+     24.1
+    ],
+    [
+     "Islam",
+     5.8
+    ]
+   ]
+  },
+  "FRA": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     46.5
+    ],
+    [
+     "Unaffiliated",
+     42.6
+    ],
+    [
+     "Islam",
+     9.1
+    ],
+    [
+     "Buddhism",
+     0.7
+    ],
+    [
+     "Judaism",
+     0.7
+    ]
+   ]
+  },
+  "FSM": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     98.8
+    ],
+    [
+     "Unaffiliated",
+     0.7
+    ]
+   ]
+  },
+  "GAB": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     83.7
+    ],
+    [
+     "Islam",
+     8.6
+    ],
+    [
+     "Unaffiliated",
+     5.8
+    ],
+    [
+     "Other / folk",
+     1.9
+    ]
+   ]
+  },
+  "GBR": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     49.4
+    ],
+    [
+     "Unaffiliated",
+     40.2
+    ],
+    [
+     "Islam",
+     6.4
+    ],
+    [
+     "Hinduism",
+     1.7
+    ],
+    [
+     "Other / folk",
+     1.4
+    ],
+    [
+     "Buddhism",
+     0.5
+    ]
+   ]
+  },
+  "GEO": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     88.2
+    ],
+    [
+     "Islam",
+     10.5
+    ],
+    [
+     "Unaffiliated",
+     1.0
+    ]
+   ]
+  },
+  "GHA": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     71.3
+    ],
+    [
+     "Islam",
+     19.9
+    ],
+    [
+     "Other / folk",
+     7.8
+    ],
+    [
+     "Unaffiliated",
+     1.1
+    ]
+   ]
+  },
+  "GIN": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     86.8
+    ],
+    [
+     "Christianity",
+     11.7
+    ],
+    [
+     "Unaffiliated",
+     1.3
+    ]
+   ]
+  },
+  "GMB": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     97.0
+    ],
+    [
+     "Christianity",
+     2.9
+    ]
+   ]
+  },
+  "GNB": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     56.0
+    ],
+    [
+     "Christianity",
+     21.7
+    ],
+    [
+     "Unaffiliated",
+     11.6
+    ],
+    [
+     "Other / folk",
+     10.7
+    ]
+   ]
+  },
+  "GNQ": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     88.7
+    ],
+    [
+     "Unaffiliated",
+     5.0
+    ],
+    [
+     "Islam",
+     4.0
+    ],
+    [
+     "Other / folk",
+     2.1
+    ]
+   ]
+  },
+  "GRC": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     89.5
+    ],
+    [
+     "Islam",
+     5.1
+    ],
+    [
+     "Unaffiliated",
+     4.7
+    ],
+    [
+     "Other / folk",
+     0.5
+    ]
+   ]
+  },
+  "GRD": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     87.5
+    ],
+    [
+     "Other / folk",
+     6.2
+    ],
+    [
+     "Unaffiliated",
+     5.8
+    ]
+   ]
+  },
+  "GTM": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     92.0
+    ],
+    [
+     "Unaffiliated",
+     6.0
+    ],
+    [
+     "Other / folk",
+     2.0
+    ]
+   ]
+  },
+  "GUY": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     65.9
+    ],
+    [
+     "Hinduism",
+     23.4
+    ],
+    [
+     "Islam",
+     6.5
+    ],
+    [
+     "Unaffiliated",
+     2.9
+    ],
+    [
+     "Other / folk",
+     1.2
+    ]
+   ]
+  },
+  "HND": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     88.5
+    ],
+    [
+     "Unaffiliated",
+     9.7
+    ],
+    [
+     "Other / folk",
+     1.8
+    ]
+   ]
+  },
+  "HRV": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     90.9
+    ],
+    [
+     "Unaffiliated",
+     6.7
+    ],
+    [
+     "Islam",
+     1.4
+    ],
+    [
+     "Other / folk",
+     1.1
+    ]
+   ]
+  },
+  "HTI": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     88.7
+    ],
+    [
+     "Unaffiliated",
+     9.4
+    ],
+    [
+     "Other / folk",
+     1.8
+    ]
+   ]
+  },
+  "HUN": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     72.4
+    ],
+    [
+     "Unaffiliated",
+     27.0
+    ]
+   ]
+  },
+  "IDN": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     87.0
+    ],
+    [
+     "Christianity",
+     10.3
+    ],
+    [
+     "Hinduism",
+     1.6
+    ],
+    [
+     "Buddhism",
+     0.7
+    ]
+   ]
+  },
+  "IND": {
+   "religion_mix": [
+    [
+     "Hinduism",
+     79.4
+    ],
+    [
+     "Islam",
+     15.2
+    ],
+    [
+     "Other / folk",
+     2.5
+    ],
+    [
+     "Christianity",
+     2.2
+    ],
+    [
+     "Buddhism",
+     0.7
+    ]
+   ]
+  },
+  "IRL": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     81.2
+    ],
+    [
+     "Unaffiliated",
+     15.6
+    ],
+    [
+     "Islam",
+     1.7
+    ],
+    [
+     "Hinduism",
+     0.7
+    ],
+    [
+     "Other / folk",
+     0.5
+    ]
+   ]
+  },
+  "IRN": {
+   "religion_branch": "Shia",
+   "religion_mix": [
+    [
+     "Islam",
+     99.8
+    ]
+   ]
+  },
+  "IRQ": {
+   "religion_branch": "Shia",
+   "religion_mix": [
+    [
+     "Islam",
+     99.5
+    ]
+   ]
+  },
+  "ISL": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     74.9
+    ],
+    [
+     "Unaffiliated",
+     19.8
+    ],
+    [
+     "Other / folk",
+     2.4
+    ],
+    [
+     "Buddhism",
+     1.3
+    ],
+    [
+     "Islam",
+     1.2
+    ]
+   ]
+  },
+  "ISR": {
+   "religion_mix": [
+    [
+     "Judaism",
+     77.0
+    ],
+    [
+     "Islam",
+     14.7
+    ],
+    [
+     "Unaffiliated",
+     4.4
+    ],
+    [
+     "Christianity",
+     1.9
+    ],
+    [
+     "Other / folk",
+     1.8
+    ]
+   ]
+  },
+  "ITA": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     80.5
+    ],
+    [
+     "Unaffiliated",
+     13.3
+    ],
+    [
+     "Islam",
+     4.4
+    ],
+    [
+     "Other / folk",
+     0.7
+    ],
+    [
+     "Buddhism",
+     0.6
+    ]
+   ]
+  },
+  "JAM": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     68.6
+    ],
+    [
+     "Unaffiliated",
+     23.7
+    ],
+    [
+     "Other / folk",
+     7.6
+    ]
+   ]
+  },
+  "JOR": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     97.1
+    ],
+    [
+     "Christianity",
+     2.8
+    ]
+   ]
+  },
+  "JPN": {
+   "religion_branch": "Mahayana",
+   "religion_mix": [
+    [
+     "Unaffiliated",
+     57.5
+    ],
+    [
+     "Buddhism",
+     37.2
+    ],
+    [
+     "Other / folk",
+     2.9
+    ],
+    [
+     "Christianity",
+     2.2
+    ]
+   ]
+  },
+  "KAZ": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     77.9
+    ],
+    [
+     "Christianity",
+     19.3
+    ],
+    [
+     "Unaffiliated",
+     2.5
+    ]
+   ]
+  },
+  "KEN": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     85.7
+    ],
+    [
+     "Islam",
+     10.9
+    ],
+    [
+     "Other / folk",
+     1.7
+    ],
+    [
+     "Unaffiliated",
+     1.6
+    ]
+   ]
+  },
+  "KGZ": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     91.7
+    ],
+    [
+     "Christianity",
+     5.8
+    ],
+    [
+     "Other / folk",
+     1.3
+    ],
+    [
+     "Unaffiliated",
+     1.2
+    ]
+   ]
+  },
+  "KHM": {
+   "religion_branch": "Theravada",
+   "religion_mix": [
+    [
+     "Buddhism",
+     97.1
+    ],
+    [
+     "Islam",
+     2.0
+    ],
+    [
+     "Other / folk",
+     0.5
+    ]
+   ]
+  },
+  "KIR": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     97.6
+    ],
+    [
+     "Other / folk",
+     2.2
+    ]
+   ]
+  },
+  "KNA": {
+   "religion_branch": "Protestant"
+  },
+  "KOR": {
+   "religion_mix": [
+    [
+     "Unaffiliated",
+     48.3
+    ],
+    [
+     "Christianity",
+     32.0
+    ],
+    [
+     "Buddhism",
+     19.0
+    ]
+   ]
+  },
+  "KWT": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     80.2
+    ],
+    [
+     "Christianity",
+     10.5
+    ],
+    [
+     "Hinduism",
+     8.5
+    ]
+   ]
+  },
+  "LAO": {
+   "religion_branch": "Theravada",
+   "religion_mix": [
+    [
+     "Buddhism",
+     64.2
+    ],
+    [
+     "Other / folk",
+     34.2
+    ],
+    [
+     "Christianity",
+     1.5
+    ]
+   ]
+  },
+  "LBN": {
+   "religion_branch": "mixed",
+   "religion_mix": [
+    [
+     "Islam",
+     67.8
+    ],
+    [
+     "Christianity",
+     27.9
+    ],
+    [
+     "Other / folk",
+     4.3
+    ]
+   ]
+  },
+  "LBR": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     85.2
+    ],
+    [
+     "Islam",
+     12.7
+    ],
+    [
+     "Unaffiliated",
+     1.1
+    ],
+    [
+     "Other / folk",
+     1.0
+    ]
+   ]
+  },
+  "LBY": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     99.0
+    ],
+    [
+     "Christianity",
+     0.5
+    ]
+   ]
+  },
+  "LCA": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     91.7
+    ],
+    [
+     "Unaffiliated",
+     5.9
+    ],
+    [
+     "Other / folk",
+     2.0
+    ]
+   ]
+  },
+  "LIE": {
+   "religion_branch": "Catholic"
+  },
+  "LKA": {
+   "religion_branch": "Theravada",
+   "religion_mix": [
+    [
+     "Buddhism",
+     69.6
+    ],
+    [
+     "Hinduism",
+     14.5
+    ],
+    [
+     "Islam",
+     10.2
+    ],
+    [
+     "Christianity",
+     5.6
+    ]
+   ]
+  },
+  "LSO": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     97.3
+    ],
+    [
+     "Unaffiliated",
+     1.7
+    ],
+    [
+     "Other / folk",
+     0.7
+    ]
+   ]
+  },
+  "LTU": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     92.2
+    ],
+    [
+     "Unaffiliated",
+     7.1
+    ],
+    [
+     "Other / folk",
+     0.6
+    ]
+   ]
+  },
+  "LUX": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     65.9
+    ],
+    [
+     "Unaffiliated",
+     25.3
+    ],
+    [
+     "Other / folk",
+     5.7
+    ],
+    [
+     "Islam",
+     1.8
+    ],
+    [
+     "Buddhism",
+     0.5
+    ],
+    [
+     "Judaism",
+     0.5
+    ]
+   ]
+  },
+  "LVA": {
+   "religion_branch": "mixed",
+   "religion_mix": [
+    [
+     "Christianity",
+     77.3
+    ],
+    [
+     "Unaffiliated",
+     17.0
+    ],
+    [
+     "Other / folk",
+     4.7
+    ],
+    [
+     "Islam",
+     0.7
+    ]
+   ]
+  },
+  "MAR": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     99.7
+    ]
+   ]
+  },
+  "MCO": {
+   "religion_branch": "Catholic"
+  },
+  "MDA": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     99.5
+    ]
+   ]
+  },
+  "MDG": {
+   "religion_branch": "mixed",
+   "religion_mix": [
+    [
+     "Christianity",
+     74.2
+    ],
+    [
+     "Unaffiliated",
+     22.3
+    ],
+    [
+     "Other / folk",
+     2.2
+    ],
+    [
+     "Islam",
+     1.2
+    ]
+   ]
+  },
+  "MDV": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     94.1
+    ],
+    [
+     "Hinduism",
+     2.5
+    ],
+    [
+     "Christianity",
+     1.6
+    ],
+    [
+     "Buddhism",
+     1.3
+    ]
+   ]
+  },
+  "MEX": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     89.2
+    ],
+    [
+     "Unaffiliated",
+     10.6
+    ]
+   ]
+  },
+  "MHL": {
+   "religion_branch": "Protestant"
+  },
+  "MKD": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     64.7
+    ],
+    [
+     "Islam",
+     34.7
+    ],
+    [
+     "Unaffiliated",
+     0.5
+    ]
+   ]
+  },
+  "MLI": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     94.1
+    ],
+    [
+     "Christianity",
+     2.6
+    ],
+    [
+     "Unaffiliated",
+     2.5
+    ],
+    [
+     "Other / folk",
+     0.8
+    ]
+   ]
+  },
+  "MLT": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     88.6
+    ],
+    [
+     "Unaffiliated",
+     5.2
+    ],
+    [
+     "Islam",
+     3.6
+    ],
+    [
+     "Hinduism",
+     1.4
+    ],
+    [
+     "Buddhism",
+     0.6
+    ]
+   ]
+  },
+  "MMR": {
+   "religion_branch": "Theravada",
+   "religion_mix": [
+    [
+     "Buddhism",
+     89.1
+    ],
+    [
+     "Christianity",
+     6.1
+    ],
+    [
+     "Islam",
+     3.3
+    ],
+    [
+     "Other / folk",
+     1.0
+    ]
+   ]
+  },
+  "MNE": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     76.0
+    ],
+    [
+     "Islam",
+     21.3
+    ],
+    [
+     "Other / folk",
+     1.5
+    ],
+    [
+     "Unaffiliated",
+     1.1
+    ]
+   ]
+  },
+  "MNG": {
+   "religion_branch": "Vajrayana",
+   "religion_mix": [
+    [
+     "Buddhism",
+     51.1
+    ],
+    [
+     "Unaffiliated",
+     40.8
+    ],
+    [
+     "Islam",
+     3.5
+    ],
+    [
+     "Other / folk",
+     3.2
+    ],
+    [
+     "Christianity",
+     1.3
+    ]
+   ]
+  },
+  "MOZ": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     61.3
+    ],
+    [
+     "Islam",
+     19.4
+    ],
+    [
+     "Unaffiliated",
+     14.3
+    ],
+    [
+     "Other / folk",
+     4.9
+    ]
+   ]
+  },
+  "MRT": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     99.2
+    ],
+    [
+     "Other / folk",
+     0.5
+    ]
+   ]
+  },
+  "MUS": {
+   "religion_mix": [
+    [
+     "Hinduism",
+     48.3
+    ],
+    [
+     "Christianity",
+     32.9
+    ],
+    [
+     "Islam",
+     17.5
+    ],
+    [
+     "Unaffiliated",
+     0.8
+    ]
+   ]
+  },
+  "MWI": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     87.4
+    ],
+    [
+     "Islam",
+     11.6
+    ],
+    [
+     "Unaffiliated",
+     0.9
+    ]
+   ]
+  },
+  "MYS": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     64.1
+    ],
+    [
+     "Buddhism",
+     18.9
+    ],
+    [
+     "Christianity",
+     9.2
+    ],
+    [
+     "Hinduism",
+     6.1
+    ],
+    [
+     "Other / folk",
+     0.9
+    ],
+    [
+     "Unaffiliated",
+     0.8
+    ]
+   ]
+  },
+  "NAM": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     90.5
+    ],
+    [
+     "Unaffiliated",
+     5.6
+    ],
+    [
+     "Other / folk",
+     3.6
+    ]
+   ]
+  },
+  "NER": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     98.1
+    ],
+    [
+     "Unaffiliated",
+     1.2
+    ],
+    [
+     "Christianity",
+     0.6
+    ]
+   ]
+  },
+  "NGA": {
+   "religion_mix": [
+    [
+     "Islam",
+     56.1
+    ],
+    [
+     "Christianity",
+     43.4
+    ]
+   ]
+  },
+  "NIC": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     84.8
+    ],
+    [
+     "Unaffiliated",
+     13.3
+    ],
+    [
+     "Other / folk",
+     1.9
+    ]
+   ]
+  },
+  "NLD": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Unaffiliated",
+     54.1
+    ],
+    [
+     "Christianity",
+     35.1
+    ],
+    [
+     "Islam",
+     5.5
+    ],
+    [
+     "Other / folk",
+     4.2
+    ],
+    [
+     "Hinduism",
+     0.6
+    ]
+   ]
+  },
+  "NOR": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     71.4
+    ],
+    [
+     "Unaffiliated",
+     22.5
+    ],
+    [
+     "Islam",
+     4.1
+    ],
+    [
+     "Other / folk",
+     1.0
+    ],
+    [
+     "Buddhism",
+     0.7
+    ]
+   ]
+  },
+  "NPL": {
+   "religion_mix": [
+    [
+     "Hinduism",
+     81.2
+    ],
+    [
+     "Buddhism",
+     8.2
+    ],
+    [
+     "Islam",
+     5.1
+    ],
+    [
+     "Other / folk",
+     3.8
+    ],
+    [
+     "Christianity",
+     1.8
+    ]
+   ]
+  },
+  "NRU": {
+   "religion_branch": "Protestant"
+  },
+  "NZL": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Unaffiliated",
+     51.4
+    ],
+    [
+     "Christianity",
+     40.3
+    ],
+    [
+     "Other / folk",
+     2.9
+    ],
+    [
+     "Hinduism",
+     2.8
+    ],
+    [
+     "Islam",
+     1.4
+    ],
+    [
+     "Buddhism",
+     1.2
+    ]
+   ]
+  },
+  "OMN": {
+   "religion_branch": "Ibadi",
+   "religion_mix": [
+    [
+     "Islam",
+     81.8
+    ],
+    [
+     "Hinduism",
+     9.5
+    ],
+    [
+     "Christianity",
+     8.1
+    ]
+   ]
+  },
+  "PAK": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     96.5
+    ],
+    [
+     "Hinduism",
+     2.1
+    ],
+    [
+     "Christianity",
+     1.3
+    ]
+   ]
+  },
+  "PAN": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     91.2
+    ],
+    [
+     "Unaffiliated",
+     6.2
+    ],
+    [
+     "Other / folk",
+     2.1
+    ]
+   ]
+  },
+  "PER": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     94.5
+    ],
+    [
+     "Unaffiliated",
+     5.1
+    ]
+   ]
+  },
+  "PHL": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     91.5
+    ],
+    [
+     "Islam",
+     6.5
+    ],
+    [
+     "Other / folk",
+     2.0
+    ]
+   ]
+  },
+  "PLW": {
+   "religion_branch": "Catholic"
+  },
+  "PNG": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     99.1
+    ],
+    [
+     "Other / folk",
+     0.5
+    ]
+   ]
+  },
+  "POL": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     91.2
+    ],
+    [
+     "Unaffiliated",
+     8.6
+    ]
+   ]
+  },
+  "PRK": {
+   "religion_mix": [
+    [
+     "Unaffiliated",
+     72.9
+    ],
+    [
+     "Other / folk",
+     25.2
+    ],
+    [
+     "Buddhism",
+     1.5
+    ]
+   ]
+  },
+  "PRT": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     85.1
+    ],
+    [
+     "Unaffiliated",
+     13.8
+    ]
+   ]
+  },
+  "PRY": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     93.5
+    ],
+    [
+     "Unaffiliated",
+     4.2
+    ],
+    [
+     "Other / folk",
+     2.2
+    ]
+   ]
+  },
+  "PSE": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     99.0
+    ],
+    [
+     "Christianity",
+     1.0
+    ]
+   ]
+  },
+  "QAT": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     75.9
+    ],
+    [
+     "Christianity",
+     12.5
+    ],
+    [
+     "Hinduism",
+     10.6
+    ]
+   ]
+  },
+  "ROU": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     98.5
+    ],
+    [
+     "Unaffiliated",
+     0.9
+    ]
+   ]
+  },
+  "RUS": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     69.9
+    ],
+    [
+     "Unaffiliated",
+     20.2
+    ],
+    [
+     "Islam",
+     8.2
+    ],
+    [
+     "Other / folk",
+     1.2
+    ]
+   ]
+  },
+  "RWA": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     97.0
+    ],
+    [
+     "Islam",
+     1.8
+    ],
+    [
+     "Unaffiliated",
+     1.0
+    ]
+   ]
+  },
+  "SAU": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     92.7
+    ],
+    [
+     "Christianity",
+     4.4
+    ],
+    [
+     "Hinduism",
+     2.6
+    ]
+   ]
+  },
+  "SDN": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     98.9
+    ],
+    [
+     "Unaffiliated",
+     0.6
+    ],
+    [
+     "Christianity",
+     0.5
+    ]
+   ]
+  },
+  "SEN": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     97.6
+    ],
+    [
+     "Christianity",
+     2.4
+    ]
+   ]
+  },
+  "SGP": {
+   "religion_branch": "Mahayana",
+   "religion_mix": [
+    [
+     "Buddhism",
+     30.8
+    ],
+    [
+     "Unaffiliated",
+     19.9
+    ],
+    [
+     "Christianity",
+     18.8
+    ],
+    [
+     "Islam",
+     16.1
+    ],
+    [
+     "Other / folk",
+     9.1
+    ],
+    [
+     "Hinduism",
+     5.3
+    ]
+   ]
+  },
+  "SLB": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     95.0
+    ],
+    [
+     "Other / folk",
+     4.0
+    ]
+   ]
+  },
+  "SLE": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     80.1
+    ],
+    [
+     "Christianity",
+     19.8
+    ]
+   ]
+  },
+  "SLV": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     87.1
+    ],
+    [
+     "Unaffiliated",
+     11.9
+    ],
+    [
+     "Other / folk",
+     1.0
+    ]
+   ]
+  },
+  "SMR": {
+   "religion_branch": "Catholic"
+  },
+  "SOM": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     99.8
+    ]
+   ]
+  },
+  "SRB": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     91.5
+    ],
+    [
+     "Islam",
+     4.4
+    ],
+    [
+     "Unaffiliated",
+     4.0
+    ]
+   ]
+  },
+  "SSD": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     60.5
+    ],
+    [
+     "Other / folk",
+     32.8
+    ],
+    [
+     "Islam",
+     6.2
+    ]
+   ]
+  },
+  "STP": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     84.4
+    ],
+    [
+     "Unaffiliated",
+     9.7
+    ],
+    [
+     "Other / folk",
+     5.8
+    ]
+   ]
+  },
+  "SUR": {
+   "religion_branch": "mixed",
+   "religion_mix": [
+    [
+     "Christianity",
+     52.8
+    ],
+    [
+     "Hinduism",
+     22.5
+    ],
+    [
+     "Islam",
+     13.1
+    ],
+    [
+     "Unaffiliated",
+     8.1
+    ],
+    [
+     "Other / folk",
+     3.1
+    ]
+   ]
+  },
+  "SVK": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     73.7
+    ],
+    [
+     "Unaffiliated",
+     25.3
+    ],
+    [
+     "Other / folk",
+     0.7
+    ]
+   ]
+  },
+  "SVN": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     65.4
+    ],
+    [
+     "Unaffiliated",
+     32.3
+    ],
+    [
+     "Islam",
+     1.6
+    ],
+    [
+     "Other / folk",
+     0.6
+    ]
+   ]
+  },
+  "SWE": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     60.8
+    ],
+    [
+     "Unaffiliated",
+     28.9
+    ],
+    [
+     "Islam",
+     8.1
+    ],
+    [
+     "Buddhism",
+     0.8
+    ],
+    [
+     "Other / folk",
+     0.8
+    ],
+    [
+     "Hinduism",
+     0.5
+    ]
+   ]
+  },
+  "SWZ": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     93.2
+    ],
+    [
+     "Unaffiliated",
+     6.2
+    ]
+   ]
+  },
+  "SYC": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     94.0
+    ],
+    [
+     "Unaffiliated",
+     2.4
+    ],
+    [
+     "Hinduism",
+     1.4
+    ],
+    [
+     "Islam",
+     0.9
+    ],
+    [
+     "Buddhism",
+     0.8
+    ],
+    [
+     "Other / folk",
+     0.6
+    ]
+   ]
+  },
+  "SYR": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     94.2
+    ],
+    [
+     "Christianity",
+     3.8
+    ],
+    [
+     "Unaffiliated",
+     2.0
+    ]
+   ]
+  },
+  "TCD": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     56.4
+    ],
+    [
+     "Christianity",
+     38.9
+    ],
+    [
+     "Unaffiliated",
+     3.1
+    ],
+    [
+     "Other / folk",
+     1.6
+    ]
+   ]
+  },
+  "TGO": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     56.9
+    ],
+    [
+     "Other / folk",
+     19.0
+    ],
+    [
+     "Islam",
+     16.1
+    ],
+    [
+     "Unaffiliated",
+     8.0
+    ]
+   ]
+  },
+  "THA": {
+   "religion_branch": "Theravada",
+   "religion_mix": [
+    [
+     "Buddhism",
+     94.4
+    ],
+    [
+     "Islam",
+     4.5
+    ],
+    [
+     "Christianity",
+     1.0
+    ]
+   ]
+  },
+  "TJK": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     98.9
+    ],
+    [
+     "Christianity",
+     1.0
+    ]
+   ]
+  },
+  "TKM": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     94.3
+    ],
+    [
+     "Christianity",
+     5.6
+    ]
+   ]
+  },
+  "TLS": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     99.5
+    ]
+   ]
+  },
+  "TON": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     97.8
+    ],
+    [
+     "Other / folk",
+     1.5
+    ],
+    [
+     "Unaffiliated",
+     0.6
+    ]
+   ]
+  },
+  "TTO": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     70.0
+    ],
+    [
+     "Hinduism",
+     20.6
+    ],
+    [
+     "Islam",
+     5.5
+    ],
+    [
+     "Unaffiliated",
+     2.4
+    ],
+    [
+     "Other / folk",
+     1.4
+    ]
+   ]
+  },
+  "TUN": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     99.3
+    ]
+   ]
+  },
+  "TUR": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     97.1
+    ],
+    [
+     "Unaffiliated",
+     2.5
+    ]
+   ]
+  },
+  "TUV": {
+   "religion_branch": "Protestant"
+  },
+  "TWN": {
+   "religion_mix": [
+    [
+     "Other / folk",
+     51.7
+    ],
+    [
+     "Unaffiliated",
+     23.1
+    ],
+    [
+     "Buddhism",
+     19.2
+    ],
+    [
+     "Christianity",
+     5.5
+    ],
+    [
+     "Islam",
+     0.5
+    ]
+   ]
+  },
+  "TZA": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     64.7
+    ],
+    [
+     "Islam",
+     29.9
+    ],
+    [
+     "Unaffiliated",
+     3.5
+    ],
+    [
+     "Other / folk",
+     2.0
+    ]
+   ]
+  },
+  "UGA": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     87.7
+    ],
+    [
+     "Islam",
+     11.4
+    ],
+    [
+     "Other / folk",
+     0.7
+    ]
+   ]
+  },
+  "UKR": {
+   "religion_branch": "Orthodox",
+   "religion_mix": [
+    [
+     "Christianity",
+     83.4
+    ],
+    [
+     "Unaffiliated",
+     15.1
+    ],
+    [
+     "Islam",
+     0.6
+    ]
+   ]
+  },
+  "URY": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Unaffiliated",
+     52.4
+    ],
+    [
+     "Christianity",
+     44.5
+    ],
+    [
+     "Other / folk",
+     2.5
+    ],
+    [
+     "Judaism",
+     0.5
+    ]
+   ]
+  },
+  "USA": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     64.0
+    ],
+    [
+     "Unaffiliated",
+     29.7
+    ],
+    [
+     "Judaism",
+     1.7
+    ],
+    [
+     "Buddhism",
+     1.3
+    ],
+    [
+     "Islam",
+     1.2
+    ],
+    [
+     "Other / folk",
+     1.2
+    ],
+    [
+     "Hinduism",
+     0.9
+    ]
+   ]
+  },
+  "UZB": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     95.6
+    ],
+    [
+     "Christianity",
+     2.8
+    ],
+    [
+     "Other / folk",
+     1.0
+    ],
+    [
+     "Unaffiliated",
+     0.6
+    ]
+   ]
+  },
+  "VAT": {
+   "religion_branch": "Catholic"
+  },
+  "VCT": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     86.3
+    ],
+    [
+     "Unaffiliated",
+     7.9
+    ],
+    [
+     "Other / folk",
+     5.6
+    ]
+   ]
+  },
+  "VEN": {
+   "religion_branch": "Catholic",
+   "religion_mix": [
+    [
+     "Christianity",
+     88.1
+    ],
+    [
+     "Unaffiliated",
+     9.7
+    ],
+    [
+     "Other / folk",
+     2.1
+    ]
+   ]
+  },
+  "VNM": {
+   "religion_mix": [
+    [
+     "Unaffiliated",
+     67.7
+    ],
+    [
+     "Buddhism",
+     23.0
+    ],
+    [
+     "Christianity",
+     8.3
+    ],
+    [
+     "Other / folk",
+     0.9
+    ]
+   ]
+  },
+  "VUT": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     83.5
+    ],
+    [
+     "Other / folk",
+     15.1
+    ],
+    [
+     "Unaffiliated",
+     1.4
+    ]
+   ]
+  },
+  "WSM": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     97.6
+    ],
+    [
+     "Other / folk",
+     2.2
+    ]
+   ]
+  },
+  "XKX": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     94.3
+    ],
+    [
+     "Christianity",
+     5.6
+    ]
+   ]
+  },
+  "YEM": {
+   "religion_branch": "Sunni",
+   "religion_mix": [
+    [
+     "Islam",
+     99.9
+    ]
+   ]
+  },
+  "ZAF": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     85.3
+    ],
+    [
+     "Other / folk",
+     8.9
+    ],
+    [
+     "Unaffiliated",
+     3.1
+    ],
+    [
+     "Islam",
+     1.6
+    ],
+    [
+     "Hinduism",
+     1.1
+    ]
+   ]
+  },
+  "ZMB": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     98.3
+    ],
+    [
+     "Other / folk",
+     1.1
+    ],
+    [
+     "Islam",
+     0.5
+    ]
+   ]
+  },
+  "ZWE": {
+   "religion_branch": "Protestant",
+   "religion_mix": [
+    [
+     "Christianity",
+     87.2
+    ],
+    [
+     "Unaffiliated",
+     10.5
+    ],
+    [
+     "Other / folk",
+     1.7
+    ],
+    [
+     "Islam",
+     0.5
+    ]
+   ]
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-08",
+  "source": "Pew Research Center religious composition 2020 (published 2026); branches: general reference",
+  "topic": "religion"
+ }
+}

@@ -7,7 +7,7 @@ from common import entities, CACHE
 EXTRA = {
     "ivory coast": "CIV", "cote d'ivoire": "CIV", "east timor": "TLS", "timor-leste": "TLS",
     "turkiye": "TUR", "czechia": "CZE", "czech republic": "CZE", "the gambia": "GMB", "gambia": "GMB",
-    "republic of the congo": "COG", "congo": "COG", "democratic republic of the congo": "COD", "dr congo": "COD",
+    "republic of the congo": "COG", "congo": "COG", "democratic republic of the congo": "COD", "dr congo": "COD", "d.r. congo": "COD", "palestinian territories": "PSE",
     "united states of america": "USA", "united states": "USA", "usa": "USA", "vatican city": "VAT",
     "federated states of micronesia": "FSM", "micronesia": "FSM", "eswatini": "SWZ", "swaziland": "SWZ",
     "cape verde": "CPV", "cabo verde": "CPV", "sao tome and principe": "STP", "palestine": "PSE",
