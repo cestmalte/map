@@ -41,3 +41,7 @@ Researched estimate in `data/input/motorbike.csv` (overrides with notes); other 
 - Religion detail (`build_religion.py`): Pew 2020 breakdown (`religion-pew-2020.csv`) and main branch (`religion-branch.csv`).
 - Air pollution: IQAir 2025 country PM2.5 (`iqair-2025.csv`), built in `build_indices.py`.
 - Median age: CIA World Factbook 2024 via Wikipedia (`median-age-2024.csv`), built in `build_indices.py`.
+
+## map2
+
+The homepage-styled variant lives at cestmalte.eu/map2, in the website repo (cestmalte/cestmalte.github.io, folder `map2/`). It loads JS, CSS and data from /map/, so data changes here show up in both. `map2/index.html` here only redirects to /map2/.
