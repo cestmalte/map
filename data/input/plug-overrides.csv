@@ -1,0 +1,36 @@
+# Corrections to the type-based plug rule, from how sockets look on the ground.
+# id|fit (yes/mostly/hit/adapter)|note shown on the card (optional)
+THA|mostly|Most sockets are universal and take round two-pin plugs; Schuko is a tight fit at best.
+VNM|mostly|Most sockets take round two-pin (C) plugs.
+KHM|mostly|Universal sockets are common in hotels; some UK-style (G) outlets.
+LAO|mostly|Most sockets take round two-pin (C) plugs.
+PRK|mostly|
+MMR|mostly|Universal sockets are common; older buildings may have UK-style (G) or Indian (D) outlets.
+PER|mostly|Many sockets take both flat (A) and round (C) pins.
+BOL|mostly|Many sockets take both flat (A) and round (C) pins.
+CHN|mostly|Standard wall outlets take a flat or round two-pin plug (C fits); Schuko and three-pin need an adapter.
+NPL|mostly|Universal and C/D sockets are common; C plugs fit most.
+TKM|mostly|
+SDN|mostly|
+SSD|mostly|
+COD|mostly|
+SEN|mostly|
+LBY|mostly|
+MOZ|mostly|
+TLS|mostly|
+MDG|mostly|
+TCD|mostly|
+NER|mostly|
+URY|mostly|New buildings use type I; C/F still common.
+MCO|yes|
+UZB|yes|Soviet-era C/F sockets dominate.
+TJK|yes|Soviet-era C/F sockets dominate.
+PAK|hit|C plugs often fit; UK-style (G) and large D/M sockets also common.
+BGD|hit|Mixed sockets; universal outlets common in hotels.
+BTN|hit|Mixed sockets; D/M dominate.
+LBN|hit|C/E-style sockets common, UK-style (G) in some buildings.
+IRQ|hit|Mixed C/D/G sockets.
+IND|hit|Europlugs often fit D sockets loosely; M and universal sockets vary.
+MYS|adapter|UK-style (G) sockets almost everywhere; bring a G adapter.
+SGP|adapter|UK-style (G) sockets almost everywhere.
+ARE|adapter|UK-style (G) sockets almost everywhere.

@@ -4,7 +4,13 @@
 - Plugs/voltage: IEC World Plugs list, scraped by benjiao/world-plugs (CSV)
 - Driving side: restcountries v3.1 data file (car.side)
 - Gaps: data/input/manual-practical.json
-Also works out whether a German plug (type F "Schuko", fits C/E/F sockets) fits.
+Also rates how easy it is to use German plugs without an adapter (plug_fit_de):
+  yes      - every socket type takes a Europlug (C), most take Schuko (F) too
+  mostly   - universal or C-friendly sockets are the norm (e.g. Thailand)
+  hit      - some sockets take C, many don't: carry an adapter
+  adapter  - the main socket type doesn't take German plugs (e.g. G in Malaysia)
+The IEC list only says which types exist, not which dominate, so the rule
+below is corrected by data/input/plug-overrides.csv (traveller experience).
 """
 import csv
 import json
@@ -14,16 +20,27 @@ from common import fetch, entities, write_part, path
 PLUGS = "https://raw.githubusercontent.com/benjiao/world-plugs/master/world-plugs.csv"
 RC = "https://gitlab.com/restcountries/restcountries/-/raw/master/src/main/resources/countriesV3.1.json"
 ALIAS = {"XKX": "UNK"}
-GERMAN_OK = {"C", "E", "F"}
+# socket types a Europlug (C, every phone/laptop charger) goes into
+EURO_OK = {"C", "E", "F", "H", "J", "K", "L", "N"}
 
 
 def german_fit(types):
     t = set(types)
-    if t and t <= GERMAN_OK:
+    if t and t <= EURO_OK:
         return "yes"
-    if t & GERMAN_OK:
-        return "partly"
-    return "adapter"
+    if "G" in t or not t & EURO_OK:
+        return "adapter"  # where G exists it dominates (UK, Malaysia, Gulf...)
+    return "hit"
+
+
+def overrides():
+    out = {}
+    for line in open(path("data", "input", "plug-overrides.csv"), encoding="utf-8"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            cid, fit, note = (x.strip() for x in line.split("|"))
+            out[cid] = (fit, note)
+    return out
 
 
 def main():
@@ -39,6 +56,7 @@ def main():
         d["frequency"] = d["frequency"] or (int(f[0]) if f else None)
     rc = {c["cca3"]: c for c in json.load(open(fetch(RC, "restcountries-v3.1.json"), encoding="utf-8"))}
     manual = json.load(open(path("data", "input", "manual-practical.json"), encoding="utf-8"))
+    over = overrides()
     out = {}
     for e in entities():
         cid = e["id"]
@@ -50,6 +68,10 @@ def main():
         if o.get("plugs"):
             o["plugs"] = sorted(o["plugs"])
             o["plug_fit_de"] = german_fit(o["plugs"])
+            if cid in over:
+                o["plug_fit_de"], note = over[cid]
+                if note:
+                    o["plug_note"] = note
         out[cid] = o
         if not o.get("plugs") or not o.get("drive"):
             print("  incomplete:", cid, o)

@@ -60,7 +60,7 @@ window.Card = (() => {
       const rows = [];
       if (c.plugs) {
         rows.push(["Plug types", c.plugs.map(t => `<span class="badge plug">${esc(t)}</span>`).join(" ")]);
-        rows.push(["German plug", esc(PLUG.text[c.plug_fit_de])]);
+        rows.push(["German plug", esc(PLUG.text[c.plug_fit_de]) + (c.plug_note ? `<div class="estimate-note">${esc(c.plug_note)}</div>` : "")]);
       }
       if (c.voltage) {
         const low = c.voltage < 200;
@@ -104,7 +104,7 @@ window.Card = (() => {
     const badges = [
       c.visited
         ? `<span class="badge"><span class="sw" style="background:var(--red)"></span>Visited</span>`
-        : `<span class="badge">Not visited yet</span>`,
+        : `<span class="badge">Still to explore</span>`,
     ];
     if (c.risk && c.risk !== "none" && c.risk !== "home") {
       const r = RISK.info[c.risk];

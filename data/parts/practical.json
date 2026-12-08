@@ -42,7 +42,8 @@
   "ARE": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
+   "plug_note": "UK-style (G) sockets almost everywhere.",
    "plugs": [
     "C",
     "D",
@@ -53,7 +54,7 @@
   "ARG": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
    "plugs": [
     "C",
     "I"
@@ -152,7 +153,8 @@
   "BGD": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
+   "plug_note": "Mixed sockets; universal outlets common in hotels.",
    "plugs": [
     "C",
     "D",
@@ -224,7 +226,8 @@
   "BOL": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "Many sockets take both flat (A) and round (C) pins.",
    "plugs": [
     "A",
     "C"
@@ -234,7 +237,7 @@
   "BRA": {
    "drive": "right",
    "frequency": 60,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "N"
@@ -263,7 +266,8 @@
   "BTN": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
+   "plug_note": "Mixed sockets; D/M dominate.",
    "plugs": [
     "C",
     "D",
@@ -307,7 +311,7 @@
   "CHE": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "J"
@@ -317,7 +321,7 @@
   "CHL": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "L"
@@ -327,7 +331,8 @@
   "CHN": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "Standard wall outlets take a flat or round two-pin plug (C fits); Schuko and three-pin need an adapter.",
    "plugs": [
     "A",
     "C",
@@ -358,7 +363,7 @@
   "COD": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "C",
     "D",
@@ -487,7 +492,7 @@
   "DNK": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "E",
@@ -539,7 +544,7 @@
   "ERI": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "L"
@@ -569,7 +574,7 @@
   "ETH": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "E",
@@ -658,7 +663,7 @@
   "GIN": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "F",
@@ -788,7 +793,8 @@
   "IND": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
+   "plug_note": "Europlugs often fit D sockets loosely; M and universal sockets vary.",
    "plugs": [
     "C",
     "D",
@@ -818,7 +824,8 @@
   "IRQ": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
+   "plug_note": "Mixed C/D/G sockets.",
    "plugs": [
     "C",
     "D",
@@ -839,7 +846,7 @@
   "ISR": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
    "plugs": [
     "C",
     "H",
@@ -850,7 +857,7 @@
   "ITA": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "F",
@@ -871,7 +878,7 @@
   "JOR": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
    "plugs": [
     "B",
     "C",
@@ -924,7 +931,8 @@
   "KHM": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "Universal sockets are common in hotels; some UK-style (G) outlets.",
    "plugs": [
     "A",
     "C",
@@ -966,7 +974,7 @@
   "KWT": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
    "plugs": [
     "C",
     "G"
@@ -976,7 +984,8 @@
   "LAO": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "Most sockets take round two-pin (C) plugs.",
    "plugs": [
     "A",
     "B",
@@ -989,7 +998,8 @@
   "LBN": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
+   "plug_note": "C/E-style sockets common, UK-style (G) in some buildings.",
    "plugs": [
     "A",
     "B",
@@ -1002,7 +1012,7 @@
   "LBR": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
    "plugs": [
     "A",
     "B",
@@ -1015,7 +1025,7 @@
   "LBY": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "C",
     "D",
@@ -1036,7 +1046,7 @@
   "LIE": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "J"
@@ -1106,7 +1116,7 @@
   "MCO": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "D",
@@ -1128,7 +1138,7 @@
   "MDG": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "C",
     "D",
@@ -1141,7 +1151,7 @@
   "MDV": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
    "plugs": [
     "A",
     "C",
@@ -1205,7 +1215,8 @@
   "MMR": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "Universal sockets are common; older buildings may have UK-style (G) or Indian (D) outlets.",
    "plugs": [
     "C",
     "D",
@@ -1237,7 +1248,7 @@
   "MOZ": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "C",
     "F",
@@ -1257,7 +1268,7 @@
   "MUS": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
    "plugs": [
     "C",
     "G"
@@ -1276,7 +1287,8 @@
   "MYS": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
+   "plug_note": "UK-style (G) sockets almost everywhere; bring a G adapter.",
    "plugs": [
     "A",
     "C",
@@ -1298,7 +1310,7 @@
   "NER": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "A",
     "B",
@@ -1352,7 +1364,8 @@
   "NPL": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "Universal and C/D sockets are common; C plugs fit most.",
    "plugs": [
     "C",
     "D",
@@ -1381,7 +1394,7 @@
   "OMN": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
    "plugs": [
     "C",
     "G"
@@ -1391,7 +1404,8 @@
   "PAK": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
+   "plug_note": "C plugs often fit; UK-style (G) and large D/M sockets also common.",
    "plugs": [
     "C",
     "D",
@@ -1413,7 +1427,8 @@
   "PER": {
    "drive": "right",
    "frequency": 60,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "Many sockets take both flat (A) and round (C) pins.",
    "plugs": [
     "A",
     "B",
@@ -1424,7 +1439,7 @@
   "PHL": {
    "drive": "right",
    "frequency": 60,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
    "plugs": [
     "A",
     "B",
@@ -1464,7 +1479,7 @@
   "PRK": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "A",
     "C",
@@ -1494,7 +1509,7 @@
   "PSE": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "H"
@@ -1534,7 +1549,7 @@
   "RWA": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "J"
@@ -1553,7 +1568,7 @@
   "SDN": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "C",
     "D"
@@ -1563,7 +1578,7 @@
   "SEN": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "C",
     "D",
@@ -1575,7 +1590,8 @@
   "SGP": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
+   "plug_note": "UK-style (G) sockets almost everywhere.",
    "plugs": [
     "C",
     "G",
@@ -1616,7 +1632,7 @@
   "SMR": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "F",
@@ -1646,7 +1662,7 @@
   "SSD": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "C",
     "D"
@@ -1724,7 +1740,7 @@
   "SYR": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "E",
@@ -1735,7 +1751,7 @@
   "TCD": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "C",
     "D",
@@ -1756,7 +1772,8 @@
   "THA": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "Most sockets are universal and take round two-pin plugs; Schuko is a tight fit at best.",
    "plugs": [
     "A",
     "B",
@@ -1768,7 +1785,8 @@
   "TJK": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
+   "plug_note": "Soviet-era C/F sockets dominate.",
    "plugs": [
     "C",
     "F",
@@ -1779,7 +1797,7 @@
   "TKM": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "B",
     "C",
@@ -1790,7 +1808,7 @@
   "TLS": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
    "plugs": [
     "C",
     "E",
@@ -1889,7 +1907,8 @@
   "URY": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "New buildings use type I; C/F still common.",
    "plugs": [
     "C",
     "F",
@@ -1911,7 +1930,8 @@
   "UZB": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
+   "plug_note": "Soviet-era C/F sockets dominate.",
    "plugs": [
     "C",
     "I"
@@ -1921,7 +1941,7 @@
   "VAT": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "yes",
    "plugs": [
     "C",
     "F",
@@ -1932,7 +1952,7 @@
   "VCT": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
    "plugs": [
     "A",
     "C",
@@ -1956,7 +1976,8 @@
   "VNM": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "mostly",
+   "plug_note": "Most sockets take round two-pin (C) plugs.",
    "plugs": [
     "A",
     "C",
@@ -1967,7 +1988,7 @@
   "VUT": {
    "drive": "right",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
    "plugs": [
     "C",
     "G",
@@ -2008,7 +2029,7 @@
   "ZAF": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "hit",
    "plugs": [
     "C",
     "D",
@@ -2020,7 +2041,7 @@
   "ZMB": {
    "drive": "left",
    "frequency": 50,
-   "plug_fit_de": "partly",
+   "plug_fit_de": "adapter",
    "plugs": [
     "C",
     "D",

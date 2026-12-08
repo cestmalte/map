@@ -10,10 +10,10 @@ MODES.push({
   title: "Where I've been",
   legend: [
     { key: "yes", label: "Visited", color: "var(--red)" },
-    { key: "no", label: "Not yet", color: "var(--land-empty)" },
+    { key: "no", label: "Still to explore", color: "var(--land-empty)" },
   ],
   classify: c => (c.visited ? "yes" : "no"),
-  value: c => (c.visited ? "Visited" : "Not visited yet"),
+  value: c => (c.visited ? "Visited" : "Still to explore"),
   showVisitedToggle: false,
 });
 
@@ -164,23 +164,29 @@ MODES.push({
   note: "Today's rate vs. the 5-year ECB average (or since Apr 2024 for other currencies). Rates of 7 Dec 2026.",
 });
 
-/* ---- Practical: plugs & driving side (categorical, ≤3 colours) -------- */
+/* ---- Practical: plugs & driving side ---------------------------------- */
 window.PLUG = {
-  text: { yes: "Fits (sockets C/E/F)", partly: "Some sockets fit, bring an adapter", adapter: "Adapter needed" },
+  text: {
+    yes: "Fits: sockets take Europlugs, mostly Schuko too",
+    mostly: "Usually fits: universal or round-pin sockets are the norm",
+    hit: "Hit and miss: some sockets fit, bring an adapter",
+    adapter: "Adapter needed",
+  },
 };
 MODES.push({
   id: "plugs",
-  label: "Plugs: does a German plug fit?",
-  title: "German plug (type F) fits?",
+  label: "Plugs: do German plugs fit?",
+  title: "Do German plugs fit?",
   legend: [
-    { key: "yes", label: "Fits", color: "var(--cat-3)" },
-    { key: "partly", label: "Some sockets fit", color: "var(--cat-1)" },
-    { key: "adapter", label: "Adapter needed", color: "var(--cat-2)" },
+    { key: "yes", label: "Fits", color: "var(--div-pos-2)" },
+    { key: "mostly", label: "Usually fits", color: "var(--div-pos-1)" },
+    { key: "hit", label: "Hit and miss", color: "var(--div-neg-1)" },
+    { key: "adapter", label: "Adapter needed", color: "var(--div-neg-3)" },
   ],
   classify: c => c.plug_fit_de ?? null,
   value: c => (c.plugs ? `Types ${c.plugs.join(", ")} · ${c.voltage ?? "?"} V` : null),
   filterable: true,
-  note: "IEC plug list. Low-voltage (100–127 V) countries are flagged on the card.",
+  note: "Based on which sockets dominate, not just which exist (IEC list + traveller experience). Low voltage (100–127 V) is flagged on the card.",
 });
 MODES.push({
   id: "drive",
