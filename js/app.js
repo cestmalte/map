@@ -234,7 +234,7 @@
     ["Entry & safety", ["visa-de", "visa-pl", "risk"]],
     ["Money", ["fx", "budget", "tipping"]],
     ["Health", ["vaccines", "malaria"]],
-    ["Practical", ["plugs", "drive"]],
+    ["Practical", ["plugs", "drive", "moto"]],
     ["People & culture", ["langfamily", "religion", "friendly"]],
     ["Economy & population", ["gdp", "population", "inflation"]],
   ];

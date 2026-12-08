@@ -68,6 +68,8 @@ window.Card = (() => {
           (low ? `<br><span class="small">⚠ Low voltage: check your device says 100–240 V</span>` : "")]);
       }
       if (c.drive) rows.push(["Driving", `On the ${c.drive}`]);
+      if (c.moto) rows.push(["Small motorbike", esc(MOTO.text[c.moto]) + ' <span class="estimate">Estimate</span>' +
+        `<div class="estimate-note">${c.moto_note ? esc(c.moto_note) + " " : ""}Without the right licence, insurance usually won't pay.</div>`]);
       return rows;
     } },
     { title: "People & culture", rows: c => {

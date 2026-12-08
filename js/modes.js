@@ -201,6 +201,31 @@ MODES.push({
   filterable: true,
 });
 
+window.MOTO = {
+  label: { free: "Up to 125cc", moped: "Mopeds only", lax: "Licence needed, rarely checked", strict: "Licence needed, checked" },
+  text: {
+    free: "Yes, scooters up to 125cc without a motorbike licence",
+    moped: "Only mopeds (50cc / 45 km/h): your car licence includes AM",
+    lax: "Motorbike licence needed (A/A1 on the IDP), though rentals rarely ask",
+    strict: "Motorbike licence needed, and rentals or police check",
+  },
+};
+MODES.push({
+  id: "moto",
+  label: "Motorbike on a car licence?",
+  title: "Small motorbike with a car licence?",
+  legend: [
+    { key: "free", label: MOTO.label.free, color: "var(--div-pos-2)" },
+    { key: "moped", label: MOTO.label.moped, color: "var(--div-pos-1)" },
+    { key: "lax", label: MOTO.label.lax, color: "var(--div-neg-1)" },
+    { key: "strict", label: MOTO.label.strict, color: "var(--div-neg-3)" },
+  ],
+  classify: c => c.moto ?? null,
+  value: c => (c.moto ? MOTO.label[c.moto] : null),
+  filterable: true,
+  note: "Estimate for a German class B licence without B196. Riding without the right licence usually voids travel and rental insurance.",
+});
+
 /* ---- Researched estimates --------------------------------------------- */
 window.TIP = {
   band: { none: "0", round: "1", "5-10": "2", "10": "3", "10-15": "3", "15-20": "4" },

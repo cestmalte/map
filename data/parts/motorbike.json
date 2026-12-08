@@ -1,0 +1,622 @@
+{
+ "countries": {
+  "AFG": {
+   "moto": "lax"
+  },
+  "AGO": {
+   "moto": "lax"
+  },
+  "ALB": {
+   "moto": "moped"
+  },
+  "AND": {
+   "moto": "moped"
+  },
+  "ARE": {
+   "moto": "strict"
+  },
+  "ARG": {
+   "moto": "lax"
+  },
+  "ARM": {
+   "moto": "lax"
+  },
+  "ATG": {
+   "moto": "lax"
+  },
+  "AUS": {
+   "moto": "moped"
+  },
+  "AUT": {
+   "moto": "moped"
+  },
+  "AZE": {
+   "moto": "lax"
+  },
+  "BDI": {
+   "moto": "lax"
+  },
+  "BEL": {
+   "moto": "moped"
+  },
+  "BEN": {
+   "moto": "lax"
+  },
+  "BFA": {
+   "moto": "lax"
+  },
+  "BGD": {
+   "moto": "lax"
+  },
+  "BGR": {
+   "moto": "moped"
+  },
+  "BHR": {
+   "moto": "strict"
+  },
+  "BHS": {
+   "moto": "lax"
+  },
+  "BIH": {
+   "moto": "moped"
+  },
+  "BLR": {
+   "moto": "moped"
+  },
+  "BLZ": {
+   "moto": "lax"
+  },
+  "BOL": {
+   "moto": "lax"
+  },
+  "BRA": {
+   "moto": "strict",
+   "moto_note": "Police check that your licence covers motorbikes (category A)."
+  },
+  "BRB": {
+   "moto": "lax"
+  },
+  "BRN": {
+   "moto": "strict"
+  },
+  "BTN": {
+   "moto": "strict",
+   "moto_note": "Self-driving is rarely allowed for tourists."
+  },
+  "BWA": {
+   "moto": "lax"
+  },
+  "CAF": {
+   "moto": "lax"
+  },
+  "CAN": {
+   "moto": "moped"
+  },
+  "CHE": {
+   "moto": "moped"
+  },
+  "CHL": {
+   "moto": "strict"
+  },
+  "CHN": {
+   "moto": "strict",
+   "moto_note": "China doesn't recognise foreign licences at all; only e-bikes are an option."
+  },
+  "CIV": {
+   "moto": "lax"
+  },
+  "CMR": {
+   "moto": "lax"
+  },
+  "COD": {
+   "moto": "lax"
+  },
+  "COG": {
+   "moto": "lax"
+  },
+  "COL": {
+   "moto": "strict",
+   "moto_note": "Police checkpoints in cities ask for licence and SOAT insurance."
+  },
+  "COM": {
+   "moto": "lax"
+  },
+  "CPV": {
+   "moto": "lax"
+  },
+  "CRI": {
+   "moto": "strict",
+   "moto_note": "Police checks are common; a foreign licence must include motorbikes."
+  },
+  "CUB": {
+   "moto": "lax"
+  },
+  "CYN": {
+   "moto": "moped"
+  },
+  "CYP": {
+   "moto": "moped"
+  },
+  "CZE": {
+   "moto": "moped"
+  },
+  "DEU": {
+   "moto": "moped"
+  },
+  "DJI": {
+   "moto": "lax"
+  },
+  "DMA": {
+   "moto": "lax"
+  },
+  "DNK": {
+   "moto": "moped"
+  },
+  "DOM": {
+   "moto": "lax"
+  },
+  "DZA": {
+   "moto": "lax"
+  },
+  "ECU": {
+   "moto": "lax"
+  },
+  "EGY": {
+   "moto": "lax"
+  },
+  "ERI": {
+   "moto": "lax"
+  },
+  "ESP": {
+   "moto": "free",
+   "moto_note": "Spain allows 125cc on a class B licence held for at least 3 years."
+  },
+  "EST": {
+   "moto": "moped"
+  },
+  "ETH": {
+   "moto": "lax"
+  },
+  "FIN": {
+   "moto": "moped"
+  },
+  "FJI": {
+   "moto": "lax"
+  },
+  "FRA": {
+   "moto": "moped"
+  },
+  "FSM": {
+   "moto": "lax"
+  },
+  "GAB": {
+   "moto": "lax"
+  },
+  "GBR": {
+   "moto": "moped"
+  },
+  "GEO": {
+   "moto": "lax"
+  },
+  "GHA": {
+   "moto": "lax"
+  },
+  "GIN": {
+   "moto": "lax"
+  },
+  "GMB": {
+   "moto": "lax"
+  },
+  "GNB": {
+   "moto": "lax"
+  },
+  "GNQ": {
+   "moto": "lax"
+  },
+  "GRC": {
+   "moto": "moped",
+   "moto_note": "Rentals and police check: a car licence only covers 50cc."
+  },
+  "GRD": {
+   "moto": "lax"
+  },
+  "GTM": {
+   "moto": "lax"
+  },
+  "GUY": {
+   "moto": "lax"
+  },
+  "HND": {
+   "moto": "lax"
+  },
+  "HRV": {
+   "moto": "moped"
+  },
+  "HTI": {
+   "moto": "lax"
+  },
+  "HUN": {
+   "moto": "moped"
+  },
+  "IDN": {
+   "moto": "lax",
+   "moto_note": "Bali police run regular checks on tourists; IDP with A category needed."
+  },
+  "IND": {
+   "moto": "lax"
+  },
+  "IRL": {
+   "moto": "moped"
+  },
+  "IRN": {
+   "moto": "lax"
+  },
+  "IRQ": {
+   "moto": "lax"
+  },
+  "ISL": {
+   "moto": "moped"
+  },
+  "ISR": {
+   "moto": "strict"
+  },
+  "ITA": {
+   "moto": "free",
+   "moto_note": "Italy lets class B holders ride scooters up to 125cc; rentals accept a German licence."
+  },
+  "JAM": {
+   "moto": "lax"
+  },
+  "JOR": {
+   "moto": "lax"
+  },
+  "JPN": {
+   "moto": "moped",
+   "moto_note": "A German licence with JAF translation covers 50cc scooters only."
+  },
+  "KAZ": {
+   "moto": "lax"
+  },
+  "KEN": {
+   "moto": "lax"
+  },
+  "KGZ": {
+   "moto": "lax"
+  },
+  "KHM": {
+   "moto": "free",
+   "moto_note": "No licence needed for bikes under 125cc since 2017 (bring your passport)."
+  },
+  "KIR": {
+   "moto": "lax"
+  },
+  "KNA": {
+   "moto": "lax"
+  },
+  "KOR": {
+   "moto": "strict"
+  },
+  "KWT": {
+   "moto": "strict"
+  },
+  "LAO": {
+   "moto": "lax"
+  },
+  "LBN": {
+   "moto": "lax"
+  },
+  "LBR": {
+   "moto": "lax"
+  },
+  "LBY": {
+   "moto": "lax"
+  },
+  "LCA": {
+   "moto": "lax"
+  },
+  "LIE": {
+   "moto": "moped"
+  },
+  "LKA": {
+   "moto": "lax",
+   "moto_note": "Officially needs a Sri Lankan temporary permit; police stop tourists on bikes now and then."
+  },
+  "LSO": {
+   "moto": "lax"
+  },
+  "LTU": {
+   "moto": "moped"
+  },
+  "LUX": {
+   "moto": "moped"
+  },
+  "LVA": {
+   "moto": "moped"
+  },
+  "MAR": {
+   "moto": "lax"
+  },
+  "MCO": {
+   "moto": "moped"
+  },
+  "MDA": {
+   "moto": "moped"
+  },
+  "MDG": {
+   "moto": "lax"
+  },
+  "MDV": {
+   "moto": "lax"
+  },
+  "MEX": {
+   "moto": "lax",
+   "moto_note": "Rentals in beach towns rarely ask; police may use it to ask for a \"fine\"."
+  },
+  "MHL": {
+   "moto": "lax"
+  },
+  "MKD": {
+   "moto": "moped"
+  },
+  "MLI": {
+   "moto": "lax"
+  },
+  "MLT": {
+   "moto": "moped"
+  },
+  "MMR": {
+   "moto": "lax"
+  },
+  "MNE": {
+   "moto": "moped"
+  },
+  "MNG": {
+   "moto": "lax"
+  },
+  "MOZ": {
+   "moto": "lax"
+  },
+  "MRT": {
+   "moto": "lax"
+  },
+  "MUS": {
+   "moto": "strict"
+  },
+  "MWI": {
+   "moto": "lax"
+  },
+  "MYS": {
+   "moto": "lax",
+   "moto_note": "Island rentals (Langkawi, Penang) rarely ask; police checks are possible."
+  },
+  "NAM": {
+   "moto": "lax"
+  },
+  "NER": {
+   "moto": "lax"
+  },
+  "NGA": {
+   "moto": "lax"
+  },
+  "NIC": {
+   "moto": "lax"
+  },
+  "NLD": {
+   "moto": "moped"
+  },
+  "NOR": {
+   "moto": "moped"
+  },
+  "NPL": {
+   "moto": "lax"
+  },
+  "NRU": {
+   "moto": "lax"
+  },
+  "NZL": {
+   "moto": "moped"
+  },
+  "OMN": {
+   "moto": "strict"
+  },
+  "PAK": {
+   "moto": "lax"
+  },
+  "PAN": {
+   "moto": "lax"
+  },
+  "PER": {
+   "moto": "lax"
+  },
+  "PHL": {
+   "moto": "lax"
+  },
+  "PLW": {
+   "moto": "lax"
+  },
+  "PNG": {
+   "moto": "lax"
+  },
+  "POL": {
+   "moto": "moped"
+  },
+  "PRK": {
+   "moto": "lax"
+  },
+  "PRT": {
+   "moto": "free",
+   "moto_note": "Portugal allows 125cc on a class B licence from age 25."
+  },
+  "PRY": {
+   "moto": "lax"
+  },
+  "PSE": {
+   "moto": "lax"
+  },
+  "QAT": {
+   "moto": "strict"
+  },
+  "ROU": {
+   "moto": "moped"
+  },
+  "RUS": {
+   "moto": "moped"
+  },
+  "RWA": {
+   "moto": "lax"
+  },
+  "SAU": {
+   "moto": "strict"
+  },
+  "SDN": {
+   "moto": "lax"
+  },
+  "SEN": {
+   "moto": "lax"
+  },
+  "SGP": {
+   "moto": "strict"
+  },
+  "SLB": {
+   "moto": "lax"
+  },
+  "SLE": {
+   "moto": "lax"
+  },
+  "SLV": {
+   "moto": "lax"
+  },
+  "SMR": {
+   "moto": "moped"
+  },
+  "SOM": {
+   "moto": "lax"
+  },
+  "SRB": {
+   "moto": "moped"
+  },
+  "SSD": {
+   "moto": "lax"
+  },
+  "STP": {
+   "moto": "lax"
+  },
+  "SUR": {
+   "moto": "lax"
+  },
+  "SVK": {
+   "moto": "moped"
+  },
+  "SVN": {
+   "moto": "moped"
+  },
+  "SWE": {
+   "moto": "moped"
+  },
+  "SWZ": {
+   "moto": "lax"
+  },
+  "SYC": {
+   "moto": "strict"
+  },
+  "SYR": {
+   "moto": "lax"
+  },
+  "TCD": {
+   "moto": "lax"
+  },
+  "TGO": {
+   "moto": "lax"
+  },
+  "THA": {
+   "moto": "lax",
+   "moto_note": "Police checkpoints in Phuket, Samui and Chiang Mai fine riders without a motorbike licence (around THB 500, about €13)."
+  },
+  "TJK": {
+   "moto": "lax"
+  },
+  "TKM": {
+   "moto": "lax"
+  },
+  "TLS": {
+   "moto": "lax"
+  },
+  "TON": {
+   "moto": "lax"
+  },
+  "TTO": {
+   "moto": "lax"
+  },
+  "TUN": {
+   "moto": "lax"
+  },
+  "TUR": {
+   "moto": "moped"
+  },
+  "TUV": {
+   "moto": "lax"
+  },
+  "TWN": {
+   "moto": "strict",
+   "moto_note": "Rentals ask for a licence that covers motorbikes; Germany's agreement with Taiwan needs a translation."
+  },
+  "TZA": {
+   "moto": "lax"
+  },
+  "UGA": {
+   "moto": "lax"
+  },
+  "UKR": {
+   "moto": "moped"
+  },
+  "URY": {
+   "moto": "lax"
+  },
+  "USA": {
+   "moto": "moped"
+  },
+  "UZB": {
+   "moto": "lax"
+  },
+  "VAT": {
+   "moto": "moped"
+  },
+  "VCT": {
+   "moto": "lax"
+  },
+  "VEN": {
+   "moto": "lax"
+  },
+  "VNM": {
+   "moto": "lax",
+   "moto_note": "Licence (A1 on a 1968 IDP) is required; fines went up sharply in 2025, checks still rare for tourists."
+  },
+  "VUT": {
+   "moto": "lax"
+  },
+  "WSM": {
+   "moto": "lax"
+  },
+  "XKX": {
+   "moto": "moped"
+  },
+  "YEM": {
+   "moto": "lax"
+  },
+  "ZAF": {
+   "moto": "strict",
+   "moto_note": "Roadblocks check licences."
+  },
+  "ZMB": {
+   "moto": "lax"
+  },
+  "ZWE": {
+   "moto": "lax"
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-08",
+  "source": "Researched estimate (national licence rules, traveller reports)",
+  "topic": "motorbike"
+ }
+}

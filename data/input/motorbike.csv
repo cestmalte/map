@@ -1,0 +1,49 @@
+# Can Malte ride a small motorbike/scooter with only his German car licence (class B, no B196, no A1)?
+#   free    - up to 125cc without a motorbike licence
+#   moped   - only mopeds (<=50cc / 45 km/h): category AM comes with class B
+#   lax     - motorbike licence (A/A1, on the IDP) required, but rentals rarely ask and checks are rare
+#   strict  - motorbike licence required, and rentals or police do check
+# Defaults by region are in scripts/build_motorbike.py; these rows override them.
+# Researched estimate (Dec 2026). Sources: ADAC / 1000PS on national B->125cc rules;
+# Cambodian Road Traffic Law amendment (Art. 8, promulgated 26 Jan 2017); traveller reports.
+# id|key|note
+KHM|free|No licence needed for bikes under 125cc since 2017 (bring your passport).
+ITA|free|Italy lets class B holders ride scooters up to 125cc; rentals accept a German licence.
+ESP|free|Spain allows 125cc on a class B licence held for at least 3 years.
+PRT|free|Portugal allows 125cc on a class B licence from age 25.
+JPN|moped|A German licence with JAF translation covers 50cc scooters only.
+GRC|moped|Rentals and police check: a car licence only covers 50cc.
+TUR|moped|
+MEX|lax|Rentals in beach towns rarely ask; police may use it to ask for a "fine".
+THA|lax|Police checkpoints in Phuket, Samui and Chiang Mai fine riders without a motorbike licence (around THB 500, about €13).
+VNM|lax|Licence (A1 on a 1968 IDP) is required; fines went up sharply in 2025, checks still rare for tourists.
+IDN|lax|Bali police run regular checks on tourists; IDP with A category needed.
+LAO|lax|
+PHL|lax|
+MYS|lax|Island rentals (Langkawi, Penang) rarely ask; police checks are possible.
+IND|lax|
+LKA|lax|Officially needs a Sri Lankan temporary permit; police stop tourists on bikes now and then.
+NPL|lax|
+PER|lax|
+BOL|lax|
+COL|strict|Police checkpoints in cities ask for licence and SOAT insurance.
+BRA|strict|Police check that your licence covers motorbikes (category A).
+CHL|strict|
+CRI|strict|Police checks are common; a foreign licence must include motorbikes.
+ARG|lax|
+SGP|strict|
+BRN|strict|
+ARE|strict|
+SAU|strict|
+QAT|strict|
+KWT|strict|
+BHR|strict|
+OMN|strict|
+ISR|strict|
+CHN|strict|China doesn't recognise foreign licences at all; only e-bikes are an option.
+TWN|strict|Rentals ask for a licence that covers motorbikes; Germany's agreement with Taiwan needs a translation.
+KOR|strict|
+ZAF|strict|Roadblocks check licences.
+BTN|strict|Self-driving is rarely allowed for tourists.
+SYC|strict|
+MUS|strict|

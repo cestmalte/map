@@ -27,3 +27,9 @@ with a header saying where they came from, so they can be refreshed by hand.
 To update the countries you've visited, edit `data/input/my-countries.txt` and run `python3 scripts/build_visited.py`.
 
 Map shapes: Natural Earth (public domain).
+
+### Motorbike on a car licence (`build_motorbike.py`)
+Researched estimate in `data/input/motorbike.csv` (overrides with notes); other countries get a regional default (Europe, North America, Australia/NZ: mopeds only; elsewhere: licence needed, rarely checked). Rerun after editing the CSV, then `merge.py`.
+
+### Plug rating
+`build_practical.py` rates German plugs as yes / mostly / hit / adapter from the socket types, corrected by `data/input/plug-overrides.csv` (which sockets actually dominate).
