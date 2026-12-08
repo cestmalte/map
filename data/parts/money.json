@@ -1,0 +1,1763 @@
+{
+ "countries": {
+  "AFG": {
+   "fx": {
+    "avg": 76.217,
+    "basis": "average since Apr 2024",
+    "change": -0.0841,
+    "code": "AFN",
+    "rate": 69.809
+   }
+  },
+  "AGO": {
+   "fx": {
+    "avg": 1020.2,
+    "basis": "average since Apr 2024",
+    "change": -0.0235,
+    "code": "AOA",
+    "inflation": 20.16,
+    "rate": 996.23,
+    "status": "high-inflation"
+   }
+  },
+  "ALB": {
+   "fx": {
+    "avg": 97.06,
+    "basis": "average since Apr 2024",
+    "change": -0.0769,
+    "code": "ALL",
+    "rate": 89.598
+   }
+  },
+  "AND": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "ARE": {
+   "fx": {
+    "avg": 4.1198,
+    "basis": "average since Apr 2024",
+    "change": -0.0345,
+    "code": "AED",
+    "rate": 3.9777
+   }
+  },
+  "ARG": {
+   "fx": {
+    "avg": 1393.9,
+    "basis": "average since Apr 2024",
+    "change": 0.26,
+    "code": "ARS",
+    "inflation": 219.88,
+    "rate": 1756.3,
+    "status": "high-inflation"
+   }
+  },
+  "ARM": {
+   "fx": {
+    "avg": 427.26,
+    "basis": "average since Apr 2024",
+    "change": -0.0871,
+    "code": "AMD",
+    "rate": 390.06
+   }
+  },
+  "ATG": {
+   "fx": {
+    "avg": 3.0335,
+    "basis": "average since Apr 2024",
+    "change": -0.0336,
+    "code": "XCD",
+    "rate": 2.9317
+   }
+  },
+  "AUS": {
+   "fx": {
+    "avg": 1.6349,
+    "basis": "5-year average",
+    "change": 0.0054,
+    "code": "AUD",
+    "rate": 1.6438
+   }
+  },
+  "AUT": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "AZE": {
+   "fx": {
+    "avg": 1.9073,
+    "basis": "average since Apr 2024",
+    "change": -0.0346,
+    "code": "AZN",
+    "rate": 1.8413
+   }
+  },
+  "BDI": {
+   "fx": {
+    "avg": 3304.2,
+    "basis": "average since Apr 2024",
+    "change": -0.0124,
+    "code": "BIF",
+    "inflation": 34.13,
+    "rate": 3263.2,
+    "status": "high-inflation"
+   }
+  },
+  "BEL": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "BEN": {
+   "fx": {
+    "avg": 656.01,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XOF",
+    "rate": 655.96
+   }
+  },
+  "BFA": {
+   "fx": {
+    "avg": 656.01,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XOF",
+    "rate": 655.96
+   }
+  },
+  "BGD": {
+   "fx": {
+    "avg": 135.67,
+    "basis": "average since Apr 2024",
+    "change": -0.0059,
+    "code": "BDT",
+    "rate": 134.87
+   }
+  },
+  "BGR": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "BHR": {
+   "fx": {
+    "avg": 0.42188,
+    "basis": "average since Apr 2024",
+    "change": -0.0347,
+    "code": "BHD",
+    "rate": 0.40724
+   }
+  },
+  "BHS": {
+   "fx": {
+    "avg": 1.1218,
+    "basis": "average since Apr 2024",
+    "change": -0.0345,
+    "code": "BSD",
+    "rate": 1.0831
+   }
+  },
+  "BIH": {
+   "fx": {
+    "avg": 1.9559,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "BAM",
+    "rate": 1.9558
+   }
+  },
+  "BLR": {
+   "fx": {
+    "avg": 3.5308,
+    "basis": "average since Apr 2024",
+    "change": -0.068,
+    "code": "BYN",
+    "rate": 3.2906
+   }
+  },
+  "BLZ": {
+   "fx": {
+    "avg": 2.2597,
+    "basis": "average since Apr 2024",
+    "change": -0.036,
+    "code": "BZD",
+    "rate": 2.1784
+   }
+  },
+  "BOL": {
+   "fx": {
+    "avg": 8.6249,
+    "basis": "average since Apr 2024",
+    "change": 0.5095,
+    "code": "BOB",
+    "inflation": 19.52,
+    "rate": 13.019,
+    "status": "high-inflation"
+   }
+  },
+  "BRA": {
+   "fx": {
+    "avg": 5.7998,
+    "basis": "5-year average",
+    "change": 0.0657,
+    "code": "BRL",
+    "rate": 6.181
+   }
+  },
+  "BRB": {
+   "fx": {
+    "avg": 2.2447,
+    "basis": "average since Apr 2024",
+    "change": -0.035,
+    "code": "BBD",
+    "rate": 2.1662
+   }
+  },
+  "BRN": {
+   "fx": {
+    "avg": 1.4647,
+    "basis": "average since Apr 2024",
+    "change": -0.0425,
+    "code": "BND",
+    "rate": 1.4025
+   }
+  },
+  "BTN": {
+   "fx": {
+    "avg": 99.439,
+    "basis": "average since Apr 2024",
+    "change": 0.0116,
+    "code": "BTN",
+    "rate": 100.59
+   }
+  },
+  "BWA": {
+   "fx": {
+    "avg": 15.313,
+    "basis": "average since Apr 2024",
+    "change": 0.0089,
+    "code": "BWP",
+    "rate": 15.449
+   }
+  },
+  "CAF": {
+   "fx": {
+    "avg": 656.0,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XAF",
+    "rate": 655.96
+   }
+  },
+  "CAN": {
+   "fx": {
+    "avg": 1.4958,
+    "basis": "5-year average",
+    "change": 0.03,
+    "code": "CAD",
+    "rate": 1.5406
+   }
+  },
+  "CHE": {
+   "fx": {
+    "avg": 0.95995,
+    "basis": "5-year average",
+    "change": -0.0376,
+    "code": "CHF",
+    "rate": 0.92388
+   }
+  },
+  "CHL": {
+   "fx": {
+    "avg": 1057.3,
+    "basis": "average since Apr 2024",
+    "change": 0.0587,
+    "code": "CLP",
+    "rate": 1119.4
+   }
+  },
+  "CHN": {
+   "fx": {
+    "avg": 7.6813,
+    "basis": "5-year average",
+    "change": -0.06,
+    "code": "CNY",
+    "rate": 7.2205
+   }
+  },
+  "CIV": {
+   "fx": {
+    "avg": 656.01,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XOF",
+    "rate": 655.96
+   }
+  },
+  "CMR": {
+   "fx": {
+    "avg": 656.0,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XAF",
+    "rate": 655.96
+   }
+  },
+  "COD": {
+   "fx": {
+    "avg": 2912.7,
+    "basis": "average since Apr 2024",
+    "change": -0.1384,
+    "code": "CDF",
+    "rate": 2509.5
+   }
+  },
+  "COG": {
+   "fx": {
+    "avg": 656.0,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XAF",
+    "rate": 655.96
+   }
+  },
+  "COL": {
+   "fx": {
+    "avg": 4353.7,
+    "basis": "average since Apr 2024",
+    "change": -0.1303,
+    "code": "COP",
+    "rate": 3786.5
+   }
+  },
+  "COM": {
+   "fx": {
+    "avg": 492.01,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "KMF",
+    "rate": 491.97
+   }
+  },
+  "CPV": {
+   "fx": {
+    "avg": 110.29,
+    "basis": "average since Apr 2024",
+    "change": -0.0002,
+    "code": "CVE",
+    "rate": 110.27
+   }
+  },
+  "CRI": {
+   "fx": {
+    "avg": 551.56,
+    "basis": "average since Apr 2024",
+    "change": -0.1305,
+    "code": "CRC",
+    "rate": 479.56
+   }
+  },
+  "CUB": {
+   "fx": {
+    "avg": 27.425,
+    "basis": "average since Apr 2024",
+    "change": -0.0537,
+    "code": "CUP",
+    "rate": 25.953
+   }
+  },
+  "CYN": {
+   "fx": {
+    "avg": 34.817,
+    "basis": "5-year average",
+    "change": 0.5873,
+    "code": "TRY",
+    "rate": 55.264
+   }
+  },
+  "CYP": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "CZE": {
+   "fx": {
+    "avg": 24.552,
+    "basis": "5-year average",
+    "change": -0.0064,
+    "code": "CZK",
+    "rate": 24.395
+   }
+  },
+  "DEU": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "DJI": {
+   "fx": {
+    "avg": 199.75,
+    "basis": "average since Apr 2024",
+    "change": -0.035,
+    "code": "DJF",
+    "rate": 192.75
+   }
+  },
+  "DMA": {
+   "fx": {
+    "avg": 3.0335,
+    "basis": "average since Apr 2024",
+    "change": -0.0336,
+    "code": "XCD",
+    "rate": 2.9317
+   }
+  },
+  "DNK": {
+   "fx": {
+    "avg": 7.4566,
+    "basis": "5-year average",
+    "change": 0.0023,
+    "code": "DKK",
+    "rate": 7.4741
+   }
+  },
+  "DOM": {
+   "fx": {
+    "avg": 67.823,
+    "basis": "average since Apr 2024",
+    "change": -0.019,
+    "code": "DOP",
+    "rate": 66.531
+   }
+  },
+  "DZA": {
+   "fx": {
+    "avg": 149.07,
+    "basis": "average since Apr 2024",
+    "change": 0.0083,
+    "code": "DZD",
+    "rate": 150.31
+   }
+  },
+  "ECU": {
+   "fx": {
+    "avg": 1.0993,
+    "basis": "5-year average",
+    "change": -0.0147,
+    "code": "USD",
+    "rate": 1.0831
+   }
+  },
+  "EGY": {
+   "fx": {
+    "avg": 55.83,
+    "basis": "average since Apr 2024",
+    "change": 0.046,
+    "code": "EGP",
+    "rate": 58.399
+   }
+  },
+  "ERI": {
+   "fx": {
+    "avg": 16.827,
+    "basis": "average since Apr 2024",
+    "change": -0.0345,
+    "code": "ERN",
+    "rate": 16.246
+   }
+  },
+  "ESP": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "EST": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "ETH": {
+   "fx": {
+    "avg": 148.59,
+    "basis": "average since Apr 2024",
+    "change": 0.1962,
+    "code": "ETB",
+    "rate": 177.74
+   }
+  },
+  "FIN": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "FJI": {
+   "fx": {
+    "avg": 2.5324,
+    "basis": "average since Apr 2024",
+    "change": -0.0126,
+    "code": "FJD",
+    "rate": 2.5006
+   }
+  },
+  "FRA": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "FSM": {
+   "fx": {
+    "avg": 1.0993,
+    "basis": "5-year average",
+    "change": -0.0147,
+    "code": "USD",
+    "rate": 1.0831
+   }
+  },
+  "GAB": {
+   "fx": {
+    "avg": 656.0,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XAF",
+    "rate": 655.96
+   }
+  },
+  "GBR": {
+   "fx": {
+    "avg": 0.85669,
+    "basis": "5-year average",
+    "change": -0.0271,
+    "code": "GBP",
+    "rate": 0.83347
+   }
+  },
+  "GEO": {
+   "fx": {
+    "avg": 3.0352,
+    "basis": "average since Apr 2024",
+    "change": -0.0764,
+    "code": "GEL",
+    "rate": 2.8033
+   }
+  },
+  "GHA": {
+   "fx": {
+    "avg": 14.316,
+    "basis": "average since Apr 2024",
+    "change": -0.1049,
+    "code": "GHS",
+    "rate": 12.814
+   }
+  },
+  "GIN": {
+   "fx": {
+    "avg": 9758.7,
+    "basis": "average since Apr 2024",
+    "change": -0.0154,
+    "code": "GNF",
+    "rate": 9608.2
+   }
+  },
+  "GMB": {
+   "fx": {
+    "avg": 80.88,
+    "basis": "average since Apr 2024",
+    "change": -0.006,
+    "code": "GMD",
+    "rate": 80.392
+   }
+  },
+  "GNB": {
+   "fx": {
+    "avg": 656.01,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XOF",
+    "rate": 655.96
+   }
+  },
+  "GNQ": {
+   "fx": {
+    "avg": 656.0,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XAF",
+    "rate": 655.96
+   }
+  },
+  "GRC": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "GRD": {
+   "fx": {
+    "avg": 3.0335,
+    "basis": "average since Apr 2024",
+    "change": -0.0336,
+    "code": "XCD",
+    "rate": 2.9317
+   }
+  },
+  "GTM": {
+   "fx": {
+    "avg": 8.6246,
+    "basis": "average since Apr 2024",
+    "change": -0.0392,
+    "code": "GTQ",
+    "rate": 8.2861
+   }
+  },
+  "GUY": {
+   "fx": {
+    "avg": 234.6,
+    "basis": "average since Apr 2024",
+    "change": -0.0355,
+    "code": "GYD",
+    "rate": 226.26
+   }
+  },
+  "HND": {
+   "fx": {
+    "avg": 29.113,
+    "basis": "average since Apr 2024",
+    "change": -0.0008,
+    "code": "HNL",
+    "rate": 29.09
+   }
+  },
+  "HRV": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "HTI": {
+   "fx": {
+    "avg": 147.56,
+    "basis": "average since Apr 2024",
+    "change": -0.0387,
+    "code": "HTG",
+    "inflation": 28.64,
+    "rate": 141.85,
+    "status": "high-inflation"
+   }
+  },
+  "HUN": {
+   "fx": {
+    "avg": 386.83,
+    "basis": "5-year average",
+    "change": -0.0469,
+    "code": "HUF",
+    "rate": 368.67
+   }
+  },
+  "IDN": {
+   "fx": {
+    "avg": 17559.0,
+    "basis": "5-year average",
+    "change": 0.1357,
+    "code": "IDR",
+    "rate": 19942.0
+   }
+  },
+  "IND": {
+   "fx": {
+    "avg": 93.503,
+    "basis": "5-year average",
+    "change": 0.0758,
+    "code": "INR",
+    "rate": 100.59
+   }
+  },
+  "IRL": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "IRN": {
+   "fx": {
+    "avg": 589150.0,
+    "basis": "average since Apr 2024",
+    "change": 2.6469,
+    "code": "IRR",
+    "inflation": 42.17,
+    "rate": 2148600.0,
+    "status": "high-inflation"
+   }
+  },
+  "IRQ": {
+   "fx": {
+    "avg": 1483.0,
+    "basis": "average since Apr 2024",
+    "change": 0.1057,
+    "code": "IQD",
+    "rate": 1639.8
+   }
+  },
+  "ISL": {
+   "fx": {
+    "avg": 145.55,
+    "basis": "5-year average",
+    "change": -0.0587,
+    "code": "ISK",
+    "rate": 137.01
+   }
+  },
+  "ISR": {
+   "fx": {
+    "avg": 3.7872,
+    "basis": "5-year average",
+    "change": -0.065,
+    "code": "ILS",
+    "rate": 3.541
+   }
+  },
+  "ITA": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "JAM": {
+   "fx": {
+    "avg": 177.02,
+    "basis": "average since Apr 2024",
+    "change": -0.0335,
+    "code": "JMD",
+    "rate": 171.09
+   }
+  },
+  "JOR": {
+   "fx": {
+    "avg": 0.79536,
+    "basis": "average since Apr 2024",
+    "change": -0.0345,
+    "code": "JOD",
+    "rate": 0.76791
+   }
+  },
+  "JPN": {
+   "fx": {
+    "avg": 160.2,
+    "basis": "5-year average",
+    "change": 0.0864,
+    "code": "JPY",
+    "rate": 174.04
+   }
+  },
+  "KAZ": {
+   "fx": {
+    "avg": 551.24,
+    "basis": "average since Apr 2024",
+    "change": -0.0994,
+    "code": "KZT",
+    "rate": 496.43
+   }
+  },
+  "KEN": {
+   "fx": {
+    "avg": 145.32,
+    "basis": "average since Apr 2024",
+    "change": -0.0303,
+    "code": "KES",
+    "rate": 140.91
+   }
+  },
+  "KGZ": {
+   "fx": {
+    "avg": 97.749,
+    "basis": "average since Apr 2024",
+    "change": -0.0309,
+    "code": "KGS",
+    "rate": 94.727
+   }
+  },
+  "KHM": {
+   "fx": {
+    "avg": 4526.3,
+    "basis": "average since Apr 2024",
+    "change": -0.0262,
+    "code": "KHR",
+    "rate": 4407.5
+   }
+  },
+  "KIR": {
+   "fx": {
+    "avg": 1.6349,
+    "basis": "5-year average",
+    "change": 0.0054,
+    "code": "AUD",
+    "rate": 1.6438
+   }
+  },
+  "KNA": {
+   "fx": {
+    "avg": 3.0335,
+    "basis": "average since Apr 2024",
+    "change": -0.0336,
+    "code": "XCD",
+    "rate": 2.9317
+   }
+  },
+  "KOR": {
+   "fx": {
+    "avg": 1496.1,
+    "basis": "5-year average",
+    "change": -0.0487,
+    "code": "KRW",
+    "rate": 1423.2
+   }
+  },
+  "KWT": {
+   "fx": {
+    "avg": 0.34499,
+    "basis": "average since Apr 2024",
+    "change": -0.0132,
+    "code": "KWD",
+    "rate": 0.34043
+   }
+  },
+  "LAO": {
+   "fx": {
+    "avg": 24522.0,
+    "basis": "average since Apr 2024",
+    "change": -0.0034,
+    "code": "LAK",
+    "rate": 24438.0
+   }
+  },
+  "LBN": {
+   "fx": {
+    "avg": 100870.0,
+    "basis": "average since Apr 2024",
+    "change": -0.049,
+    "code": "LBP",
+    "rate": 95928.0
+   }
+  },
+  "LBR": {
+   "fx": {
+    "avg": 210.62,
+    "basis": "average since Apr 2024",
+    "change": -0.1608,
+    "code": "LRD",
+    "rate": 176.76
+   }
+  },
+  "LBY": {
+   "fx": {
+    "avg": 6.2081,
+    "basis": "average since Apr 2024",
+    "change": 0.128,
+    "code": "LYD",
+    "rate": 7.003
+   }
+  },
+  "LCA": {
+   "fx": {
+    "avg": 3.0335,
+    "basis": "average since Apr 2024",
+    "change": -0.0336,
+    "code": "XCD",
+    "rate": 2.9317
+   }
+  },
+  "LIE": {
+   "fx": {
+    "avg": 0.95995,
+    "basis": "5-year average",
+    "change": -0.0376,
+    "code": "CHF",
+    "rate": 0.92388
+   }
+  },
+  "LKA": {
+   "fx": {
+    "avg": 346.01,
+    "basis": "average since Apr 2024",
+    "change": 0.0413,
+    "code": "LKR",
+    "rate": 360.31
+   }
+  },
+  "LSO": {
+   "fx": {
+    "avg": 19.616,
+    "basis": "average since Apr 2024",
+    "change": -0.0391,
+    "code": "LSL",
+    "rate": 18.849
+   }
+  },
+  "LTU": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "LUX": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "LVA": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "MAR": {
+   "fx": {
+    "avg": 10.7,
+    "basis": "average since Apr 2024",
+    "change": 0.0273,
+    "code": "MAD",
+    "rate": 10.992
+   }
+  },
+  "MCO": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "MDA": {
+   "fx": {
+    "avg": 19.633,
+    "basis": "average since Apr 2024",
+    "change": 0.0266,
+    "code": "MDL",
+    "rate": 20.156
+   }
+  },
+  "MDG": {
+   "fx": {
+    "avg": 5005.1,
+    "basis": "average since Apr 2024",
+    "change": -0.0101,
+    "code": "MGA",
+    "rate": 4954.6
+   }
+  },
+  "MDV": {
+   "fx": {
+    "avg": 17.318,
+    "basis": "average since Apr 2024",
+    "change": -0.0342,
+    "code": "MVR",
+    "rate": 16.725
+   }
+  },
+  "MEX": {
+   "fx": {
+    "avg": 20.499,
+    "basis": "5-year average",
+    "change": 0.0472,
+    "code": "MXN",
+    "rate": 21.467
+   }
+  },
+  "MHL": {
+   "fx": {
+    "avg": 1.0993,
+    "basis": "5-year average",
+    "change": -0.0147,
+    "code": "USD",
+    "rate": 1.0831
+   }
+  },
+  "MKD": {
+   "fx": {
+    "avg": 61.514,
+    "basis": "average since Apr 2024",
+    "change": 0.0008,
+    "code": "MKD",
+    "rate": 61.564
+   }
+  },
+  "MLI": {
+   "fx": {
+    "avg": 656.01,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XOF",
+    "rate": 655.96
+   }
+  },
+  "MLT": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "MMR": {
+   "fx": {
+    "avg": 2355.0,
+    "basis": "average since Apr 2024",
+    "change": -0.0345,
+    "code": "MMK",
+    "rate": 2273.8
+   }
+  },
+  "MNE": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "MNG": {
+   "fx": {
+    "avg": 3713.2,
+    "basis": "average since Apr 2024",
+    "change": 0.0543,
+    "code": "MNT",
+    "rate": 3914.7
+   }
+  },
+  "MOZ": {
+   "fx": {
+    "avg": 71.585,
+    "basis": "average since Apr 2024",
+    "change": -0.0334,
+    "code": "MZN",
+    "rate": 69.191
+   }
+  },
+  "MRT": {
+   "fx": {
+    "avg": 44.771,
+    "basis": "average since Apr 2024",
+    "change": -0.0108,
+    "code": "MRU",
+    "rate": 44.288
+   }
+  },
+  "MUS": {
+   "fx": {
+    "avg": 52.084,
+    "basis": "average since Apr 2024",
+    "change": -0.0307,
+    "code": "MUR",
+    "rate": 50.487
+   }
+  },
+  "MWI": {
+   "fx": {
+    "avg": 1945.8,
+    "basis": "average since Apr 2024",
+    "change": -0.0362,
+    "code": "MWK",
+    "inflation": 28.37,
+    "rate": 1875.3,
+    "status": "high-inflation"
+   }
+  },
+  "MYS": {
+   "fx": {
+    "avg": 4.7973,
+    "basis": "5-year average",
+    "change": -0.0589,
+    "code": "MYR",
+    "rate": 4.5149
+   }
+  },
+  "NAM": {
+   "fx": {
+    "avg": 19.616,
+    "basis": "average since Apr 2024",
+    "change": -0.0391,
+    "code": "NAD",
+    "rate": 18.849
+   }
+  },
+  "NER": {
+   "fx": {
+    "avg": 656.01,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XOF",
+    "rate": 655.96
+   }
+  },
+  "NGA": {
+   "fx": {
+    "avg": 1650.7,
+    "basis": "average since Apr 2024",
+    "change": -0.1104,
+    "code": "NGN",
+    "inflation": 23.01,
+    "rate": 1468.4,
+    "status": "high-inflation"
+   }
+  },
+  "NIC": {
+   "fx": {
+    "avg": 41.251,
+    "basis": "average since Apr 2024",
+    "change": -0.0345,
+    "code": "NIO",
+    "rate": 39.826
+   }
+  },
+  "NLD": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "NOR": {
+   "fx": {
+    "avg": 11.156,
+    "basis": "5-year average",
+    "change": -0.038,
+    "code": "NOK",
+    "rate": 10.732
+   }
+  },
+  "NPL": {
+   "fx": {
+    "avg": 159.17,
+    "basis": "average since Apr 2024",
+    "change": 0.0116,
+    "code": "NPR",
+    "rate": 161.02
+   }
+  },
+  "NRU": {
+   "fx": {
+    "avg": 1.6349,
+    "basis": "5-year average",
+    "change": 0.0054,
+    "code": "AUD",
+    "rate": 1.6438
+   }
+  },
+  "NZL": {
+   "fx": {
+    "avg": 1.8222,
+    "basis": "5-year average",
+    "change": 0.1033,
+    "code": "NZD",
+    "rate": 2.0104
+   }
+  },
+  "OMN": {
+   "fx": {
+    "avg": 0.43178,
+    "basis": "average since Apr 2024",
+    "change": -0.0346,
+    "code": "OMR",
+    "rate": 0.41686
+   }
+  },
+  "PAK": {
+   "fx": {
+    "avg": 313.46,
+    "basis": "average since Apr 2024",
+    "change": -0.0468,
+    "code": "PKR",
+    "rate": 298.78
+   }
+  },
+  "PAN": {
+   "fx": {
+    "avg": 1.0993,
+    "basis": "5-year average",
+    "change": -0.0147,
+    "code": "USD",
+    "rate": 1.0831
+   }
+  },
+  "PER": {
+   "fx": {
+    "avg": 3.9992,
+    "basis": "average since Apr 2024",
+    "change": -0.0571,
+    "code": "PEN",
+    "rate": 3.7708
+   }
+  },
+  "PHL": {
+   "fx": {
+    "avg": 62.762,
+    "basis": "5-year average",
+    "change": 0.1078,
+    "code": "PHP",
+    "rate": 69.529
+   }
+  },
+  "PLW": {
+   "fx": {
+    "avg": 1.0993,
+    "basis": "5-year average",
+    "change": -0.0147,
+    "code": "USD",
+    "rate": 1.0831
+   }
+  },
+  "PNG": {
+   "fx": {
+    "avg": 4.6716,
+    "basis": "average since Apr 2024",
+    "change": 0.0447,
+    "code": "PGK",
+    "rate": 4.8804
+   }
+  },
+  "POL": {
+   "fx": {
+    "avg": 4.4196,
+    "basis": "5-year average",
+    "change": 0.0063,
+    "code": "PLN",
+    "rate": 4.4474
+   }
+  },
+  "PRK": {
+   "fx": {
+    "avg": 1008.8,
+    "basis": "average since Apr 2024",
+    "change": -0.0338,
+    "code": "KPW",
+    "rate": 974.74
+   }
+  },
+  "PRT": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "PRY": {
+   "fx": {
+    "avg": 7974.3,
+    "basis": "average since Apr 2024",
+    "change": -0.1407,
+    "code": "PYG",
+    "rate": 6852.0
+   }
+  },
+  "PSE": {
+   "fx": {
+    "avg": 55.83,
+    "basis": "average since Apr 2024",
+    "change": 0.046,
+    "code": "EGP",
+    "rate": 58.399
+   }
+  },
+  "QAT": {
+   "fx": {
+    "avg": 4.0835,
+    "basis": "average since Apr 2024",
+    "change": -0.0345,
+    "code": "QAR",
+    "rate": 3.9425
+   }
+  },
+  "ROU": {
+   "fx": {
+    "avg": 5.0176,
+    "basis": "5-year average",
+    "change": 0.066,
+    "code": "RON",
+    "rate": 5.3489
+   }
+  },
+  "RUS": {
+   "fx": {
+    "avg": 95.292,
+    "basis": "average since Apr 2024",
+    "change": -0.0521,
+    "code": "RUB",
+    "rate": 90.326
+   }
+  },
+  "RWA": {
+   "fx": {
+    "avg": 1588.6,
+    "basis": "average since Apr 2024",
+    "change": 0.0079,
+    "code": "RWF",
+    "rate": 1601.1
+   }
+  },
+  "SAU": {
+   "fx": {
+    "avg": 4.2068,
+    "basis": "average since Apr 2024",
+    "change": -0.0345,
+    "code": "SAR",
+    "rate": 4.0616
+   }
+  },
+  "SDN": {
+   "fx": {
+    "avg": 671.73,
+    "basis": "average since Apr 2024",
+    "change": -0.0323,
+    "code": "SDG",
+    "inflation": 138.81,
+    "rate": 650.04,
+    "status": "high-inflation"
+   }
+  },
+  "SEN": {
+   "fx": {
+    "avg": 656.01,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XOF",
+    "rate": 655.96
+   }
+  },
+  "SGP": {
+   "fx": {
+    "avg": 1.4608,
+    "basis": "5-year average",
+    "change": -0.0399,
+    "code": "SGD",
+    "rate": 1.4025
+   }
+  },
+  "SLB": {
+   "fx": {
+    "avg": 9.2627,
+    "basis": "average since Apr 2024",
+    "change": -0.0448,
+    "code": "SBD",
+    "rate": 8.8474
+   }
+  },
+  "SLE": {
+   "fx": {
+    "avg": 25.676,
+    "basis": "average since Apr 2024",
+    "change": -0.0268,
+    "code": "SLE",
+    "rate": 24.987
+   }
+  },
+  "SLV": {
+   "fx": {
+    "avg": 1.0993,
+    "basis": "5-year average",
+    "change": -0.0147,
+    "code": "USD",
+    "rate": 1.0831
+   }
+  },
+  "SMR": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "SOM": {
+   "fx": {
+    "avg": 640.91,
+    "basis": "average since Apr 2024",
+    "change": -0.0367,
+    "code": "SOS",
+    "rate": 617.36
+   }
+  },
+  "SRB": {
+   "fx": {
+    "avg": 117.28,
+    "basis": "average since Apr 2024",
+    "change": 0.0032,
+    "code": "RSD",
+    "rate": 117.66
+   }
+  },
+  "SSD": {
+   "fx": {
+    "avg": 4960.9,
+    "basis": "average since Apr 2024",
+    "change": 0.3207,
+    "code": "SSP",
+    "inflation": 91.44,
+    "rate": 6551.9,
+    "status": "high-inflation"
+   }
+  },
+  "STP": {
+   "fx": {
+    "avg": 24.653,
+    "basis": "average since Apr 2024",
+    "change": 0.0006,
+    "code": "STN",
+    "rate": 24.669
+   }
+  },
+  "SUR": {
+   "fx": {
+    "avg": 40.429,
+    "basis": "average since Apr 2024",
+    "change": 0.001,
+    "code": "SRD",
+    "rate": 40.47
+   }
+  },
+  "SVK": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "SVN": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "SWE": {
+   "fx": {
+    "avg": 11.097,
+    "basis": "5-year average",
+    "change": 0.0121,
+    "code": "SEK",
+    "rate": 11.231
+   }
+  },
+  "SWZ": {
+   "fx": {
+    "avg": 19.616,
+    "basis": "average since Apr 2024",
+    "change": -0.0391,
+    "code": "SZL",
+    "rate": 18.849
+   }
+  },
+  "SYC": {
+   "fx": {
+    "avg": 16.116,
+    "basis": "average since Apr 2024",
+    "change": -0.0521,
+    "code": "SCR",
+    "rate": 15.276
+   }
+  },
+  "SYR": {
+   "fx": {
+    "avg": 11542.0,
+    "basis": "average since Apr 2024",
+    "change": 0.2201,
+    "code": "SYP",
+    "rate": 14082.0
+   }
+  },
+  "TCD": {
+   "fx": {
+    "avg": 656.0,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XAF",
+    "rate": 655.96
+   }
+  },
+  "TGO": {
+   "fx": {
+    "avg": 656.01,
+    "basis": "average since Apr 2024",
+    "change": -0.0001,
+    "code": "XOF",
+    "rate": 655.96
+   }
+  },
+  "THA": {
+   "fx": {
+    "avg": 37.496,
+    "basis": "5-year average",
+    "change": -0.0225,
+    "code": "THB",
+    "rate": 36.654
+   }
+  },
+  "TJK": {
+   "fx": {
+    "avg": 11.168,
+    "basis": "average since Apr 2024",
+    "change": -0.1015,
+    "code": "TJS",
+    "rate": 10.035
+   }
+  },
+  "TKM": {
+   "fx": {
+    "avg": 3.9261,
+    "basis": "average since Apr 2024",
+    "change": -0.035,
+    "code": "TMT",
+    "rate": 3.7886
+   }
+  },
+  "TLS": {
+   "fx": {
+    "avg": 1.0993,
+    "basis": "5-year average",
+    "change": -0.0147,
+    "code": "USD",
+    "rate": 1.0831
+   }
+  },
+  "TON": {
+   "fx": {
+    "avg": 2.6719,
+    "basis": "average since Apr 2024",
+    "change": -0.0237,
+    "code": "TOP",
+    "rate": 2.6086
+   }
+  },
+  "TTO": {
+   "fx": {
+    "avg": 7.6014,
+    "basis": "average since Apr 2024",
+    "change": -0.0342,
+    "code": "TTD",
+    "rate": 7.3411
+   }
+  },
+  "TUN": {
+   "fx": {
+    "avg": 3.3651,
+    "basis": "average since Apr 2024",
+    "change": -0.0106,
+    "code": "TND",
+    "rate": 3.3293
+   }
+  },
+  "TUR": {
+   "fx": {
+    "avg": 34.817,
+    "basis": "5-year average",
+    "change": 0.5873,
+    "code": "TRY",
+    "inflation": 34.88,
+    "rate": 55.264,
+    "status": "high-inflation"
+   }
+  },
+  "TUV": {
+   "fx": {
+    "avg": 1.6349,
+    "basis": "5-year average",
+    "change": 0.0054,
+    "code": "AUD",
+    "rate": 1.6438
+   }
+  },
+  "TWN": {
+   "fx": {
+    "avg": 35.645,
+    "basis": "average since Apr 2024",
+    "change": 0.0029,
+    "code": "TWD",
+    "rate": 35.75
+   }
+  },
+  "TZA": {
+   "fx": {
+    "avg": 2915.3,
+    "basis": "average since Apr 2024",
+    "change": -0.0018,
+    "code": "TZS",
+    "rate": 2910.1
+   }
+  },
+  "UGA": {
+   "fx": {
+    "avg": 4170.8,
+    "basis": "average since Apr 2024",
+    "change": 0.1176,
+    "code": "UGX",
+    "rate": 4661.2
+   }
+  },
+  "UKR": {
+   "fx": {
+    "avg": 47.472,
+    "basis": "average since Apr 2024",
+    "change": 0.0293,
+    "code": "UAH",
+    "rate": 48.862
+   }
+  },
+  "URY": {
+   "fx": {
+    "avg": 45.36,
+    "basis": "average since Apr 2024",
+    "change": -0.024,
+    "code": "UYU",
+    "rate": 44.273
+   }
+  },
+  "USA": {
+   "fx": {
+    "avg": 1.0993,
+    "basis": "5-year average",
+    "change": -0.0147,
+    "code": "USD",
+    "rate": 1.0831
+   }
+  },
+  "UZB": {
+   "fx": {
+    "avg": 13899.0,
+    "basis": "average since Apr 2024",
+    "change": -0.0615,
+    "code": "UZS",
+    "rate": 13044.0
+   }
+  },
+  "VAT": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "VCT": {
+   "fx": {
+    "avg": 3.0335,
+    "basis": "average since Apr 2024",
+    "change": -0.0336,
+    "code": "XCD",
+    "rate": 2.9317
+   }
+  },
+  "VEN": {
+   "fx": {
+    "avg": 319.39,
+    "basis": "average since Apr 2024",
+    "change": 2.1695,
+    "code": "VES",
+    "inflation": 254.95,
+    "rate": 1012.3,
+    "status": "high-inflation"
+   }
+  },
+  "VNM": {
+   "fx": {
+    "avg": 28964.0,
+    "basis": "average since Apr 2024",
+    "change": -0.027,
+    "code": "VND",
+    "rate": 28182.0
+   }
+  },
+  "VUT": {
+   "fx": {
+    "avg": 134.77,
+    "basis": "average since Apr 2024",
+    "change": -0.0131,
+    "code": "VUV",
+    "rate": 133.0
+   }
+  },
+  "WSM": {
+   "fx": {
+    "avg": 3.0842,
+    "basis": "average since Apr 2024",
+    "change": 0.0013,
+    "code": "WST",
+    "rate": 3.0882
+   }
+  },
+  "XKX": {
+   "fx": {
+    "code": "EUR",
+    "rate": 1,
+    "status": "euro"
+   }
+  },
+  "YEM": {
+   "fx": {
+    "avg": 272.64,
+    "basis": "average since Apr 2024",
+    "change": -0.0601,
+    "code": "YER",
+    "rate": 256.26
+   }
+  },
+  "ZAF": {
+   "fx": {
+    "avg": 19.2,
+    "basis": "5-year average",
+    "change": -0.0183,
+    "code": "ZAR",
+    "rate": 18.849
+   }
+  },
+  "ZMB": {
+   "fx": {
+    "avg": 26.26,
+    "basis": "average since Apr 2024",
+    "change": -0.1246,
+    "code": "ZMW",
+    "rate": 22.987
+   }
+  },
+  "ZWE": {
+   "fx": {
+    "avg": 1.0993,
+    "basis": "5-year average",
+    "change": -0.0147,
+    "code": "USD",
+    "inflation": 104.71,
+    "rate": 1.0831,
+    "status": "high-inflation"
+   }
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-07",
+  "source": "Exchange rates: fawazahmed0 currency-api, ECB reference rates",
+  "topic": "money"
+ }
+}

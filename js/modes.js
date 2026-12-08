@@ -118,3 +118,48 @@ MODES.push(bandMode({
   labels: ["Under 2%", "2 – 5%", "5 – 10%", "10 – 30%", "Over 30%"],
   fmt: FMT.pct, note: "Yearly change, World Bank (mostly 2025).",
 }));
+
+/* ---- Exchange rate: is it favourable? (diverging, DESIGN.md §2) ------- */
+window.FX = {
+  key(fx) {
+    if (!fx) return null;
+    if (fx.status === "euro") return "euro";
+    if (fx.status === "high-inflation") return "infl";
+    const p = fx.change * 100;
+    if (p >= 15) return "p3"; if (p >= 7) return "p2"; if (p >= 3) return "p1";
+    if (p > -3) return "mid"; if (p > -7) return "n1"; if (p > -15) return "n2"; return "n3";
+  },
+  rate(fx) {
+    const r = fx.rate;
+    const d = r >= 100 ? 0 : r >= 10 ? 1 : r >= 1 ? 2 : 4;
+    return `1 € = ${r.toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d })} ${fx.code}`;
+  },
+  verdict(fx) {
+    if (!fx) return "No data";
+    if (fx.status === "euro") return "Uses the euro";
+    const p = Math.round(Math.abs(fx.change) * 100);
+    if (fx.status === "high-inflation") return `High inflation (${Math.round(fx.inflation)}%): rate comparison not meaningful`;
+    if (p < 3) return `About normal (within 3% of its ${fx.basis})`;
+    return `Euro ${p}% ${fx.change > 0 ? "stronger" : "weaker"} than its ${fx.basis}`;
+  },
+};
+MODES.push({
+  id: "fx",
+  label: "Exchange rate: favourable?",
+  title: "Euro vs. usual rate",
+  legend: [
+    { key: "p3", label: "Very favourable (+15% or more)", color: "var(--div-pos-3)" },
+    { key: "p2", label: "Favourable (+7 to 15%)", color: "var(--div-pos-2)" },
+    { key: "p1", label: "Slightly favourable (+3 to 7%)", color: "var(--div-pos-1)" },
+    { key: "mid", label: "About normal (±3%)", color: "var(--div-mid)" },
+    { key: "n1", label: "Slightly unfavourable (−3 to 7%)", color: "var(--div-neg-1)" },
+    { key: "n2", label: "Unfavourable (−7 to 15%)", color: "var(--div-neg-2)" },
+    { key: "n3", label: "Very unfavourable (−15% or more)", color: "var(--div-neg-3)" },
+    { key: "euro", label: "Uses the euro", color: "var(--panel)" },
+    { key: "infl", label: "High inflation (not comparable)", color: "var(--cat-other)" },
+  ],
+  classify: c => FX.key(c.fx),
+  value: c => (c.fx ? (c.fx.status === "euro" ? "Euro" : `${FX.rate(c.fx)} · ${FX.verdict(c.fx)}`) : null),
+  filterable: true,
+  note: "Today's rate vs. the 5-year ECB average (or since Apr 2024 for other currencies). Rates of 7 Dec 2026.",
+});

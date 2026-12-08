@@ -32,7 +32,15 @@ window.Card = (() => {
         ["Details", `<a href="${esc(meta?.note || "https://www.auswaertiges-amt.de")}" target="_blank" rel="noopener">Reise- und Sicherheitshinweise ↗</a>`],
       ];
     } },
-    { title: "Money", rows: c => [] },
+    { title: "Money", rows: c => {
+      const cur = (c.currencies || []).map(x => `${esc(x.name)} (${esc(x.code)}${x.symbol ? ", " + esc(x.symbol) : ""})`).join("<br>");
+      const rows = [["Currency", cur || null]];
+      if (c.fx && c.fx.status !== "euro") {
+        rows.push(["Exchange rate", esc(FX.rate(c.fx)) + ` <span class="small">7 Dec 2026</span>`]);
+        rows.push(["Favourable?", esc(FX.verdict(c.fx))]);
+      }
+      return rows;
+    } },
     { title: "Health", rows: c => [] },
     { title: "Practical", rows: c => [] },
     { title: "People & culture", rows: c => [] },
