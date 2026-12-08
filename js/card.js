@@ -116,10 +116,13 @@ window.Card = (() => {
       <h2>${c.flag ? c.flag + " " : ""}${esc(c.name)}</h2>
       <p class="sub">${[c.capital && "Capital: " + esc(c.capital), esc(c.subregion || c.region || "")].filter(Boolean).join(" · ")}</p>
       <div class="badges">${badges.join("")}</div>
-      ${SECTIONS.map(s => `<h3>${s.title}</h3>${kv(s.rows(c))}`).join("")}
-      <h3>Sources</h3><p class="small">${sourcesHtml()}</p>`;
+      ${SECTIONS.map(s => `<h3>${s.title}${fr(s.title)}</h3>${kv(s.rows(c))}`).join("")}
+      <h3>Sources${fr("Sources")}</h3><p class="small">${sourcesHtml()}</p>`;
     el.scrollTop = 0;
   }
+
+  // map2 sets window.FR to add French twins to headings, like the homepage
+  function fr(t) { return window.FR && window.FR[t] ? ` <span class="fr">${esc(window.FR[t])}</span>` : ""; }
 
   function sourcesHtml() {
     const list = (window.DATA_META?.sources || []).map(s =>
