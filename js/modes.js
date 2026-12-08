@@ -202,19 +202,21 @@ MODES.push({
 });
 
 window.MOTO = {
-  label: { free: "Up to 125cc", moped: "Mopeds only", lax: "Licence needed, rarely checked", strict: "Licence needed, checked" },
+  label: { none: "No licence needed", free: "Car licence covers 125cc", moped: "Car licence covers mopeds", lax: "Licence needed, rarely checked", strict: "Licence needed, checked" },
   text: {
-    free: "Yes, scooters up to 125cc without a motorbike licence",
-    moped: "Only mopeds (50cc / 45 km/h): your car licence includes AM",
+    none: "No licence needed for small scooters",
+    free: "Your car licence covers scooters up to 125cc",
+    moped: "Your car licence covers mopeds (50cc / 45 km/h, category AM)",
     lax: "Motorbike licence needed (A/A1 on the IDP), though rentals rarely ask",
     strict: "Motorbike licence needed, and rentals or police check",
   },
 };
 MODES.push({
   id: "moto",
-  label: "Motorbike on a car licence?",
-  title: "Small motorbike with a car licence?",
+  label: "Scooters: licence needed?",
+  title: "Small scooters: do I need a licence?",
   legend: [
+    { key: "none", label: MOTO.label.none, color: "var(--div-pos-3)" },
     { key: "free", label: MOTO.label.free, color: "var(--div-pos-2)" },
     { key: "moped", label: MOTO.label.moped, color: "var(--div-pos-1)" },
     { key: "lax", label: MOTO.label.lax, color: "var(--div-neg-1)" },
@@ -223,7 +225,7 @@ MODES.push({
   classify: c => c.moto ?? null,
   value: c => (c.moto ? MOTO.label[c.moto] : null),
   filterable: true,
-  note: "Estimate for a German class B licence without B196. Riding without the right licence usually voids travel and rental insurance.",
+  note: "Estimate for a German car licence (class B, no B196). Riding without the right licence usually voids travel and rental insurance.",
 });
 
 /* ---- Researched estimates --------------------------------------------- */

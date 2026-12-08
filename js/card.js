@@ -89,7 +89,7 @@ window.Card = (() => {
         rows.push(["Time zone", `${TZ.utc(c.utc_jan)}${summer}<div class="estimate-note">${TZ.diff(c.utc_jan, 1, "Germany")} (winter) · ${TZ.diff(c.utc_jan, 7, "Bangkok")}` +
           `${c.tz_count > 1 ? ` · country spans ${c.tz_count} time zones (capital shown)` : ""}</div>`]);
       }
-      if (c.moto) rows.push(["Small motorbike", esc(MOTO.text[c.moto]) + ' <span class="estimate">Estimate</span>' +
+      if (c.moto) rows.push(["Small scooter", esc(MOTO.text[c.moto]) + ' <span class="estimate">Estimate</span>' +
         `<div class="estimate-note">${c.moto_note ? esc(c.moto_note) + " " : ""}Without the right licence, insurance usually won't pay.</div>`]);
       return rows;
     } },

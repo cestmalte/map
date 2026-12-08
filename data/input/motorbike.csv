@@ -1,5 +1,6 @@
-# Can Malte ride a small motorbike/scooter with only his German car licence (class B, no B196, no A1)?
-#   free    - up to 125cc without a motorbike licence
+# Small scooters: is any licence needed? (for Malte: German car licence class B, no B196, no A1)
+#   none    - no licence needed at all for small scooters (Vietnam <50cc, Cambodia <125cc)
+#   free    - the car licence covers scooters up to 125cc
 #   moped   - only mopeds (<=50cc / 45 km/h): category AM comes with class B
 #   lax     - motorbike licence (A/A1, on the IDP) required, but rentals rarely ask and checks are rare
 #   strict  - motorbike licence required, and rentals or police do check
@@ -7,7 +8,7 @@
 # Researched estimate (Dec 2026). Sources: ADAC / 1000PS on national B->125cc rules;
 # Cambodian Road Traffic Law amendment (Art. 8, promulgated 26 Jan 2017); traveller reports.
 # id|key|note
-KHM|free|No licence needed for bikes under 125cc since 2017 (bring your passport).
+KHM|none|No licence needed for bikes under 125cc since 2017 (carry your passport).
 ITA|free|Italy lets class B holders ride scooters up to 125cc; rentals accept a German licence.
 ESP|free|Spain allows 125cc on a class B licence held for at least 3 years.
 PRT|free|Portugal allows 125cc on a class B licence from age 25.
@@ -16,7 +17,7 @@ GRC|moped|Rentals and police check: a car licence only covers 50cc.
 TUR|moped|
 MEX|lax|Rentals in beach towns rarely ask; police may use it to ask for a "fine".
 THA|lax|Police checkpoints in Phuket, Samui and Chiang Mai fine riders without a motorbike licence (around THB 500, about €13).
-VNM|lax|Licence (A1 on a 1968 IDP) is required; fines went up sharply in 2025, checks still rare for tourists.
+VNM|none|No licence needed for scooters under 50cc (and small e-scooters), age 16+. Anything bigger needs an A1 licence on a 1968 IDP; fines went up sharply in 2025.
 IDN|lax|Bali police run regular checks on tourists; IDP with A category needed.
 LAO|lax|
 PHL|lax|

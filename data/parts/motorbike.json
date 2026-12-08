@@ -284,8 +284,8 @@
    "moto": "lax"
   },
   "KHM": {
-   "moto": "free",
-   "moto_note": "No licence needed for bikes under 125cc since 2017 (bring your passport)."
+   "moto": "none",
+   "moto_note": "No licence needed for bikes under 125cc since 2017 (carry your passport)."
   },
   "KIR": {
    "moto": "lax"
@@ -588,8 +588,8 @@
    "moto": "lax"
   },
   "VNM": {
-   "moto": "lax",
-   "moto_note": "Licence (A1 on a 1968 IDP) is required; fines went up sharply in 2025, checks still rare for tourists."
+   "moto": "none",
+   "moto_note": "No licence needed for scooters under 50cc (and small e-scooters), age 16+. Anything bigger needs an A1 licence on a 1968 IDP; fines went up sharply in 2025."
   },
   "VUT": {
    "moto": "lax"
