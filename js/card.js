@@ -2,6 +2,8 @@
 window.Card = (() => {
   const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
 
+  const fmtDate = iso => new Date(iso + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+
   function kv(rows) {
     const body = rows.filter(r => r && r[1] !== undefined && r[1] !== null && r[1] !== "")
       .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${v}</dd>`).join("");
@@ -9,7 +11,18 @@ window.Card = (() => {
   }
 
   const SECTIONS = [
-    { title: "Entry", rows: c => [] },
+    { title: "Entry", rows: c => {
+      const rows = [];
+      for (const [pp, label] of [["de", "🇩🇪 German"], ["pl", "🇵🇱 Polish"]]) {
+        const v = c[`visa_${pp}`];
+        if (!v) continue;
+        let txt = esc(VISA.text(v));
+        if (v.since) txt += ` <span class="small">since ${esc(fmtDate(v.since))}</span>`;
+        for (const s of c[`visa_${pp}_sub`] || []) txt += `<br><span class="small">${esc(s.name)}: ${esc(VISA.text(s))}</span>`;
+        rows.push([label + " passport", txt]);
+      }
+      return rows;
+    } },
     { title: "Safety", rows: c => [] },
     { title: "Money", rows: c => [] },
     { title: "Health", rows: c => [] },
@@ -30,8 +43,14 @@ window.Card = (() => {
       ${c.capital ? `<p class="sub">${esc(c.capital)}${c.region ? " · " + esc(c.region) : ""}</p>` : ""}
       <div class="badges">${badges.join("")}</div>
       ${SECTIONS.map(s => `<h3>${s.title}</h3>${kv(s.rows(c))}`).join("")}
-      <h3>Sources</h3><p class="small">${esc(window.DATA_META?.sources || "Map: Natural Earth (public domain).")}</p>`;
+      <h3>Sources</h3><p class="small">${sourcesHtml()}</p>`;
     el.scrollTop = 0;
+  }
+
+  function sourcesHtml() {
+    const list = (window.DATA_META?.sources || []).map(s =>
+      `${esc(s.source)}${s.asOf ? ` (${esc(fmtDate(s.asOf))})` : ""}`);
+    return ["Map shapes: Natural Earth", ...list].join("<br>");
   }
 
   function empty(el) {
@@ -46,5 +65,5 @@ window.Card = (() => {
       </div>`;
   }
 
-  return { render, esc, kv, SECTIONS };
+  return { render, esc, kv, SECTIONS, fmtDate };
 })();
