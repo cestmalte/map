@@ -120,6 +120,7 @@ window.Card = (() => {
         ["Income group", c.income ? esc(INCOME[c.income] || c.income) : null],
         ["Development (HDI)", f(c.hdi, v => v.toFixed(3) + (v >= 0.8 ? " · very high" : v >= 0.7 ? " · high" : v >= 0.55 ? " · medium" : " · low"))],
         ["Democracy (EIU)", c.democracy == null ? null : esc(c.democracy.toFixed(2) + " / 10") + ` <span class="small">${REGIME(c.democracy)}</span>`],
+        ["Democracy since 2006", trendHtml(c.democracy_hist) || null],
         ["Corruption (CPI)", c.cpi == null ? null : esc(c.cpi + " / 100") + ` <span class="small">100 = very clean</span>`],
         ["Inequality (Gini)", c.gini == null ? null : esc(c.gini.toFixed(1)) + ` <span class="small">${c.gini_year} survey</span>`],
         ["Inflation", f(c.inflation_pct, FMT.pct)],
@@ -160,6 +161,26 @@ window.Card = (() => {
     const rows = c.religion_mix.map(([n, v]) => `<li><span class="rel-name">${esc(n)}${branchFor(n)}</span>` +
       `<span class="rel-bar"><span style="width:${Math.max(1, v)}%"></span></span><span class="rel-pct">${v < 1 ? "<1" : Math.round(v)}%</span></li>`).join("");
     return `<details class="religion"><summary>${head}</summary><ul>${rows}</ul><span class="small">Pew Research Center, 2020 estimates</span></details>`;
+  }
+
+  // Small line chart of the EIU Democracy Index over the years (like Our World in Data's chart)
+  function trendHtml(h) {
+    if (!h || h.length < 2) return "";
+    const W = 320, H = 80, L = 18, R = 8, T = 6, B = 16;
+    const y0 = h[0][0], y1 = h[h.length - 1][0];
+    const x = yr => L + (yr - y0) / (y1 - y0) * (W - L - R);
+    const y = v => T + (10 - v) / 10 * (H - T - B);
+    const guides = [[8, "Full"], [6, "Flawed"], [4, "Hybrid"]].map(([v]) =>
+      `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" class="trend-guide"/><text x="${L - 4}" y="${y(v) + 3}" class="trend-tick" text-anchor="end">${v}</text>`).join("");
+    const pts = h.map(([yr, v]) => `${x(yr).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
+    const dots = h.map(([yr, v]) => `<circle cx="${x(yr).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${yr === y1 ? 3 : 1.6}" class="trend-dot"><title>${yr}: ${v.toFixed(2)}</title></circle>`).join("");
+    const first = h[0][1], last = h[h.length - 1][1], d = last - first;
+    const change = `${d >= 0 ? "+" : "−"}${Math.abs(d).toFixed(2)} since ${y0}`;
+    return `<div class="trend"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Democracy Index ${y0} to ${y1}">` +
+      guides +
+      `<polyline points="${pts}" class="trend-line"/>${dots}` +
+      `<text x="${L}" y="${H - 3}" class="trend-tick">${y0}</text><text x="${W - R}" y="${H - 3}" class="trend-tick" text-anchor="end">${y1}</text>` +
+      `</svg><span class="small">${change} · dotted lines: hybrid (4), flawed (6), full democracy (8). Hover a dot for the year</span></div>`;
   }
 
   // map2 sets window.FR to add French twins to headings, like the homepage

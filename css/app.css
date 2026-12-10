@@ -157,3 +157,12 @@ details.religion li { display: grid; grid-template-columns: 1fr 60px 34px; gap: 
 .rel-bar { height: 6px; background: var(--rule); border-radius: 3px; overflow: hidden; }
 .rel-bar span { display: block; height: 100%; background: var(--ink); opacity: .55; }
 .rel-pct { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+
+/* Democracy trend chart on the card */
+.trend { margin-top: 6px; }
+.kv dd:has(.trend) { grid-column: 1 / -1; margin-left: 0; }
+.trend svg { display: block; overflow: visible; width: 100%; max-width: 340px; height: auto; }
+.trend-line { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+.trend-dot { fill: currentColor; }
+.trend-guide { stroke: currentColor; stroke-opacity: .15; stroke-dasharray: 2 3; }
+.trend-tick { font-size: 9px; fill: currentColor; fill-opacity: .55; }
