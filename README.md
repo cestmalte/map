@@ -47,6 +47,6 @@ Researched estimate in `data/input/motorbike.csv` (overrides with notes); other 
 
 The homepage-styled variant lives at cestmalte.eu/map2, in the website repo (cestmalte/cestmalte.github.io, folder `map2/`). It loads JS, CSS and data from /map/, so data changes here show up in both. `map2/index.html` here only redirects to /map2/.
 
-## Trip finder and shareable links
+## Shareable links
 
-The Trip finder (header button) combines conditions (visa, Auswärtiges Amt, budget, temperature in a month, plugs, English, peace rank, visited) and dims every country that fails one. The URL hash holds the whole view (mode, month, country, legend highlight, `t_*` trip filters), so the Share button just copies it.
+The URL hash holds the whole view (mode, month, country, legend highlight), so the Share button just copies it.

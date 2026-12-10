@@ -35,7 +35,7 @@
   const visitedToggle = document.getElementById("visited-toggle");
   const search = document.getElementById("search");
 
-  const state = { mode: MODES[0], selected: null, highlight: null, showVisited: false, k: 1, trip: {} };
+  const state = { mode: MODES[0], selected: null, highlight: null, showVisited: false, k: 1 };
 
   // ---- projection & layers ---------------------------------------------
   const defs = svg.append("defs");
@@ -174,9 +174,8 @@
   function matches(c) {
     return state.mode.matches ? state.mode.matches(c, state.highlight) : state.mode.classify(c) === state.highlight;
   }
-  // dimmed = fails the legend highlight or the trip finder
   function isDimmed(c) {
-    return (state.highlight != null && !matches(c)) || !Trip.passes(c);
+    return state.highlight != null && !matches(c);
   }
   const expanded = new Set();  // legend rows opened into sub-rows (religion branches)
   function paint() {
@@ -297,7 +296,6 @@
   monthSelect.value = MONTH;
   monthSelect.onchange = () => {
     window.MONTH = Number(monthSelect.value);
-    Trip.render();
     paint();
     if (state.selected) Card.render(cardEl, COUNTRIES[state.selected]);
     writeHash();
@@ -325,7 +323,6 @@
     if (state.mode.monthly) p.set("m", MONTH + 1);
     if (state.selected) p.set("c", state.selected);
     if (state.highlight != null) p.set("hl", state.highlight);
-    for (const [k, v] of Object.entries(state.trip)) if (v) p.set("t_" + k, v);
     history.replaceState(null, "", "#" + p.toString());
   }
   function readHash() {
@@ -333,66 +330,10 @@
     const m = Number(p.get("m"));
     if (m >= 1 && m <= 12) { window.MONTH = m - 1; monthSelect.value = MONTH; }
     setMode(p.get("mode") || MODES[0].id);
-    state.trip = {};
-    for (const [k, v] of p) if (k.startsWith("t_") && Trip.FILTERS[k.slice(2)]) state.trip[k.slice(2)] = v;
-    Trip.sync();
     if (p.has("hl")) { state.highlight = p.get("hl"); paint(); }
     const c = p.get("c");
     select(COUNTRIES[c] ? c : null, { zoomIn: !!COUNTRIES[c] });
   }
-
-  // ---- Trip finder: combine conditions, dim every country that fails one --
-  const Trip = (() => {
-    const panel = document.getElementById("trip");
-    const btn = document.getElementById("trip-btn");
-    const temp = c => CLIMATE.temp(c);
-    const FILTERS = {
-      visa: { label: "Visa (German passport)", options: [
-        ["", "Any"], ["free", "Visa-free only"], ["easy", "Visa-free, ETA or on arrival"], ["evisa", "Anything but an embassy visa"]],
-        test: (c, v) => { const k = VISA.key(c.visa_de); return k === "home" || (v === "free" ? k === "free" : v === "easy" ? ["free", "easy"].includes(k) : ["free", "easy", "evisa"].includes(k)); } },
-      risk: { label: "Auswärtiges Amt", options: [["", "Any"], ["none", "No travel warning"], ["partial", "No warning for the whole country"]],
-        test: (c, v) => (v === "none" ? ["none", "home"].includes(c.risk) : c.risk !== "warning") },
-      budget: { label: "Daily budget", options: [["", "Any"], ["45", "Under €45"], ["65", "Under €65"], ["100", "Under €100"], ["150", "Under €150"]],
-        test: (c, v) => c.budget_eur != null && c.budget_eur < Number(v) },
-      temp: { label: "Temperature in the month", monthly: true, options: [["", "Any"], ["warm", "Warm: 24 °C or more"], ["mild", "Pleasant: 18–28 °C"], ["cool", "Cool: under 18 °C"]],
-        test: (c, v) => { const t = temp(c); return t != null && (v === "warm" ? t >= 24 : v === "mild" ? t >= 18 && t <= 28 : t < 18); } },
-      plugs: { label: "Plugs", options: [["", "Any"], ["fit", "German plugs fit (mostly)"]],
-        test: c => ["yes", "mostly"].includes(c.plug_fit_de) },
-      english: { label: "English", options: [["", "Any"], ["moderate", "At least moderate"], ["high", "High or native"]],
-        test: (c, v) => (v === "high" ? ["native", "veryhigh", "high"] : ["native", "veryhigh", "high", "moderate"]).includes(c.english) },
-      peace: { label: "Peacefulness (GPI)", options: [["", "Any"], ["60", "Top 60"], ["100", "Top 100"]],
-        test: (c, v) => c.gpi_rank != null && c.gpi_rank <= Number(v) },
-      seen: { label: "Countries", options: [["", "All"], ["new", "Not visited yet"], ["been", "Visited"]],
-        test: (c, v) => (v === "new" ? !c.visited : c.visited) },
-    };
-    const active = () => Object.entries(state.trip).filter(([k, v]) => v && FILTERS[k]);
-    function passes(c) { return active().every(([k, v]) => FILTERS[k].test(c, v)); }
-    function render() {
-      const list = Object.values(COUNTRIES).filter(c => active().length && passes(c))
-        .sort((a, b) => (a.budget_eur ?? 999) - (b.budget_eur ?? 999));
-      panel.innerHTML = `<div class="trip-head"><h2>Trip finder</h2><button type="button" class="trip-close" aria-label="Close">×</button></div>
-        <label class="trip-row"><span>Month</span><select data-month>${MONTHS.map((m, i) => `<option value="${i}" ${i === MONTH ? "selected" : ""}>${m}</option>`).join("")}</select></label>
-        ${Object.entries(FILTERS).map(([k, f]) => `<label class="trip-row"><span>${f.label}</span><select data-k="${k}">${f.options
-          .map(([v, l]) => `<option value="${v}" ${String(state.trip[k] || "") === v ? "selected" : ""}>${l}</option>`).join("")}</select></label>`).join("")}
-        <p class="trip-count">${active().length ? `<strong>${list.length}</strong> ${list.length === 1 ? "country matches" : "countries match"}` : "Pick conditions to narrow the map down."}
-          ${active().length ? `<button type="button" class="link trip-reset">Reset</button>` : ""}</p>
-        ${active().length ? `<ul class="trip-list">${list.slice(0, 60).map(c => `<li><button type="button" class="link" data-id="${c.id}">${c.flag || ""} ${Card.esc(c.name)}</button>${c.budget_eur ? `<span class="small">€${c.budget_eur}/day</span>` : ""}</li>`).join("")}</ul>` : ""}`;
-      panel.querySelectorAll("select[data-k]").forEach(s => s.onchange = () => { state.trip[s.dataset.k] = s.value; changed(); });
-      panel.querySelector("select[data-month]").onchange = ev => { monthSelect.value = ev.target.value; monthSelect.onchange(); };
-      panel.querySelector(".trip-close").onclick = () => toggle(false);
-      const reset = panel.querySelector(".trip-reset");
-      if (reset) reset.onclick = () => { state.trip = {}; changed(); };
-      panel.querySelectorAll("button[data-id]").forEach(b => b.onclick = () => select(b.dataset.id, { zoomIn: true }));
-      btn.classList.toggle("on", active().length > 0);
-      btn.textContent = active().length ? `Trip finder (${active().length})` : "Trip finder";
-    }
-    function changed() { render(); paint(); writeHash(); }
-    function toggle(on = panel.hidden) { panel.hidden = !on; if (on) render(); }
-    btn.onclick = () => toggle();
-    // reopen with the filters when a shared link carries them
-    function sync() { if (active().length) toggle(true); else if (!panel.hidden) render(); else btn.textContent = "Trip finder"; }
-    return { FILTERS, passes, sync, render: () => { if (!panel.hidden) render(); } };
-  })();
 
   // Share: the URL already holds the whole view; copy it
   const shareBtn = document.getElementById("share");
