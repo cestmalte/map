@@ -133,6 +133,32 @@ MODES.push(bandMode({
   note: "World Bank, latest survey (years vary; see the card). 0 = everyone has the same income, 100 = one person has all of it. Many poorer countries measure consumption, which reads a bit more equal.",
 }));
 MODES.at(-1).value = c => (c.gini == null ? null : `${c.gini.toFixed(1)} (${c.gini_year}${c.gini_year < 2010 ? ", old survey" : ""})`);
+window.REGIME = v => (v > 8 ? "Full democracy" : v > 6 ? "Flawed democracy" : v > 4 ? "Hybrid regime" : "Authoritarian");
+MODES.push({
+  id: "democracy", label: "Democracy (EIU)", title: "Democracy Index 2025 · EIU", filterable: true,
+  legend: [
+    { key: "0", label: "Full democracy (over 8)", color: "var(--div-pos-2)" },
+    { key: "1", label: "Flawed democracy (6–8)", color: "var(--div-pos-1)" },
+    { key: "2", label: "Hybrid regime (4–6)", color: "var(--div-neg-1)" },
+    { key: "3", label: "Authoritarian (4 or less)", color: "var(--div-neg-3)" },
+  ],
+  classify: c => (c.democracy == null ? null : c.democracy > 8 ? "0" : c.democracy > 6 ? "1" : c.democracy > 4 ? "2" : "3"),
+  value: c => (c.democracy == null ? null : `${c.democracy.toFixed(2)} / 10 · ${REGIME(c.democracy)}`),
+  note: "Economist Intelligence Unit, 2025: elections, civil liberties, how government works, participation and political culture. Small states like Andorra or the Caribbean islands aren't covered.",
+});
+MODES.push({
+  id: "corruption", label: "Corruption (CPI)", title: "Corruption Perceptions Index 2025", filterable: true,
+  legend: [
+    { key: "0", label: "75–100 · very clean", color: "var(--div-pos-2)" },
+    { key: "1", label: "60–74", color: "var(--div-pos-1)" },
+    { key: "2", label: "45–59", color: "var(--div-mid)" },
+    { key: "3", label: "30–44", color: "var(--div-neg-1)" },
+    { key: "4", label: "Under 30 · highly corrupt", color: "var(--div-neg-3)" },
+  ],
+  classify: c => (c.cpi == null ? null : c.cpi >= 75 ? "0" : c.cpi >= 60 ? "1" : c.cpi >= 45 ? "2" : c.cpi >= 30 ? "3" : "4"),
+  value: c => (c.cpi == null ? null : `${c.cpi} / 100`),
+  note: "Transparency International, 2025: how corrupt the public sector is seen to be by experts and business people. 0 = highly corrupt, 100 = very clean. Global average 42.",
+});
 MODES.push(bandMode({
   id: "urban", label: "Urbanisation", title: "Share of people living in cities and towns", field: "urban_pct",
   cuts: [30, 50, 70, 85],

@@ -1,6 +1,8 @@
 {
  "countries": {
   "AFG": {
+   "cpi": 16,
+   "democracy": 0.25,
    "english": "verylow",
    "english_score": 446,
    "gpi": 3.106,
@@ -12,6 +14,8 @@
    "median_age": 20.0
   },
   "AGO": {
+   "cpi": 32,
+   "democracy": 3.94,
    "english": "verylow",
    "english_score": 413,
    "gini": 51.3,
@@ -25,6 +29,8 @@
    "median_age": 16.3
   },
   "ALB": {
+   "cpi": 39,
+   "democracy": 6.2,
    "english": "moderate",
    "english_score": 532,
    "gini": 29.4,
@@ -47,6 +53,8 @@
    "pm25": 4.3
   },
   "ARE": {
+   "cpi": 69,
+   "democracy": 3.18,
    "english": "low",
    "english_score": 487,
    "gini": 26.4,
@@ -61,6 +69,8 @@
    "pm25": 36.4
   },
   "ARG": {
+   "cpi": 36,
+   "democracy": 6.89,
    "english": "high",
    "english_score": 575,
    "gini": 42.4,
@@ -75,6 +85,8 @@
    "pm25": 7.7
   },
   "ARM": {
+   "cpi": 46,
+   "democracy": 5.35,
    "english": "moderate",
    "english_score": 515,
    "gini": 27.4,
@@ -97,6 +109,8 @@
    "median_age": 33.9
   },
   "AUS": {
+   "cpi": 76,
+   "democracy": 8.85,
    "english": "native",
    "gini": 33.8,
    "gini_year": 2020,
@@ -110,6 +124,8 @@
    "pm25": 4.4
   },
   "AUT": {
+   "cpi": 69,
+   "democracy": 8.42,
    "english": "veryhigh",
    "english_score": 616,
    "gini": 31.2,
@@ -124,6 +140,8 @@
    "pm25": 10.4
   },
   "AZE": {
+   "cpi": 30,
+   "democracy": 2.8,
    "english": "low",
    "english_score": 454,
    "gini": 26.6,
@@ -138,6 +156,8 @@
    "pm25": 16.4
   },
   "BDI": {
+   "cpi": 17,
+   "democracy": 2.13,
    "gini": 37.5,
    "gini_year": 2020,
    "gpi": 2.417,
@@ -149,6 +169,8 @@
    "median_age": 18.4
   },
   "BEL": {
+   "cpi": 69,
+   "democracy": 7.77,
    "english": "veryhigh",
    "english_score": 608,
    "gini": 26.8,
@@ -163,6 +185,8 @@
    "pm25": 9.3
   },
   "BEN": {
+   "cpi": 45,
+   "democracy": 4.26,
    "english": "verylow",
    "english_score": 406,
    "gini": 34.4,
@@ -177,6 +201,8 @@
    "pm25": 14.4
   },
   "BFA": {
+   "cpi": 40,
+   "democracy": 2.55,
    "gini": 37.4,
    "gini_year": 2021,
    "gpi": 2.882,
@@ -188,6 +214,8 @@
    "median_age": 18.7
   },
   "BGD": {
+   "cpi": 24,
+   "democracy": 4.27,
    "english": "moderate",
    "english_score": 506,
    "gini": 30.9,
@@ -202,6 +230,8 @@
    "pm25": 66.1
   },
   "BGR": {
+   "cpi": 40,
+   "democracy": 6.34,
    "english": "high",
    "english_score": 594,
    "gini": 39.5,
@@ -216,6 +246,8 @@
    "pm25": 12.7
   },
   "BHR": {
+   "cpi": 50,
+   "democracy": 2.45,
    "gpi": 2.131,
    "gpi_rank": 108,
    "hdi": 0.911,
@@ -226,6 +258,7 @@
    "pm25": 35.9
   },
   "BHS": {
+   "cpi": 64,
    "english": "native",
    "hdi": 0.848,
    "lgbt": 30,
@@ -234,6 +267,8 @@
    "median_age": 30.7
   },
   "BIH": {
+   "cpi": 34,
+   "democracy": 5.23,
    "english": "high",
    "english_score": 591,
    "gini": 30.3,
@@ -248,6 +283,8 @@
    "pm25": 23.4
   },
   "BLR": {
+   "cpi": 31,
+   "democracy": 1.99,
    "english": "moderate",
    "english_score": 533,
    "gini": 24.4,
@@ -261,6 +298,7 @@
    "median_age": 42.1
   },
   "BLZ": {
+   "cpi": 36,
    "english": "native",
    "gini": 39.9,
    "gini_year": 2018,
@@ -271,6 +309,8 @@
    "median_age": 26.8
   },
   "BOL": {
+   "cpi": 28,
+   "democracy": 5.38,
    "english": "moderate",
    "english_score": 521,
    "gini": 40.9,
@@ -285,6 +325,8 @@
    "pm25": 6.4
   },
   "BRA": {
+   "cpi": 35,
+   "democracy": 6.76,
    "english": "low",
    "english_score": 482,
    "gini": 50.3,
@@ -299,6 +341,7 @@
    "pm25": 10.0
   },
   "BRB": {
+   "cpi": 68,
    "english": "native",
    "gini": 34.1,
    "gini_year": 2016,
@@ -310,12 +353,15 @@
    "pm25": 2.6
   },
   "BRN": {
+   "cpi": 63,
    "hdi": 0.892,
    "lgbt": 4,
    "lgbt_legal": 4,
    "median_age": 32.3
   },
   "BTN": {
+   "cpi": 71,
+   "democracy": 5.65,
    "english": "low",
    "english_score": 473,
    "gini": 28.5,
@@ -329,6 +375,8 @@
    "median_age": 30.7
   },
   "BWA": {
+   "cpi": 58,
+   "democracy": 7.63,
    "english": "native",
    "english_official": true,
    "gini": 54.9,
@@ -342,6 +390,8 @@
    "median_age": 27.1
   },
   "CAF": {
+   "cpi": 24,
+   "democracy": 1.18,
    "gini": 43.0,
    "gini_year": 2021,
    "gpi": 2.906,
@@ -352,6 +402,8 @@
    "median_age": 20.4
   },
   "CAN": {
+   "cpi": 75,
+   "democracy": 9.08,
    "english": "native",
    "gini": 31.5,
    "gini_year": 2022,
@@ -365,6 +417,8 @@
    "pm25": 7.4
   },
   "CHE": {
+   "cpi": 80,
+   "democracy": 9.32,
    "english": "high",
    "english_score": 564,
    "gini": 33.5,
@@ -379,6 +433,8 @@
    "pm25": 9.7
   },
   "CHL": {
+   "cpi": 63,
+   "democracy": 7.97,
    "english": "moderate",
    "english_score": 517,
    "gini": 43.0,
@@ -393,6 +449,8 @@
    "pm25": 17.2
   },
   "CHN": {
+   "cpi": 43,
+   "democracy": 2.24,
    "english": "low",
    "english_score": 464,
    "gini": 36.0,
@@ -407,6 +465,8 @@
    "pm25": 29.6
   },
   "CIV": {
+   "cpi": 43,
+   "democracy": 4.24,
    "english": "verylow",
    "english_score": 393,
    "gini": 35.3,
@@ -421,6 +481,8 @@
    "pm25": 15.8
   },
   "CMR": {
+   "cpi": 26,
+   "democracy": 2.56,
    "english": "verylow",
    "english_score": 445,
    "gini": 42.2,
@@ -435,6 +497,8 @@
    "pm25": 21.0
   },
   "COD": {
+   "cpi": 20,
+   "democracy": 1.92,
    "english": "verylow",
    "english_score": 400,
    "gini": 44.7,
@@ -449,6 +513,8 @@
    "pm25": 50.2
   },
   "COG": {
+   "cpi": 23,
+   "democracy": 2.79,
    "gini": 48.9,
    "gini_year": 2011,
    "gpi": 2.256,
@@ -460,6 +526,8 @@
    "median_age": 20.7
   },
   "COL": {
+   "cpi": 37,
+   "democracy": 6.04,
    "english": "low",
    "english_score": 480,
    "gini": 54.4,
@@ -474,6 +542,8 @@
    "pm25": 11.1
   },
   "COM": {
+   "cpi": 20,
+   "democracy": 2.81,
    "gini": 30.3,
    "gini_year": 2024,
    "hdi": 0.621,
@@ -483,6 +553,8 @@
    "median_age": 22.7
   },
   "CPV": {
+   "cpi": 62,
+   "democracy": 7.58,
    "gini": 42.4,
    "gini_year": 2015,
    "hdi": 0.703,
@@ -492,6 +564,8 @@
    "median_age": 28.8
   },
   "CRI": {
+   "cpi": 56,
+   "democracy": 8.29,
    "english": "moderate",
    "english_score": 516,
    "gini": 45.5,
@@ -506,6 +580,8 @@
    "pm25": 6.1
   },
   "CUB": {
+   "cpi": 40,
+   "democracy": 2.58,
    "english": "moderate",
    "english_score": 515,
    "gpi": 2.139,
@@ -523,6 +599,8 @@
    "lgbt_opinion": 36
   },
   "CYP": {
+   "cpi": 55,
+   "democracy": 7.45,
    "english": "moderate",
    "english_score": 537,
    "gini": 31.8,
@@ -537,6 +615,8 @@
    "pm25": 11.8
   },
   "CZE": {
+   "cpi": 59,
+   "democracy": 8.15,
    "english": "high",
    "english_score": 582,
    "gini": 25.7,
@@ -551,6 +631,8 @@
    "pm25": 13.0
   },
   "DEU": {
+   "cpi": 77,
+   "democracy": 8.73,
    "english": "veryhigh",
    "english_score": 615,
    "gini": 33.7,
@@ -565,6 +647,8 @@
    "pm25": 9.4
   },
   "DJI": {
+   "cpi": 31,
+   "democracy": 2.7,
    "gini": 41.6,
    "gini_year": 2017,
    "gpi": 2.098,
@@ -576,6 +660,7 @@
    "pm25": 18.8
   },
   "DMA": {
+   "cpi": 60,
    "english": "native",
    "hdi": 0.769,
    "lgbt": 32,
@@ -584,6 +669,8 @@
    "median_age": 37.0
   },
   "DNK": {
+   "cpi": 89,
+   "democracy": 9.42,
    "english": "veryhigh",
    "english_score": 611,
    "gini": 29.9,
@@ -598,6 +685,8 @@
    "pm25": 8.2
   },
   "DOM": {
+   "cpi": 37,
+   "democracy": 6.75,
    "english": "moderate",
    "english_score": 503,
    "gini": 39.0,
@@ -611,6 +700,8 @@
    "median_age": 29.2
   },
   "DZA": {
+   "cpi": 34,
+   "democracy": 3.55,
    "english": "low",
    "english_score": 468,
    "gini": 27.6,
@@ -625,6 +716,8 @@
    "pm25": 12.5
   },
   "ECU": {
+   "cpi": 33,
+   "democracy": 5.2,
    "english": "low",
    "english_score": 466,
    "gini": 45.9,
@@ -639,6 +732,8 @@
    "pm25": 7.3
   },
   "EGY": {
+   "cpi": 30,
+   "democracy": 2.79,
    "english": "low",
    "english_score": 459,
    "gini": 28.5,
@@ -653,6 +748,8 @@
    "pm25": 40.6
   },
   "ERI": {
+   "cpi": 13,
+   "democracy": 1.97,
    "english": "native",
    "english_official": true,
    "gpi": 2.412,
@@ -663,6 +760,8 @@
    "median_age": 21.3
   },
   "ESP": {
+   "cpi": 55,
+   "democracy": 8.2,
    "english": "moderate",
    "english_score": 540,
    "gini": 33.4,
@@ -677,6 +776,8 @@
    "pm25": 9.1
   },
   "EST": {
+   "cpi": 76,
+   "democracy": 8.07,
    "english": "high",
    "english_score": 561,
    "gini": 30.7,
@@ -691,6 +792,8 @@
    "pm25": 4.9
   },
   "ETH": {
+   "cpi": 38,
+   "democracy": 3.13,
    "english": "low",
    "english_score": 499,
    "gini": 31.1,
@@ -705,6 +808,8 @@
    "pm25": 22.4
   },
   "FIN": {
+   "cpi": 88,
+   "democracy": 9.37,
    "english": "veryhigh",
    "english_score": 603,
    "gini": 27.4,
@@ -719,6 +824,8 @@
    "pm25": 5.2
   },
   "FJI": {
+   "cpi": 55,
+   "democracy": 5.39,
    "english": "native",
    "gini": 30.7,
    "gini_year": 2019,
@@ -728,6 +835,8 @@
    "median_age": 31.6
   },
   "FRA": {
+   "cpi": 66,
+   "democracy": 8.05,
    "english": "moderate",
    "english_score": 539,
    "gini": 31.8,
@@ -751,6 +860,8 @@
    "median_age": 28.2
   },
   "GAB": {
+   "cpi": 29,
+   "democracy": 3.49,
    "gini": 38.0,
    "gini_year": 2017,
    "gpi": 2.086,
@@ -763,6 +874,8 @@
    "pm25": 8.3
   },
   "GBR": {
+   "cpi": 70,
+   "democracy": 8.34,
    "english": "native",
    "gini": 32.4,
    "gini_year": 2021,
@@ -776,6 +889,8 @@
    "pm25": 8.7
   },
   "GEO": {
+   "cpi": 50,
+   "democracy": 4.36,
    "english": "moderate",
    "english_score": 541,
    "gini": 33.9,
@@ -790,6 +905,8 @@
    "pm25": 16.9
   },
   "GHA": {
+   "cpi": 43,
+   "democracy": 6.24,
    "english": "native",
    "gini": 43.5,
    "gini_year": 2016,
@@ -803,6 +920,8 @@
    "pm25": 21.3
   },
   "GIN": {
+   "cpi": 26,
+   "democracy": 2.15,
    "gini": 29.6,
    "gini_year": 2018,
    "gpi": 2.22,
@@ -815,6 +934,8 @@
    "pm25": 20.0
   },
   "GMB": {
+   "cpi": 37,
+   "democracy": 4.47,
    "english": "native",
    "gini": 38.8,
    "gini_year": 2020,
@@ -828,6 +949,8 @@
    "pm25": 27.7
   },
   "GNB": {
+   "cpi": 21,
+   "democracy": 1.37,
    "gini": 33.4,
    "gini_year": 2021,
    "gpi": 2.012,
@@ -839,6 +962,8 @@
    "median_age": 18.4
   },
   "GNQ": {
+   "cpi": 15,
+   "democracy": 1.92,
    "gini": 38.5,
    "gini_year": 2022,
    "gpi": 1.729,
@@ -849,6 +974,8 @@
    "median_age": 22.1
   },
   "GRC": {
+   "cpi": 50,
+   "democracy": 8.07,
    "english": "high",
    "english_score": 592,
    "gini": 33.4,
@@ -863,6 +990,7 @@
    "pm25": 14.9
   },
   "GRD": {
+   "cpi": 56,
    "english": "native",
    "gini": 43.8,
    "gini_year": 2018,
@@ -874,6 +1002,8 @@
    "pm25": 4.7
   },
   "GTM": {
+   "cpi": 26,
+   "democracy": 4.65,
    "english": "moderate",
    "english_score": 510,
    "gini": 45.2,
@@ -888,6 +1018,8 @@
    "pm25": 13.0
   },
   "GUY": {
+   "cpi": 40,
+   "democracy": 6.09,
    "english": "native",
    "gini": 45.1,
    "gini_year": 1998,
@@ -901,6 +1033,8 @@
    "pm25": 13.2
   },
   "HND": {
+   "cpi": 22,
+   "democracy": 4.87,
    "english": "high",
    "english_score": 553,
    "gini": 45.7,
@@ -915,6 +1049,8 @@
    "pm25": 6.3
   },
   "HRV": {
+   "cpi": 47,
+   "democracy": 6.5,
    "english": "veryhigh",
    "english_score": 617,
    "gini": 30.1,
@@ -929,6 +1065,8 @@
    "pm25": 13.4
   },
   "HTI": {
+   "cpi": 16,
+   "democracy": 2.81,
    "english": "verylow",
    "english_score": 444,
    "gini": 41.1,
@@ -942,6 +1080,8 @@
    "median_age": 25.0
   },
   "HUN": {
+   "cpi": 40,
+   "democracy": 6.58,
    "english": "high",
    "english_score": 590,
    "gini": 30.6,
@@ -956,6 +1096,8 @@
    "pm25": 12.7
   },
   "IDN": {
+   "cpi": 34,
+   "democracy": 6.37,
    "english": "low",
    "english_score": 471,
    "gini": 34.4,
@@ -970,6 +1112,8 @@
    "pm25": 30.0
   },
   "IND": {
+   "cpi": 39,
+   "democracy": 6.96,
    "english": "low",
    "english_score": 484,
    "gini": 23.0,
@@ -984,6 +1128,8 @@
    "pm25": 48.9
   },
   "IRL": {
+   "cpi": 76,
+   "democracy": 9.33,
    "english": "native",
    "gini": 29.0,
    "gini_year": 2023,
@@ -997,6 +1143,8 @@
    "pm25": 6.8
   },
   "IRN": {
+   "cpi": 23,
+   "democracy": 1.96,
    "english": "low",
    "english_score": 492,
    "gini": 35.9,
@@ -1011,6 +1159,8 @@
    "pm25": 28.1
   },
   "IRQ": {
+   "cpi": 28,
+   "democracy": 3.13,
    "english": "verylow",
    "english_score": 406,
    "gini": 29.8,
@@ -1025,6 +1175,8 @@
    "pm25": 38.1
   },
   "ISL": {
+   "cpi": 77,
+   "democracy": 9.38,
    "gini": 26.8,
    "gini_year": 2019,
    "gpi": 1.161,
@@ -1037,6 +1189,8 @@
    "pm25": 3.7
   },
   "ISR": {
+   "cpi": 62,
+   "democracy": 7.8,
    "english": "moderate",
    "english_score": 524,
    "gini": 38.3,
@@ -1051,6 +1205,8 @@
    "pm25": 16.6
   },
   "ITA": {
+   "cpi": 53,
+   "democracy": 7.58,
    "english": "moderate",
    "english_score": 513,
    "gini": 34.3,
@@ -1065,6 +1221,8 @@
    "pm25": 13.3
   },
   "JAM": {
+   "cpi": 44,
+   "democracy": 6.74,
    "english": "native",
    "gini": 39.9,
    "gini_year": 2021,
@@ -1077,6 +1235,8 @@
    "median_age": 30.9
   },
   "JOR": {
+   "cpi": 50,
+   "democracy": 3.28,
    "english": "verylow",
    "english_score": 426,
    "gini": 33.7,
@@ -1091,6 +1251,8 @@
    "pm25": 14.8
   },
   "JPN": {
+   "cpi": 71,
+   "democracy": 8.85,
    "english": "verylow",
    "english_score": 446,
    "gini": 32.3,
@@ -1105,6 +1267,8 @@
    "pm25": 9.8
   },
   "KAZ": {
+   "cpi": 38,
+   "democracy": 2.91,
    "english": "verylow",
    "english_score": 417,
    "gini": 29.2,
@@ -1119,6 +1283,8 @@
    "pm25": 23.4
   },
   "KEN": {
+   "cpi": 30,
+   "democracy": 5.05,
    "english": "high",
    "english_score": 593,
    "gini": 38.5,
@@ -1133,6 +1299,8 @@
    "pm25": 13.5
   },
   "KGZ": {
+   "cpi": 26,
+   "democracy": 3.27,
    "english": "verylow",
    "english_score": 443,
    "gini": 27.5,
@@ -1147,6 +1315,8 @@
    "pm25": 29.7
   },
   "KHM": {
+   "cpi": 20,
+   "democracy": 2.7,
    "english": "verylow",
    "english_score": 390,
    "gpi": 2.075,
@@ -1177,6 +1347,8 @@
    "median_age": 38.6
   },
   "KOR": {
+   "cpi": 63,
+   "democracy": 7.75,
    "english": "moderate",
    "english_score": 522,
    "gini": 32.9,
@@ -1191,6 +1363,8 @@
    "pm25": 17.1
   },
   "KWT": {
+   "cpi": 46,
+   "democracy": 2.78,
    "english": "low",
    "english_score": 455,
    "gpi": 1.813,
@@ -1203,6 +1377,8 @@
    "pm25": 45.7
   },
   "LAO": {
+   "cpi": 34,
+   "democracy": 1.71,
    "english": "low",
    "english_score": 461,
    "gini": 34.7,
@@ -1217,6 +1393,8 @@
    "pm25": 22.6
   },
   "LBN": {
+   "cpi": 23,
+   "democracy": 3.81,
    "english": "low",
    "english_score": 477,
    "gini": 35.5,
@@ -1230,6 +1408,8 @@
    "median_age": 36.3
   },
   "LBR": {
+   "cpi": 28,
+   "democracy": 5.57,
    "english": "native",
    "gini": 35.3,
    "gini_year": 2016,
@@ -1242,6 +1422,8 @@
    "median_age": 19.9
   },
   "LBY": {
+   "cpi": 13,
+   "democracy": 2.31,
    "english": "verylow",
    "english_score": 395,
    "gpi": 2.361,
@@ -1254,6 +1436,7 @@
    "pm25": 24.4
   },
   "LCA": {
+   "cpi": 59,
    "english": "native",
    "gini": 43.7,
    "gini_year": 2015,
@@ -1271,6 +1454,8 @@
    "median_age": 44.2
   },
   "LKA": {
+   "cpi": 35,
+   "democracy": 6.57,
    "english": "low",
    "english_score": 486,
    "gini": 37.7,
@@ -1285,6 +1470,8 @@
    "pm25": 18.9
   },
   "LSO": {
+   "cpi": 37,
+   "democracy": 6.23,
    "english": "native",
    "english_official": true,
    "gini": 44.9,
@@ -1298,6 +1485,8 @@
    "median_age": 23.9
   },
   "LTU": {
+   "cpi": 65,
+   "democracy": 7.55,
    "english": "moderate",
    "english_score": 543,
    "gini": 36.0,
@@ -1312,6 +1501,8 @@
    "pm25": 10.5
   },
   "LUX": {
+   "cpi": 78,
+   "democracy": 9.08,
    "gini": 33.6,
    "gini_year": 2023,
    "hdi": 0.938,
@@ -1322,6 +1513,8 @@
    "pm25": 7.4
   },
   "LVA": {
+   "cpi": 60,
+   "democracy": 7.73,
    "english": "high",
    "english_score": 599,
    "gini": 34.0,
@@ -1336,6 +1529,8 @@
    "pm25": 10.5
   },
   "MAR": {
+   "cpi": 39,
+   "democracy": 4.97,
    "english": "low",
    "english_score": 492,
    "gini": 39.5,
@@ -1356,6 +1551,8 @@
    "median_age": 56.9
   },
   "MDA": {
+   "cpi": 42,
+   "democracy": 5.86,
    "english": "moderate",
    "english_score": 531,
    "gini": 26.8,
@@ -1370,6 +1567,8 @@
    "pm25": 15.7
   },
   "MDG": {
+   "cpi": 25,
+   "democracy": 5.06,
    "english": "low",
    "english_score": 457,
    "gini": 36.8,
@@ -1384,6 +1583,7 @@
    "pm25": 14.0
   },
   "MDV": {
+   "cpi": 39,
    "gini": 29.3,
    "gini_year": 2019,
    "hdi": 0.78,
@@ -1394,6 +1594,8 @@
    "pm25": 8.8
   },
   "MEX": {
+   "cpi": 27,
+   "democracy": 5.4,
    "english": "verylow",
    "english_score": 440,
    "gini": 42.6,
@@ -1418,6 +1620,8 @@
    "median_age": 25.5
   },
   "MKD": {
+   "cpi": 40,
+   "democracy": 6.28,
    "english": "high",
    "english_score": 595,
    "gini": 33.5,
@@ -1432,6 +1636,8 @@
    "pm25": 21.2
   },
   "MLI": {
+   "cpi": 28,
+   "democracy": 2.4,
    "english": "verylow",
    "english_score": 408,
    "gini": 35.7,
@@ -1445,6 +1651,8 @@
    "median_age": 16.4
   },
   "MLT": {
+   "cpi": 49,
+   "democracy": 7.93,
    "english": "native",
    "english_official": true,
    "gini": 31.8,
@@ -1457,6 +1665,8 @@
    "pm25": 8.9
   },
   "MMR": {
+   "cpi": 16,
+   "democracy": 0.96,
    "english": "verylow",
    "english_score": 444,
    "gini": 30.7,
@@ -1471,6 +1681,8 @@
    "pm25": 23.5
   },
   "MNE": {
+   "cpi": 46,
+   "democracy": 6.73,
    "gini": 34.3,
    "gini_year": 2021,
    "gpi": 1.672,
@@ -1483,6 +1695,8 @@
    "pm25": 16.5
   },
   "MNG": {
+   "cpi": 31,
+   "democracy": 6.5,
    "english": "verylow",
    "english_score": 447,
    "gini": 31.4,
@@ -1497,6 +1711,8 @@
    "pm25": 17.8
   },
   "MOZ": {
+   "cpi": 21,
+   "democracy": 3.38,
    "english": "low",
    "english_score": 465,
    "gini": 49.6,
@@ -1510,6 +1726,8 @@
    "median_age": 17.3
   },
   "MRT": {
+   "cpi": 30,
+   "democracy": 3.84,
    "gini": 32.0,
    "gini_year": 2019,
    "gpi": 2.184,
@@ -1521,6 +1739,8 @@
    "median_age": 22.1
   },
   "MUS": {
+   "cpi": 48,
+   "democracy": 8.23,
    "english": "native",
    "english_official": true,
    "gini": 36.8,
@@ -1534,6 +1754,8 @@
    "median_age": 39.6
   },
   "MWI": {
+   "cpi": 34,
+   "democracy": 6.1,
    "english": "low",
    "english_score": 465,
    "gini": 38.5,
@@ -1547,6 +1769,8 @@
    "median_age": 20.3
   },
   "MYS": {
+   "cpi": 52,
+   "democracy": 7.11,
    "english": "high",
    "english_score": 581,
    "gini": 40.7,
@@ -1561,6 +1785,8 @@
    "pm25": 16.0
   },
   "NAM": {
+   "cpi": 46,
+   "democracy": 6.48,
    "english": "native",
    "gini": 59.1,
    "gini_year": 2015,
@@ -1573,6 +1799,8 @@
    "median_age": 22.8
   },
   "NER": {
+   "cpi": 31,
+   "democracy": 1.95,
    "gini": 32.9,
    "gini_year": 2021,
    "gpi": 2.832,
@@ -1584,6 +1812,8 @@
    "median_age": 15.2
   },
   "NGA": {
+   "cpi": 26,
+   "democracy": 4.1,
    "english": "native",
    "gini": 33.9,
    "gini_year": 2022,
@@ -1597,6 +1827,8 @@
    "pm25": 23.4
   },
   "NIC": {
+   "cpi": 14,
+   "democracy": 1.97,
    "english": "moderate",
    "english_score": 512,
    "gini": 46.2,
@@ -1611,6 +1843,8 @@
    "pm25": 8.8
   },
   "NLD": {
+   "cpi": 78,
+   "democracy": 8.93,
    "english": "veryhigh",
    "english_score": 624,
    "gini": 25.7,
@@ -1625,6 +1859,8 @@
    "pm25": 9.7
   },
   "NOR": {
+   "cpi": 81,
+   "democracy": 9.81,
    "english": "veryhigh",
    "english_score": 613,
    "gini": 26.5,
@@ -1639,6 +1875,8 @@
    "pm25": 6.2
   },
   "NPL": {
+   "cpi": 34,
+   "democracy": 4.01,
    "english": "moderate",
    "english_score": 514,
    "gini": 30.0,
@@ -1663,6 +1901,8 @@
    "median_age": 27.8
   },
   "NZL": {
+   "cpi": 81,
+   "democracy": 9.62,
    "english": "native",
    "gpi": 1.343,
    "gpi_rank": 2,
@@ -1674,6 +1914,8 @@
    "pm25": 5.1
   },
   "OMN": {
+   "cpi": 52,
+   "democracy": 3.05,
    "english": "verylow",
    "english_score": 407,
    "gpi": 1.85,
@@ -1684,6 +1926,8 @@
    "median_age": 27.3
   },
   "PAK": {
+   "cpi": 28,
+   "democracy": 2.44,
    "english": "low",
    "english_score": 493,
    "gini": 33.5,
@@ -1698,6 +1942,8 @@
    "pm25": 67.3
   },
   "PAN": {
+   "cpi": 33,
+   "democracy": 7.04,
    "english": "low",
    "english_score": 491,
    "gini": 49.7,
@@ -1712,6 +1958,8 @@
    "pm25": 4.8
   },
   "PER": {
+   "cpi": 30,
+   "democracy": 5.88,
    "english": "moderate",
    "english_score": 519,
    "gini": 40.1,
@@ -1726,6 +1974,8 @@
    "pm25": 19.1
   },
   "PHL": {
+   "cpi": 32,
+   "democracy": 6.31,
    "english": "high",
    "english_score": 569,
    "gini": 39.3,
@@ -1749,6 +1999,8 @@
    "median_age": 35.3
   },
   "PNG": {
+   "cpi": 26,
+   "democracy": 5.9,
    "english": "native",
    "english_official": true,
    "gini": 41.9,
@@ -1761,6 +2013,8 @@
    "median_age": 21.7
   },
   "POL": {
+   "cpi": 52,
+   "democracy": 7.65,
    "english": "veryhigh",
    "english_score": 600,
    "gini": 28.5,
@@ -1775,6 +2029,8 @@
    "pm25": 15.4
   },
   "PRK": {
+   "cpi": 15,
+   "democracy": 1.08,
    "gpi": 2.845,
    "gpi_rank": 147,
    "lgbt": 37,
@@ -1782,6 +2038,8 @@
    "median_age": 35.9
   },
   "PRT": {
+   "cpi": 56,
+   "democracy": 8.28,
    "english": "veryhigh",
    "english_score": 612,
    "gini": 33.9,
@@ -1796,6 +2054,8 @@
    "pm25": 7.9
   },
   "PRY": {
+   "cpi": 24,
+   "democracy": 6.04,
    "english": "moderate",
    "english_score": 531,
    "gini": 44.2,
@@ -1810,6 +2070,7 @@
    "pm25": 10.4
   },
   "PSE": {
+   "democracy": 3.44,
    "english": "low",
    "english_score": 463,
    "gini": 36.4,
@@ -1824,6 +2085,8 @@
    "pm25": 17.4
   },
   "QAT": {
+   "cpi": 58,
+   "democracy": 3.17,
    "english": "low",
    "english_score": 469,
    "gini": 35.1,
@@ -1838,6 +2101,8 @@
    "pm25": 33.9
   },
   "ROU": {
+   "cpi": 45,
+   "democracy": 6.11,
    "english": "veryhigh",
    "english_score": 605,
    "gini": 29.8,
@@ -1852,6 +2117,8 @@
    "pm25": 15.4
   },
   "RUS": {
+   "cpi": 22,
+   "democracy": 2.03,
    "english": "moderate",
    "english_score": 521,
    "gini": 33.0,
@@ -1866,6 +2133,8 @@
    "pm25": 9.6
   },
   "RWA": {
+   "cpi": 58,
+   "democracy": 3.34,
    "english": "verylow",
    "english_score": 417,
    "gini": 39.4,
@@ -1880,6 +2149,8 @@
    "pm25": 34.5
   },
   "SAU": {
+   "cpi": 57,
+   "democracy": 2.08,
    "english": "verylow",
    "english_score": 404,
    "gpi": 2.067,
@@ -1892,6 +2163,8 @@
    "pm25": 28.9
   },
   "SDN": {
+   "cpi": 14,
+   "democracy": 1.46,
    "english": "verylow",
    "english_score": 421,
    "gini": 34.2,
@@ -1905,6 +2178,8 @@
    "median_age": 19.3
   },
   "SEN": {
+   "cpi": 46,
+   "democracy": 6.05,
    "english": "verylow",
    "english_score": 442,
    "gini": 36.2,
@@ -1919,6 +2194,8 @@
    "pm25": 21.8
   },
   "SGP": {
+   "cpi": 84,
+   "democracy": 6.18,
    "english": "native",
    "gpi": 1.435,
    "gpi_rank": 8,
@@ -1930,6 +2207,7 @@
    "pm25": 11.9
   },
   "SLB": {
+   "cpi": 44,
    "english": "native",
    "english_official": true,
    "gini": 37.1,
@@ -1940,6 +2218,8 @@
    "median_age": 25.2
   },
   "SLE": {
+   "cpi": 34,
+   "democracy": 4.44,
    "english": "native",
    "english_official": true,
    "gini": 35.7,
@@ -1953,6 +2233,8 @@
    "median_age": 19.4
   },
   "SLV": {
+   "cpi": 32,
+   "democracy": 4.57,
    "english": "moderate",
    "english_score": 523,
    "gini": 39.8,
@@ -1975,6 +2257,7 @@
    "pm25": 9.7
   },
   "SOM": {
+   "cpi": 9,
    "english": "verylow",
    "english_score": 399,
    "gpi": 2.973,
@@ -1985,6 +2268,8 @@
    "median_age": 19.1
   },
   "SRB": {
+   "cpi": 33,
+   "democracy": 6.3,
    "english": "high",
    "english_score": 579,
    "gini": 32.8,
@@ -1999,6 +2284,7 @@
    "pm25": 19.8
   },
   "SSD": {
+   "cpi": 9,
    "english": "native",
    "gini": 44.0,
    "gini_year": 2016,
@@ -2010,6 +2296,7 @@
    "median_age": 18.7
   },
   "STP": {
+   "cpi": 45,
    "gini": 40.7,
    "gini_year": 2017,
    "hdi": 0.642,
@@ -2019,6 +2306,8 @@
    "median_age": 20.8
   },
   "SUR": {
+   "cpi": 38,
+   "democracy": 7.03,
    "gini": 39.2,
    "gini_year": 2022,
    "hdi": 0.734,
@@ -2029,6 +2318,8 @@
    "pm25": 9.2
   },
   "SVK": {
+   "cpi": 48,
+   "democracy": 6.94,
    "english": "veryhigh",
    "english_score": 606,
    "gini": 23.8,
@@ -2043,6 +2334,8 @@
    "pm25": 12.7
   },
   "SVN": {
+   "cpi": 58,
+   "democracy": 7.82,
    "gini": 24.7,
    "gini_year": 2023,
    "gpi": 1.369,
@@ -2055,6 +2348,8 @@
    "pm25": 12.4
   },
   "SWE": {
+   "cpi": 80,
+   "democracy": 9.35,
    "english": "veryhigh",
    "english_score": 609,
    "gini": 29.3,
@@ -2069,6 +2364,8 @@
    "pm25": 5.5
   },
   "SWZ": {
+   "cpi": 23,
+   "democracy": 2.6,
    "english": "native",
    "english_official": true,
    "gini": 54.6,
@@ -2083,6 +2380,7 @@
    "pm25": 18.9
   },
   "SYC": {
+   "cpi": 68,
    "english": "native",
    "english_official": true,
    "gini": 32.1,
@@ -2094,6 +2392,8 @@
    "median_age": 38.7
   },
   "SYR": {
+   "cpi": 15,
+   "democracy": 1.37,
    "english": "low",
    "english_score": 456,
    "gini": 26.4,
@@ -2108,6 +2408,8 @@
    "pm25": 20.5
   },
   "TCD": {
+   "cpi": 22,
+   "democracy": 1.76,
    "gini": 37.4,
    "gini_year": 2022,
    "gpi": 2.769,
@@ -2120,6 +2422,8 @@
    "pm25": 53.6
   },
   "TGO": {
+   "cpi": 32,
+   "democracy": 2.88,
    "english": "verylow",
    "english_score": 397,
    "gini": 37.9,
@@ -2133,6 +2437,8 @@
    "median_age": 20.7
   },
   "THA": {
+   "cpi": 33,
+   "democracy": 6.59,
    "english": "verylow",
    "english_score": 402,
    "gini": 33.3,
@@ -2147,6 +2453,8 @@
    "pm25": 17.8
   },
   "TJK": {
+   "cpi": 19,
+   "democracy": 1.94,
    "english": "verylow",
    "english_score": 409,
    "gini": 36.1,
@@ -2160,6 +2468,8 @@
    "pm25": 57.3
   },
   "TKM": {
+   "cpi": 17,
+   "democracy": 1.54,
    "english": "low",
    "english_score": 456,
    "gini": 40.8,
@@ -2172,6 +2482,8 @@
    "median_age": 31.2
   },
   "TLS": {
+   "cpi": 44,
+   "democracy": 6.97,
    "gini": 28.7,
    "gini_year": 2014,
    "gpi": 1.681,
@@ -2193,6 +2505,8 @@
    "median_age": 25.9
   },
   "TTO": {
+   "cpi": 41,
+   "democracy": 7.09,
    "english": "native",
    "gini": 40.2,
    "gini_year": 1992,
@@ -2206,6 +2520,8 @@
    "pm25": 5.5
   },
   "TUN": {
+   "cpi": 39,
+   "democracy": 4.65,
    "english": "low",
    "english_score": 498,
    "gini": 33.7,
@@ -2219,6 +2535,8 @@
    "median_age": 34.4
   },
   "TUR": {
+   "cpi": 31,
+   "democracy": 4.26,
    "english": "low",
    "english_score": 488,
    "gini": 43.7,
@@ -2243,6 +2561,8 @@
    "median_age": 27.8
   },
   "TWN": {
+   "cpi": 68,
+   "democracy": 8.78,
    "gpi": 1.751,
    "gpi_rank": 42,
    "lgbt": 60,
@@ -2252,6 +2572,8 @@
    "pm25": 13.3
   },
   "TZA": {
+   "cpi": 40,
+   "democracy": 5.13,
    "english": "low",
    "english_score": 479,
    "gini": 40.5,
@@ -2266,6 +2588,8 @@
    "pm25": 17.5
   },
   "UGA": {
+   "cpi": 25,
+   "democracy": 4.31,
    "english": "native",
    "gini": 38.2,
    "gini_year": 2023,
@@ -2279,6 +2603,8 @@
    "pm25": 43.0
   },
   "UKR": {
+   "cpi": 36,
+   "democracy": 4.79,
    "english": "moderate",
    "english_score": 526,
    "gini": 25.6,
@@ -2293,6 +2619,8 @@
    "pm25": 9.8
   },
   "URY": {
+   "cpi": 73,
+   "democracy": 8.92,
    "english": "moderate",
    "english_score": 542,
    "gini": 40.0,
@@ -2307,6 +2635,8 @@
    "pm25": 11.5
   },
   "USA": {
+   "cpi": 64,
+   "democracy": 7.65,
    "english": "native",
    "gini": 41.8,
    "gini_year": 2024,
@@ -2320,6 +2650,8 @@
    "pm25": 7.3
   },
   "UZB": {
+   "cpi": 31,
+   "democracy": 2.1,
    "english": "verylow",
    "english_score": 439,
    "gini": 32.7,
@@ -2338,6 +2670,7 @@
    "lgbt_legal": 33
   },
   "VCT": {
+   "cpi": 63,
    "english": "native",
    "hdi": 0.807,
    "lgbt": 19,
@@ -2346,6 +2679,8 @@
    "median_age": 37.6
   },
   "VEN": {
+   "cpi": 10,
+   "democracy": 2.13,
    "english": "moderate",
    "english_score": 520,
    "gini": 44.7,
@@ -2359,6 +2694,8 @@
    "median_age": 31.0
   },
   "VNM": {
+   "cpi": 41,
+   "democracy": 2.62,
    "english": "moderate",
    "english_score": 500,
    "gini": 36.1,
@@ -2373,6 +2710,7 @@
    "pm25": 29.7
   },
   "VUT": {
+   "cpi": 47,
    "english": "native",
    "english_official": true,
    "gini": 32.3,
@@ -2394,6 +2732,7 @@
    "median_age": 27.4
   },
   "XKX": {
+   "cpi": 43,
    "gini": 38.3,
    "gini_year": 2022,
    "gpi": 1.83,
@@ -2405,6 +2744,8 @@
    "pm25": 11.5
   },
   "YEM": {
+   "cpi": 13,
+   "democracy": 1.95,
    "english": "verylow",
    "english_score": 402,
    "gini": 36.7,
@@ -2418,6 +2759,8 @@
    "median_age": 22.0
   },
   "ZAF": {
+   "cpi": 41,
+   "democracy": 7.16,
    "english": "veryhigh",
    "english_score": 602,
    "gini": 54.1,
@@ -2432,6 +2775,8 @@
    "pm25": 15.5
   },
   "ZMB": {
+   "cpi": 37,
+   "democracy": 5.82,
    "english": "high",
    "english_score": 573,
    "gini": 51.5,
@@ -2446,6 +2791,8 @@
    "pm25": 17.6
   },
   "ZWE": {
+   "cpi": 22,
+   "democracy": 2.98,
    "english": "veryhigh",
    "english_score": 602,
    "gini": 50.3,
@@ -2461,8 +2808,8 @@
   }
  },
  "meta": {
-  "asOf": "2026-12-08",
-  "source": "EF EPI 2025; Global Peace Index 2026; Equaldex Equality Index; IQAir World Air Quality Report 2025; CIA World Factbook 2024 median age; UNDP HDR 2026 (HDI 2025); World Bank Gini",
+  "asOf": "2026-12-10",
+  "source": "EF EPI 2025; Global Peace Index 2026; Equaldex Equality Index; IQAir World Air Quality Report 2025; CIA World Factbook 2024 median age; UNDP HDR 2026 (HDI 2025); World Bank Gini; TI CPI 2025; EIU Democracy Index 2025",
   "topic": "indices"
  }
 }

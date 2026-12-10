@@ -119,6 +119,8 @@ window.Card = (() => {
         ["GDP per capita", f(c.gdp_pc_usd, FMT.usd)],
         ["Income group", c.income ? esc(INCOME[c.income] || c.income) : null],
         ["Development (HDI)", f(c.hdi, v => v.toFixed(3) + (v >= 0.8 ? " · very high" : v >= 0.7 ? " · high" : v >= 0.55 ? " · medium" : " · low"))],
+        ["Democracy (EIU)", c.democracy == null ? null : esc(c.democracy.toFixed(2) + " / 10") + ` <span class="small">${REGIME(c.democracy)}</span>`],
+        ["Corruption (CPI)", c.cpi == null ? null : esc(c.cpi + " / 100") + ` <span class="small">100 = very clean</span>`],
         ["Inequality (Gini)", c.gini == null ? null : esc(c.gini.toFixed(1)) + ` <span class="small">${c.gini_year} survey</span>`],
         ["Inflation", f(c.inflation_pct, FMT.pct)],
         ["Unemployment", f(c.unemployment_pct, FMT.pct)],
