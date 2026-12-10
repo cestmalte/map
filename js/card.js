@@ -107,22 +107,27 @@ window.Card = (() => {
         ["Friendliness", c.friendly ? `<span title="${c.friendly} of 5">${dots(c.friendly)}</span><span class="estimate">Estimate</span>` : null],
       ];
     } },
+    { title: "Politics & society", rows: c => [
+        ["Democracy (EIU)", c.democracy == null ? null : esc(c.democracy.toFixed(2) + " / 10") + ` <span class="small">${REGIME(c.democracy)}</span>`],
+        ["Democracy over time", trendHtml("democracy", c) || null],
+        ["Corruption (CPI)", c.cpi == null ? null : esc(c.cpi + " / 100") + ` <span class="small">100 = very clean</span>`],
+        ["Corruption over time", trendHtml("cpi", c) || null],
+        ["Inequality (Gini)", c.gini == null ? null : esc(c.gini.toFixed(1)) + ` <span class="small">${c.gini_year} survey</span>`],
+    ] },
     { title: "Economy & population", rows: c => {
       const INCOME = { LIC: "Low income", LMC: "Lower-middle income", UMC: "Upper-middle income", HIC: "High income" };
       const f = (v, fn) => (v == null ? null : esc(fn(v)));
       return [
         ["Population", f(c.population, FMT.pop)],
+        ["Population over time", trendHtml("population", c) || null],
         ["Urban population", f(c.urban_pct, FMT.pct)],
         ["Median age", f(c.median_age, v => v.toFixed(1) + " years")],
         ["Aged 65+", f(c.age65_pct, FMT.pct)],
         ["Life expectancy", f(c.life_expectancy, v => v.toFixed(1) + " years")],
         ["GDP per capita", f(c.gdp_pc_usd, FMT.usd)],
+        ["GDP per capita over time", trendHtml("gdp_pc", c) || null],
         ["Income group", c.income ? esc(INCOME[c.income] || c.income) : null],
         ["Development (HDI)", f(c.hdi, v => v.toFixed(3) + (v >= 0.8 ? " · very high" : v >= 0.7 ? " · high" : v >= 0.55 ? " · medium" : " · low"))],
-        ["Democracy (EIU)", c.democracy == null ? null : esc(c.democracy.toFixed(2) + " / 10") + ` <span class="small">${REGIME(c.democracy)}</span>`],
-        ["Democracy since 2006", trendHtml(c.democracy_hist) || null],
-        ["Corruption (CPI)", c.cpi == null ? null : esc(c.cpi + " / 100") + ` <span class="small">100 = very clean</span>`],
-        ["Inequality (Gini)", c.gini == null ? null : esc(c.gini.toFixed(1)) + ` <span class="small">${c.gini_year} survey</span>`],
         ["Inflation", f(c.inflation_pct, FMT.pct)],
         ["Unemployment", f(c.unemployment_pct, FMT.pct)],
         ["Area", f(c.area_km2, v => FMT.int(v) + " km²")],
@@ -163,24 +168,54 @@ window.Card = (() => {
     return `<details class="religion"><summary>${head}</summary><ul>${rows}</ul><span class="small">Pew Research Center, 2020 estimates</span></details>`;
   }
 
-  // Small line chart of the EIU Democracy Index over the years (like Our World in Data's chart)
-  function trendHtml(h) {
-    if (!h || h.length < 2) return "";
-    const W = 320, H = 80, L = 18, R = 8, T = 6, B = 16;
+  // ---- Trend charts (card + hover tooltip) -------------------------------
+  // Series live in data/history.json (window.HISTORY); TRENDS says how to draw each.
+  const TRENDS = {
+    democracy: { title: "Democracy", min: 0, max: 10, guides: [4, 6, 8], fmt: v => v.toFixed(2),
+      guideNote: "dotted lines: hybrid (4), flawed (6), full democracy (8)" },
+    cpi: { title: "Corruption", min: 0, max: 100, guides: [30, 50, 70], fmt: v => String(v),
+      guideNote: "higher = cleaner" },
+    gdp_pc: { title: "GDP per capita", min: 0, fmt: v => FMT.usd(v), pct: true },
+    population: { title: "Population", min: 0, fmt: v => FMT.pop(v), pct: true },
+  };
+  function series(key, c) { return window.HISTORY?.series?.[key]?.[c.id] || null; }
+  function changeText(key, h) {
+    const t = TRENDS[key], [y0, a] = h[0], b = h[h.length - 1][1];
+    if (t.pct) { const p = (b / a - 1) * 100; return `${p >= 0 ? "+" : "−"}${Math.abs(p).toFixed(0)}% since ${y0}`; }
+    const d = b - a;
+    return `${d >= 0 ? "+" : "−"}${t.fmt(Math.abs(d))} since ${y0}`;
+  }
+  // small: no axis labels, for the tooltip
+  function chartSvg(key, h, { small = false } = {}) {
+    const t = TRENDS[key];
+    const W = small ? 170 : 320, H = small ? 40 : 80, L = small ? 2 : 18, R = small ? 4 : 8, T = 5, B = small ? 4 : 16;
     const y0 = h[0][0], y1 = h[h.length - 1][0];
-    const x = yr => L + (yr - y0) / (y1 - y0) * (W - L - R);
-    const y = v => T + (10 - v) / 10 * (H - T - B);
-    const guides = [[8, "Full"], [6, "Flawed"], [4, "Hybrid"]].map(([v]) =>
-      `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" class="trend-guide"/><text x="${L - 4}" y="${y(v) + 3}" class="trend-tick" text-anchor="end">${v}</text>`).join("");
+    let max = t.max ?? d3.max(h, d => d[1]) * 1.08, min = t.min ?? 0;
+    if (small) {  // the tooltip zooms in on the data so small changes stay visible
+      const [lo, hi] = d3.extent(h, d => d[1]), span = Math.max(hi - lo, (t.max ?? hi) * 0.08);
+      min = Math.max(t.min ?? -Infinity, lo - span * 0.25); max = Math.min(t.max ?? Infinity, hi + span * 0.25);
+    }
+    const x = yr => L + (yr - y0) / (y1 - y0 || 1) * (W - L - R);
+    const y = v => T + (max - v) / (max - min) * (H - T - B);
+    const guides = (t.guides || []).filter(v => v > min && v < max).map(v =>
+      `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" class="trend-guide"/>` +
+      (small ? "" : `<text x="${L - 4}" y="${y(v) + 3}" class="trend-tick" text-anchor="end">${v}</text>`)).join("");
     const pts = h.map(([yr, v]) => `${x(yr).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
-    const dots = h.map(([yr, v]) => `<circle cx="${x(yr).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${yr === y1 ? 3 : 1.6}" class="trend-dot"><title>${yr}: ${v.toFixed(2)}</title></circle>`).join("");
-    const first = h[0][1], last = h[h.length - 1][1], d = last - first;
-    const change = `${d >= 0 ? "+" : "−"}${Math.abs(d).toFixed(2)} since ${y0}`;
-    return `<div class="trend"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Democracy Index ${y0} to ${y1}">` +
-      guides +
-      `<polyline points="${pts}" class="trend-line"/>${dots}` +
-      `<text x="${L}" y="${H - 3}" class="trend-tick">${y0}</text><text x="${W - R}" y="${H - 3}" class="trend-tick" text-anchor="end">${y1}</text>` +
-      `</svg><span class="small">${change} · dotted lines: hybrid (4), flawed (6), full democracy (8). Hover a dot for the year</span></div>`;
+    const dots = h.map(([yr, v]) => `<circle cx="${x(yr).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${yr === y1 ? 3 : small ? 0 : 1.6}" class="trend-dot"><title>${yr}: ${esc(t.fmt(v))}</title></circle>`).join("");
+    const axis = small ? "" : `<text x="${L}" y="${H - 3}" class="trend-tick">${y0}</text><text x="${W - R}" y="${H - 3}" class="trend-tick" text-anchor="end">${y1}</text>`;
+    return `<svg viewBox="0 0 ${W} ${H}" class="${small ? "spark" : ""}" role="img" aria-label="${t.title} ${y0} to ${y1}">${guides}<polyline points="${pts}" class="trend-line"/>${dots}${axis}</svg>`;
+  }
+  function trendHtml(key, c) {
+    const h = series(key, c);
+    if (!h || h.length < 2) return "";
+    const t = TRENDS[key];
+    return `<div class="trend">${chartSvg(key, h)}<span class="small">${changeText(key, h)}${t.guideNote ? " · " + t.guideNote : ""}. Hover a dot for the year.</span></div>`;
+  }
+  // used by the map tooltip: the trend behind the current colour mode
+  function trendTooltip(key, c) {
+    const h = key && series(key, c);
+    if (!h || h.length < 2) return "";
+    return `<div class="tt-trend">${chartSvg(key, h, { small: true })}<span class="tt-value">${h[0][0]}–${h[h.length - 1][0]}: ${changeText(key, h)}</span></div>`;
   }
 
   // map2 sets window.FR to add French twins to headings, like the homepage
@@ -204,5 +239,5 @@ window.Card = (() => {
       </div>`;
   }
 
-  return { render, esc, kv, SECTIONS, fmtDate };
+  return { render, esc, kv, SECTIONS, fmtDate, trendTooltip, TRENDS };
 })();

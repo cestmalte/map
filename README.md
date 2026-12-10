@@ -18,6 +18,7 @@ Colour the world by visa needs, risk, budget and more; click a country for its c
 | `build_practical.py` | Plug types, voltage, driving side |
 | `build_research.py` | Researched estimates: language family, religion, daily budget, tipping, friendliness (`data/input/research.csv`) |
 | `build_health.py` | Vaccines and malaria (CDC destination pages, `data/input/cdc-vaccines.txt`) |
+| `build_history.py` | Yearly series for the trend charts (democracy, corruption, GDP per capita, population) into `data/history.json` |
 | `merge.py` | Combines `data/parts/*.json` into `data/countries.json`, which the site loads |
 
 Yearly refresh (optional): run the scripts above in order, then `merge.py`. Inputs that come from
@@ -45,3 +46,7 @@ Researched estimate in `data/input/motorbike.csv` (overrides with notes); other 
 ## map2
 
 The homepage-styled variant lives at cestmalte.eu/map2, in the website repo (cestmalte/cestmalte.github.io, folder `map2/`). It loads JS, CSS and data from /map/, so data changes here show up in both. `map2/index.html` here only redirects to /map2/.
+
+## Trip finder and shareable links
+
+The Trip finder (header button) combines conditions (visa, Auswärtiges Amt, budget, temperature in a month, plugs, English, peace rank, visited) and dims every country that fails one. The URL hash holds the whole view (mode, month, country, legend highlight, `t_*` trip filters), so the Share button just copies it.

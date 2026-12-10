@@ -166,3 +166,28 @@ details.religion li { display: grid; grid-template-columns: 1fr 60px 34px; gap: 
 .trend-dot { fill: currentColor; }
 .trend-guide { stroke: currentColor; stroke-opacity: .15; stroke-dasharray: 2 3; }
 .trend-tick { font-size: 9px; fill: currentColor; fill-opacity: .55; }
+
+/* Header buttons */
+.btn { font: inherit; padding: 5px 10px; border: 1px solid var(--rule); border-radius: var(--radius-sm); background: var(--panel); color: var(--ink); cursor: pointer; }
+.btn:hover { background: var(--paper); }
+.btn.on { border-color: var(--ink); font-weight: 600; }
+button.link { font: inherit; background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+
+/* Trip finder panel */
+.trip { position: absolute; top: 12px; right: 12px; z-index: 5; width: 290px; max-height: calc(100% - 150px); overflow: auto;
+  background: var(--panel); border: 1px solid var(--rule); border-radius: var(--radius); padding: var(--s3); box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+.trip[hidden] { display: none; }
+.trip-head { display: flex; justify-content: space-between; align-items: center; }
+.trip h2 { font: 700 13px/1.3 var(--serif); font-variant: small-caps; letter-spacing: .02em; margin: 0; }
+.trip-close { background: none; border: 0; font-size: 18px; cursor: pointer; color: var(--muted); }
+.trip-row { display: grid; grid-template-columns: 1fr; gap: 2px; margin-top: var(--s2); font-size: 12px; color: var(--muted); }
+.trip-row select { font: inherit; font-size: 13px; color: var(--ink); width: 100%; }
+.trip-count { margin: var(--s3) 0 var(--s2); display: flex; gap: var(--s2); align-items: baseline; }
+.trip-list { list-style: none; margin: 0; padding: 0; columns: 1; font-size: 13px; }
+.trip-list li { display: flex; justify-content: space-between; gap: var(--s2); padding: 1px 0; }
+
+/* Trend sparkline in the tooltip */
+.tt-trend { margin-top: 4px; }
+.tt-trend svg.spark { display: block; width: 170px; height: 40px; color: var(--ink); }
+.btn, .control-label, .toggle { white-space: nowrap; }
+.tooltip { z-index: 10; }

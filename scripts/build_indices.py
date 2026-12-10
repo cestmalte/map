@@ -21,9 +21,6 @@ def main():
     hdi = {r(x[0]): float(x[1]) for x in read_pipe("hdi-2025.csv")}
     cpi = {r(x[0]): int(x[1]) for x in read_pipe("cpi-2025.csv")}
     eiu = {r(x[0]): float(x[1]) for x in read_pipe("eiu-democracy-2025.csv")}
-    eiu_rows = read_pipe("eiu-democracy-history.csv")
-    years = [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010, 2008, 2006]
-    eiu_hist = {r(x[0]): [[y, float(v)] for y, v in sorted(zip(years, x[1:])) if v not in ("", "-")] for x in eiu_rows}
     gini = {x[0]: (float(x[1]), int(x[2])) for x in read_pipe("gini-wb.csv")}
     basics = json.load(open(path("data", "parts", "basics.json"), encoding="utf-8"))["countries"]
     research = json.load(open(path("data", "parts", "research.json"), encoding="utf-8"))["countries"]
@@ -47,8 +44,6 @@ def main():
             o["cpi"] = cpi[cid]
         if cid in eiu:
             o["democracy"] = eiu[cid]
-        if cid in eiu_hist:
-            o["democracy_hist"] = eiu_hist[cid]
         if cid in hdi:
             o["hdi"] = hdi[cid]
         if cid in gini:
