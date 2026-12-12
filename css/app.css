@@ -178,3 +178,54 @@ button.link { font: inherit; background: none; border: 0; padding: 0; color: inh
 .tt-trend svg.spark { display: block; width: 170px; height: 40px; color: var(--ink); }
 .btn, .control-label, .toggle { white-space: nowrap; }
 .tooltip { z-index: 10; }
+
+/* Card close button (all sizes; Esc works too) */
+.card { position: relative; }
+.card-close { position: absolute; top: 10px; right: 12px; width: 32px; height: 32px; border: 0; background: none;
+  font-size: 24px; line-height: 1; color: var(--muted); cursor: pointer; }
+.card-close:hover { color: var(--ink); }
+
+/* ---- Phones ---------------------------------------------------------- */
+@media (max-width: 760px) {
+  html, body { height: 100%; height: 100dvh; overflow: hidden; }
+  .topbar { height: auto; flex-wrap: wrap; gap: 6px 10px; padding: 8px 12px; }
+  .brand { font-size: 18px; flex: 1 0 auto; }
+  .control-label { display: none; }
+  .control { gap: 6px; }
+  .topbar > .control:has(#mode), .controls > .control:has(#mode) { flex: 1 1 100%; order: 2; }
+  select, input[type="search"] { font-size: 16px; height: 36px; }   /* 16px stops iOS zooming in */
+  select { min-width: 0; width: 100%; }
+  #month-wrap { order: 3; flex: 0 0 auto; }
+  #month-wrap select { width: auto; }
+  .search { order: 4; flex: 1 1 140px; }
+  input[type="search"] { width: 100%; }
+  #visited-toggle-wrap { order: 5; font-size: 13px; }
+  #share { order: 1; }
+
+  .layout { position: relative; }
+  /* country card = bottom sheet over the map */
+  .card { position: fixed; left: 0; right: 0; bottom: 0; width: auto; height: 58%; height: 58dvh; z-index: 20;
+    border-left: 0; border-top: 1px solid var(--rule); border-radius: 14px 14px 0 0;
+    box-shadow: 0 -6px 24px rgba(0,0,0,.12); padding: 22px 16px calc(16px + env(safe-area-inset-bottom)); }
+  .card::before { content: ""; position: absolute; top: 7px; left: 50%; width: 40px; height: 4px; margin-left: -20px;
+    border-radius: 2px; background: var(--rule); }
+  .card h2 { font-size: 22px; padding-right: 36px; }
+  .kv { grid-template-columns: 118px 1fr; font-size: 14px; }
+  .trend svg { max-width: none; }
+
+  /* legend folds to its title, tap to open */
+  .legend { left: 8px; bottom: 8px; max-width: calc(100% - 64px); max-height: 45%; overflow: auto; padding: 8px 10px; }
+  .legend h2 { margin: 0; cursor: pointer; }
+  .legend h2::after { content: " ▸"; font-variant: normal; color: var(--muted); }
+  .legend.open h2::after { content: " ▾"; }
+  .legend ul, .legend .note { display: none; }
+  .legend.open ul { display: block; margin-top: 6px; }
+  .legend.open .note { display: block; }
+  .legend li { padding: 4px; }   /* bigger tap targets */
+
+  .zoom { right: 8px; bottom: 8px; }
+  .zoom button { width: 38px; height: 38px; }
+  .wonder-note { left: 8px; top: 8px; max-width: calc(100% - 16px); }
+}
+/* touch screens have no hover: the tap opens the card instead of a tooltip */
+@media (hover: none) { .tooltip { display: none !important; } }

@@ -71,7 +71,9 @@
     const { width, height } = svg.node().getBoundingClientRect();
     // fit to the inhabited world (Antarctica would waste a third of the height)
     const land = { type: "FeatureCollection", features: shapes.filter(d => d.properties.part !== "ATA") };
-    projection.fitExtent([[16, 16], [width - 16, height - 16]], land);
+    // portrait phones: let the world fill the height and pan sideways instead of a tiny strip
+    const vw = height > width ? Math.min(height * 1.9, width * 2.6) : width;
+    projection.fitExtent([[(width - vw) / 2 + 16, 16], [(width + vw) / 2 - 16, height - 16]], land);
     sphere.attr("d", path);
     graticule.attr("d", path);
     countryPaths.attr("d", path);
@@ -153,10 +155,14 @@
   document.getElementById("zoom-out").onclick = () => svg.transition().call(zoom.scaleBy, 1 / 1.6);
   document.getElementById("zoom-reset").onclick = () => svg.transition().call(zoom.transform, d3.zoomIdentity);
 
+  const mobileQuery = window.matchMedia("(max-width: 760px)");
+  function isMobile() { return mobileQuery.matches; }
   function zoomTo(id) {
     const fs = shapes.filter(d => d.properties.id === id && d.properties.part === id);
     if (!fs.length) return;
-    const { width, height } = svg.node().getBoundingClientRect();
+    const { width, height: fullH } = svg.node().getBoundingClientRect();
+    // on phones the card covers the lower part of the map: centre in the visible top part
+    const height = isMobile() && !cardEl.hidden ? fullH * 0.42 : fullH;
     const [[x0, y0], [x1, y1]] = path.bounds({ type: "FeatureCollection", features: fs });
     const k = Math.min(8, 0.5 / Math.max((x1 - x0) / width, (y1 - y0) / height));
     svg.transition().duration(600).call(zoom.transform,
@@ -243,7 +249,7 @@
       tooltip.hidden = false;
       setHover(id);
     }).on("mouseleave", () => { tooltip.hidden = true; setHover(null); })
-      .on("click", (ev, d) => { const id = idOf(d); if (id) select(id); });
+      .on("click", (ev, d) => { const id = idOf(d); if (id) select(id, { zoomIn: isMobile() && state.k < 2 }); });
   }
   bindEvents(countryPaths);
 
@@ -256,6 +262,9 @@
     if (zoomIn && id) zoomTo(id);
     writeHash();
   }
+  cardEl.addEventListener("click", ev => { if (ev.target.closest(".card-close")) select(null); });
+  // phones: the legend folds to its title; tap the title to open it
+  legendEl.addEventListener("click", ev => { if (ev.target.closest("h2")) legendEl.classList.toggle("open"); });
   svg.on("click", ev => { if (ev.target === svg.node() || ev.target.classList.contains("sphere")) select(null); });
 
   // Mode picker

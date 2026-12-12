@@ -147,6 +147,7 @@ window.Card = (() => {
       badges.push(`<span class="badge"><span class="sw" style="background:${r.color}"></span>${r.icon} ${esc(r.label)}</span>`);
     }
     el.innerHTML = `
+      <button type="button" class="card-close" aria-label="Close card" title="Close (Esc)">×</button>
       <h2>${c.flag ? c.flag + " " : ""}${esc(c.name)}</h2>
       <p class="sub">${[c.capital && "Capital: " + esc(c.capital), esc(c.subregion || c.region || "")].filter(Boolean).join(" · ")}</p>
       <div class="badges">${badges.join("")}</div>
