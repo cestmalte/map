@@ -59,7 +59,7 @@ window.RISK = {
   info: {
     warning: { label: "Travel warning", long: "Travel warning for the whole country", icon: "⛔", color: "var(--risk-full)" },
     partial: { label: "Partial travel warning", long: "Travel warning for parts of the country", icon: "⚠", color: "var(--risk-partial)" },
-    none: { label: "No travel warning", long: "No travel warning (general safety advice applies)", icon: "", color: "var(--land-empty)" },
+    none: { label: "No travel warning", long: "No travel warning (general safety advice applies)", icon: "", color: "var(--div-pos-1)" },
     home: { label: "Home", long: "Your home country", icon: "", color: "var(--land-empty)" },
   },
 };

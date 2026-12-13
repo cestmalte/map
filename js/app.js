@@ -47,9 +47,9 @@
     .attr("stroke", "var(--ink)").attr("stroke-width", 1.2).attr("stroke-opacity", .35);
   const nd = defs.append("pattern").attr("id", "hatch-nodata").attr("patternUnits", "userSpaceOnUse")
     .attr("width", 4).attr("height", 4).attr("patternTransform", "rotate(45)");
-  nd.append("rect").attr("width", 4).attr("height", 4).attr("fill", "var(--land-empty)");
+  nd.append("rect").attr("width", 4).attr("height", 4).attr("fill", "var(--panel)");
   nd.append("line").attr("x1", 0).attr("y1", 0).attr("x2", 0).attr("y2", 4)
-    .attr("stroke", "var(--rule)").attr("stroke-width", 1);
+    .attr("stroke", "#a39a8e").attr("stroke-width", 1.1);
 
   const g = svg.append("g");
   const projection = d3.geoEqualEarth();
@@ -224,7 +224,7 @@
     }).join("");
     const nodata = counts.get(null) || counts.get(undefined) || 0;
     legendEl.innerHTML = `<h2>${Card.esc(m.title)}</h2><ul>${items}
-      ${nodata ? `<li><span class="sw" style="background:repeating-linear-gradient(45deg,var(--rule) 0 1px,var(--land-empty) 1px 4px)"></span>No data<span class="count">${nodata}</span></li>` : ""}
+      ${nodata ? `<li><span class="sw" style="background:repeating-linear-gradient(45deg,#a39a8e 0 1.1px,var(--panel) 1.1px 4px)"></span>No data<span class="count">${nodata}</span></li>` : ""}
       </ul>${m.note ? `<p class="note">${m.note}</p>` : ""}${m.filterable ? `<p class="note">Click a row to highlight it.</p>` : ""}`;
     legendEl.querySelectorAll("button.expand").forEach(b => b.onclick = ev => {
       ev.stopPropagation();

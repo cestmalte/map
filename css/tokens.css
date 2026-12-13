@@ -10,9 +10,9 @@
 
   --seq-1: #6aabf1; --seq-2: #338ced; --seq-3: #2370cd; --seq-4: #1757ac; --seq-5: #0e3d7e;
 
-  /* Good <-> bad (diverging): teal-green = good for a traveller, red = bad, warm grey = neutral */
+  /* Good <-> bad (diverging): teal-green = good for a traveller, red = bad, pale yellow = in between (never grey: grey reads as "no data") */
   --div-pos-3: #0b4a3b; --div-pos-2: #0b6e5c; --div-pos-1: #73b8a1;
-  --div-mid: #e3ddd2;
+  --div-mid: #f1d77e;
   --div-neg-1: #ec9471; --div-neg-2: #d9603f; --div-neg-3: #a8321f;
 
   /* Visa: green (just go) -> light teal (form at the border) -> amber (apply online) -> red (embassy) */
