@@ -1,0 +1,1236 @@
+{
+ "countries": {
+  "AFG": {
+   "en_pct": 6.0,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 37.9
+  },
+  "AGO": {
+   "lgbt_rights": "YNNNNYA",
+   "lgbt_wiki": 36,
+   "pm25_wb": 19.9
+  },
+  "ALB": {
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 15.5
+  },
+  "AND": {
+   "en_l1": 3.0,
+   "en_pct": 20.63,
+   "lgbt_rights": "YYYYAYY",
+   "lgbt_wiki": 93,
+   "pm25_wb": 8.9
+  },
+  "ARE": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 57.2
+  },
+  "ARG": {
+   "en_pct": 6.52,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 14.3
+  },
+  "ARM": {
+   "en_pct": 4.93,
+   "lgbt_rights": "YNNNNNN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 28.6
+  },
+  "ATG": {
+   "en_native": true,
+   "en_pct": 80.0,
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 8.4
+  },
+  "AUS": {
+   "en_l1": 72.0,
+   "en_native": true,
+   "en_pct": 91.1,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 6.4
+  },
+  "AUT": {
+   "en_pct": 73.08,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 10.0
+  },
+  "AZE": {
+   "en_pct": 1.29,
+   "lgbt_rights": "YNNNNNN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 23.7
+  },
+  "BDI": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 35.7
+  },
+  "BEL": {
+   "en_pct": 59.05,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 8.4
+  },
+  "BEN": {
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 39.7
+  },
+  "BFA": {
+   "lgbt_rights": "NNNNAYA",
+   "lgbt_wiki": 29,
+   "pm25_wb": 37.3
+  },
+  "BGD": {
+   "en_l1": 0.43,
+   "en_pct": 6.53,
+   "lgbt_rights": "NNNNNNY",
+   "lgbt_wiki": 14,
+   "pm25_wb": 69.3
+  },
+  "BGR": {
+   "en_l1": 0.03,
+   "en_pct": 24.9,
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 19.7
+  },
+  "BHR": {
+   "lgbt_rights": "YNNNNNY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 56.6
+  },
+  "BHS": {
+   "en_native": true,
+   "en_pct": 87.13,
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 5.3
+  },
+  "BIH": {
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 26.1
+  },
+  "BLR": {
+   "lgbt_rights": "YNNNNNY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 12.0
+  },
+  "BLZ": {
+   "en_native": true,
+   "en_pct": 75.46,
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 16.8
+  },
+  "BOL": {
+   "lgbt_rights": "YYNYYYY",
+   "lgbt_wiki": 86,
+   "pm25_wb": 28.1
+  },
+  "BRA": {
+   "en_l1": 0.14,
+   "en_pct": 5.56,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 13.4
+  },
+  "BRB": {
+   "en_l1": 3.38,
+   "en_native": true,
+   "en_pct": 100.0,
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 10.9
+  },
+  "BRN": {
+   "en_l1": 2.62,
+   "en_pct": 37.76,
+   "lgbt_rights": "NNNNNNA",
+   "lgbt_wiki": 0,
+   "pm25_wb": 7.6
+  },
+  "BTN": {
+   "lgbt_rights": "YNNNNYY",
+   "lgbt_wiki": 43,
+   "pm25_wb": 30.1
+  },
+  "BWA": {
+   "en_native": true,
+   "en_pct": 38.42,
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 13.2
+  },
+  "CAF": {
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 33.3
+  },
+  "CAN": {
+   "en_l1": 54.9,
+   "en_native": true,
+   "en_pct": 86.95,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 6.6
+  },
+  "CHE": {
+   "en_l1": 5.8,
+   "en_pct": 38.66,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 8.3
+  },
+  "CHL": {
+   "en_pct": 9.53,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 23.1
+  },
+  "CHN": {
+   "en_pct": 0.7,
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 32.0
+  },
+  "CIV": {
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 20.4
+  },
+  "CMR": {
+   "en_native": true,
+   "en_pct": 37.99,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 55.6
+  },
+  "COD": {
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 35.8
+  },
+  "COG": {
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 36.5
+  },
+  "COL": {
+   "en_l1": 0.16,
+   "en_pct": 4.22,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 18.4
+  },
+  "COM": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 10.2
+  },
+  "CPV": {
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 20.2
+  },
+  "CRI": {
+   "en_pct": 8.15,
+   "lgbt_rights": "YYYYAYY",
+   "lgbt_wiki": 93,
+   "pm25_wb": 17.7
+  },
+  "CUB": {
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 9.4
+  },
+  "CYN": {
+   "lgbt_rights": "YNNNNYY",
+   "lgbt_wiki": 43
+  },
+  "CYP": {
+   "en_l1": 4.82,
+   "en_pct": 72.56,
+   "lgbt_rights": "YYNNYYY",
+   "lgbt_wiki": 71,
+   "pm25_wb": 16.1
+  },
+  "CZE": {
+   "en_l1": 0.16,
+   "en_pct": 50.65,
+   "lgbt_rights": "YYNYYYY",
+   "lgbt_wiki": 86,
+   "pm25_wb": 12.7
+  },
+  "DEU": {
+   "en_l1": 0.94,
+   "en_pct": 55.74,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 8.8
+  },
+  "DJI": {
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 40.3
+  },
+  "DMA": {
+   "en_l1": 4.48,
+   "en_native": true,
+   "en_pct": 94.03,
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 11.5
+  },
+  "DNK": {
+   "en_pct": 86.05,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 7.5
+  },
+  "DOM": {
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 13.5
+  },
+  "DZA": {
+   "en_pct": 7.0,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 16.5
+  },
+  "ECU": {
+   "en_pct": 1.55,
+   "lgbt_rights": "YYYNAYY",
+   "lgbt_wiki": 79,
+   "pm25_wb": 18.6
+  },
+  "EGY": {
+   "en_pct": 35.0,
+   "lgbt_rights": "YNNNNNY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 43.1
+  },
+  "ERI": {
+   "en_native": true,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 33.7
+  },
+  "ESP": {
+   "en_pct": 39.0,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 10.1
+  },
+  "EST": {
+   "en_l1": 0.29,
+   "en_pct": 47.03,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 5.9
+  },
+  "ETH": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 23.8
+  },
+  "FIN": {
+   "en_l1": 0.53,
+   "en_pct": 70.09,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 4.6
+  },
+  "FJI": {
+   "en_native": true,
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 6.4
+  },
+  "FRA": {
+   "en_pct": 24.6,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 8.2
+  },
+  "FSM": {
+   "en_l1": 3.6,
+   "en_native": true,
+   "en_pct": 57.66,
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 3.5
+  },
+  "GAB": {
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 31.3
+  },
+  "GBR": {
+   "en_l1": 91.5,
+   "en_native": true,
+   "en_pct": 98.28,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 9.5
+  },
+  "GEO": {
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 18.6
+  },
+  "GHA": {
+   "en_native": true,
+   "en_pct": 67.19,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 28.1
+  },
+  "GIN": {
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 27.3
+  },
+  "GMB": {
+   "en_l1": 2.34,
+   "en_native": true,
+   "en_pct": 2.34,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 38.3
+  },
+  "GNB": {
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 32.3
+  },
+  "GNQ": {
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 42.2
+  },
+  "GRC": {
+   "en_pct": 50.98,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 14.1
+  },
+  "GRD": {
+   "en_native": true,
+   "en_pct": 90.91,
+   "lgbt_rights": "NNNNAYN",
+   "lgbt_wiki": 21,
+   "pm25_wb": 11.0
+  },
+  "GTM": {
+   "en_pct": 5.0,
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 29.7
+  },
+  "GUY": {
+   "en_native": true,
+   "en_pct": 90.55,
+   "lgbt_rights": "NNNAYYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 16.9
+  },
+  "HND": {
+   "lgbt_rights": "YNNNNYN",
+   "lgbt_wiki": 29,
+   "pm25_wb": 30.7
+  },
+  "HRV": {
+   "en_l1": 0.08,
+   "en_pct": 39.66,
+   "lgbt_rights": "YYNYYYY",
+   "lgbt_wiki": 86,
+   "pm25_wb": 15.8
+  },
+  "HTI": {
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 15.8
+  },
+  "HUN": {
+   "en_pct": 25.29,
+   "lgbt_rights": "YYNNYYY",
+   "lgbt_wiki": 71,
+   "pm25_wb": 13.7
+  },
+  "IDN": {
+   "en_l1": 0.3,
+   "en_pct": 30.8,
+   "lgbt_rights": "ANNNNAY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 20.8
+  },
+  "IND": {
+   "en_l1": 0.02,
+   "en_native": true,
+   "en_pct": 10.62,
+   "lgbt_rights": "YNNNNYY",
+   "lgbt_wiki": 43,
+   "pm25_wb": 54.1
+  },
+  "IRL": {
+   "en_l1": 85.22,
+   "en_native": true,
+   "en_pct": 97.52,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 7.5
+  },
+  "IRN": {
+   "lgbt_rights": "NNNNNNY",
+   "lgbt_wiki": 0,
+   "pm25_wb": 40.2
+  },
+  "IRQ": {
+   "en_l1": 0.3,
+   "en_pct": 35.0,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 49.5
+  },
+  "ISL": {
+   "en_pct": 98.0,
+   "lgbt_rights": "YYYYAYY",
+   "lgbt_wiki": 93,
+   "pm25_wb": 4.9
+  },
+  "ISR": {
+   "en_l1": 1.04,
+   "en_pct": 32.29,
+   "lgbt_rights": "YYNYYYY",
+   "lgbt_wiki": 86,
+   "pm25_wb": 21.9
+  },
+  "ITA": {
+   "en_l1": 0.9,
+   "en_pct": 28.2,
+   "lgbt_rights": "YYNYYYY",
+   "lgbt_wiki": 86,
+   "pm25_wb": 14.3
+  },
+  "JAM": {
+   "en_l1": 1.69,
+   "en_native": true,
+   "en_pct": 97.64,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 21.7
+  },
+  "JOR": {
+   "en_pct": 45.0,
+   "lgbt_rights": "YNNNANY",
+   "lgbt_wiki": 36,
+   "pm25_wb": 32.6
+  },
+  "JPN": {
+   "en_pct": 28.0,
+   "lgbt_rights": "YNNNYNY",
+   "lgbt_wiki": 43,
+   "pm25_wb": 11.5
+  },
+  "KAZ": {
+   "en_l1": 0.01,
+   "en_pct": 15.42,
+   "lgbt_rights": "YNNNYNY",
+   "lgbt_wiki": 43,
+   "pm25_wb": 19.6
+  },
+  "KEN": {
+   "en_native": true,
+   "en_pct": 78.68,
+   "lgbt_rights": "NNNNNYY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 20.3
+  },
+  "KGZ": {
+   "lgbt_rights": "YNNNANY",
+   "lgbt_wiki": 36,
+   "pm25_wb": 20.1
+  },
+  "KHM": {
+   "en_pct": 22.2,
+   "lgbt_rights": "YNNNANN",
+   "lgbt_wiki": 21,
+   "pm25_wb": 19.4
+  },
+  "KIR": {
+   "en_native": true,
+   "en_pct": 72.91,
+   "lgbt_rights": "NNNNAYN",
+   "lgbt_wiki": 21,
+   "pm25_wb": 3.9
+  },
+  "KNA": {
+   "en_native": true,
+   "en_pct": 78.0,
+   "lgbt_rights": "YNNNYYA",
+   "lgbt_wiki": 50,
+   "pm25_wb": 8.9
+  },
+  "KOR": {
+   "lgbt_rights": "YNNNNNY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 21.9
+  },
+  "KWT": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 62.3
+  },
+  "LAO": {
+   "lgbt_rights": "YNNNANA",
+   "lgbt_wiki": 29,
+   "pm25_wb": 26.0
+  },
+  "LBN": {
+   "en_pct": 39.99,
+   "lgbt_rights": "ANNNNNY",
+   "lgbt_wiki": 21,
+   "pm25_wb": 26.7
+  },
+  "LBR": {
+   "en_l1": 16.0,
+   "en_native": true,
+   "en_pct": 82.67,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 17.9
+  },
+  "LBY": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 20.0
+  },
+  "LCA": {
+   "en_l1": 18.79,
+   "en_native": true,
+   "en_pct": 43.03,
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 10.4
+  },
+  "LIE": {
+   "en_l1": 0.51,
+   "en_pct": 15.11,
+   "lgbt_rights": "YYYYAYN",
+   "lgbt_wiki": 79
+  },
+  "LKA": {
+   "en_l1": 0.05,
+   "en_pct": 18.32,
+   "lgbt_rights": "NNNNNYY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 22.7
+  },
+  "LSO": {
+   "en_native": true,
+   "en_pct": 27.86,
+   "lgbt_rights": "YNNNAYY",
+   "lgbt_wiki": 50,
+   "pm25_wb": 26.4
+  },
+  "LTU": {
+   "en_pct": 31.09,
+   "lgbt_rights": "YYNYYYY",
+   "lgbt_wiki": 86,
+   "pm25_wb": 10.7
+  },
+  "LUX": {
+   "en_l1": 4.26,
+   "en_pct": 25.67,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 7.4
+  },
+  "LVA": {
+   "en_pct": 45.89,
+   "lgbt_rights": "YYNNYYY",
+   "lgbt_wiki": 71,
+   "pm25_wb": 13.0
+  },
+  "MAR": {
+   "en_pct": 18.43,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 18.7
+  },
+  "MCO": {
+   "lgbt_rights": "YYNNYYA",
+   "lgbt_wiki": 64,
+   "pm25_wb": 11.4
+  },
+  "MDA": {
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 14.9
+  },
+  "MDG": {
+   "en_pct": 18.0,
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 12.4
+  },
+  "MDV": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 11.2
+  },
+  "MEX": {
+   "en_pct": 13.0,
+   "lgbt_rights": "YYYYAYY",
+   "lgbt_wiki": 93,
+   "pm25_wb": 16.6
+  },
+  "MHL": {
+   "en_l1": 16.95,
+   "en_native": true,
+   "en_pct": 98.31,
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 4.1
+  },
+  "MKD": {
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 21.8
+  },
+  "MLI": {
+   "lgbt_rights": "NNNNANN",
+   "lgbt_wiki": 7,
+   "pm25_wb": 35.5
+  },
+  "MLT": {
+   "en_l1": 10.1,
+   "en_native": true,
+   "en_pct": 88.48,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 10.8
+  },
+  "MMR": {
+   "en_pct": 4.45,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 35.1
+  },
+  "MNE": {
+   "lgbt_rights": "YYNNYYY",
+   "lgbt_wiki": 71,
+   "pm25_wb": 18.5
+  },
+  "MNG": {
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 42.7
+  },
+  "MOZ": {
+   "lgbt_rights": "YNNNNYA",
+   "lgbt_wiki": 36,
+   "pm25_wb": 13.7
+  },
+  "MRT": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 46.5
+  },
+  "MUS": {
+   "en_l1": 1.28,
+   "en_native": true,
+   "en_pct": 16.38,
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 14.1
+  },
+  "MWI": {
+   "en_l1": 0.01,
+   "en_native": true,
+   "en_pct": 3.88,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 16.7
+  },
+  "MYS": {
+   "en_l1": 1.4,
+   "en_native": true,
+   "en_pct": 57.34,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 15.9
+  },
+  "NAM": {
+   "en_l1": 0.77,
+   "en_native": true,
+   "en_pct": 17.24,
+   "lgbt_rights": "YNNNNYY",
+   "lgbt_wiki": 43,
+   "pm25_wb": 14.2
+  },
+  "NER": {
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 65.2
+  },
+  "NGA": {
+   "en_l1": 9.7,
+   "en_native": true,
+   "en_pct": 59.75,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 65.7
+  },
+  "NIC": {
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 20.4
+  },
+  "NLD": {
+   "en_pct": 90.94,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 8.6
+  },
+  "NOR": {
+   "en_pct": 87.6,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 5.5
+  },
+  "NPL": {
+   "en_l1": 0.0005,
+   "en_pct": 0.35,
+   "lgbt_rights": "YYYNYYN",
+   "lgbt_wiki": 71,
+   "pm25_wb": 53.2
+  },
+  "NRU": {
+   "en_l1": 7.5,
+   "en_native": true,
+   "en_pct": 96.67,
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 4.8
+  },
+  "NZL": {
+   "en_l1": 75.53,
+   "en_native": true,
+   "en_pct": 97.15,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 6.9
+  },
+  "OMN": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 46.9
+  },
+  "PAK": {
+   "en_l1": 0.0035,
+   "en_native": true,
+   "en_pct": 48.91,
+   "lgbt_rights": "NNNNNYY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 58.4
+  },
+  "PAN": {
+   "en_pct": 14.0,
+   "lgbt_rights": "YNNNAYY",
+   "lgbt_wiki": 50,
+   "pm25_wb": 15.1
+  },
+  "PER": {
+   "en_pct": 8.0,
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 31.1
+  },
+  "PHL": {
+   "en_l1": 0.04,
+   "en_native": true,
+   "en_pct": 63.74,
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 22.2
+  },
+  "PLW": {
+   "en_l1": 2.5,
+   "en_native": true,
+   "en_pct": 92.5,
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 4.9
+  },
+  "PNG": {
+   "en_native": true,
+   "en_pct": 70.43,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 14.1
+  },
+  "POL": {
+   "en_l1": 1.94,
+   "en_pct": 49.95,
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 16.5
+  },
+  "PRK": {
+   "lgbt_rights": "YNNNYNN",
+   "lgbt_wiki": 29,
+   "pm25_wb": 21.8
+  },
+  "PRT": {
+   "en_pct": 27.3,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 8.8
+  },
+  "PRY": {
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 15.3
+  },
+  "PSE": {
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 22.4
+  },
+  "QAT": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 107.8
+  },
+  "ROU": {
+   "en_pct": 30.98,
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 16.0
+  },
+  "RUS": {
+   "en_pct": 3.75,
+   "lgbt_rights": "YNNNYNN",
+   "lgbt_wiki": 29,
+   "pm25_wb": 11.6
+  },
+  "RWA": {
+   "en_native": true,
+   "en_pct": 21.24,
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 36.0
+  },
+  "SAU": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 73.5
+  },
+  "SDN": {
+   "en_native": true,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 37.6
+  },
+  "SEN": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 41.6
+  },
+  "SGP": {
+   "en_l1": 48.25,
+   "en_native": true,
+   "en_pct": 74.21,
+   "lgbt_rights": "YNNAYYY",
+   "lgbt_wiki": 64,
+   "pm25_wb": 15.1
+  },
+  "SLB": {
+   "en_native": true,
+   "en_pct": 72.88,
+   "lgbt_rights": "NNNNAYN",
+   "lgbt_wiki": 21,
+   "pm25_wb": 9.8
+  },
+  "SLE": {
+   "en_l1": 8.52,
+   "en_native": true,
+   "en_pct": 83.53,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 22.5
+  },
+  "SLV": {
+   "en_pct": 6.88,
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 29.6
+  },
+  "SMR": {
+   "lgbt_rights": "YYNYAYN",
+   "lgbt_wiki": 64,
+   "pm25_wb": 12.7
+  },
+  "SOM": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 18.5
+  },
+  "SRB": {
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 19.3
+  },
+  "SSD": {
+   "en_native": true,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 23.7
+  },
+  "STP": {
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 15.1
+  },
+  "SUR": {
+   "en_pct": 87.09,
+   "lgbt_rights": "YNYNAYY",
+   "lgbt_wiki": 64,
+   "pm25_wb": 15.7
+  },
+  "SVK": {
+   "en_l1": 0.08,
+   "en_pct": 25.69,
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 13.7
+  },
+  "SVN": {
+   "en_pct": 59.02,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 12.6
+  },
+  "SWE": {
+   "en_pct": 89.0,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 5.3
+  },
+  "SWZ": {
+   "en_native": true,
+   "en_pct": 48.2,
+   "lgbt_rights": "NNNNNYY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 16.7
+  },
+  "SYC": {
+   "en_l1": 3.45,
+   "en_native": true,
+   "en_pct": 37.93,
+   "lgbt_rights": "YNNNAYA",
+   "lgbt_wiki": 43,
+   "pm25_wb": 9.3
+  },
+  "SYR": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 32.1
+  },
+  "TCD": {
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 43.0
+  },
+  "TGO": {
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 34.3
+  },
+  "THA": {
+   "en_pct": 27.16,
+   "lgbt_rights": "YYYYYYN",
+   "lgbt_wiki": 86,
+   "pm25_wb": 23.5
+  },
+  "TJK": {
+   "lgbt_rights": "YNNNANY",
+   "lgbt_wiki": 36,
+   "pm25_wb": 33.3
+  },
+  "TKM": {
+   "en_pct": 2.89,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 31.2
+  },
+  "TLS": {
+   "lgbt_rights": "YNNYAYA",
+   "lgbt_wiki": 57,
+   "pm25_wb": 12.0
+  },
+  "TON": {
+   "en_native": true,
+   "en_pct": 30.0,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 4.7
+  },
+  "TTO": {
+   "en_native": true,
+   "en_pct": 87.74,
+   "lgbt_rights": "YNNNNYN",
+   "lgbt_wiki": 29,
+   "pm25_wb": 13.8
+  },
+  "TUN": {
+   "en_pct": 10.0,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 18.9
+  },
+  "TUR": {
+   "en_pct": 14.96,
+   "lgbt_rights": "YNNNNNY",
+   "lgbt_wiki": 29,
+   "pm25_wb": 26.4
+  },
+  "TUV": {
+   "en_native": true,
+   "lgbt_rights": "NNNNAYA",
+   "lgbt_wiki": 29,
+   "pm25_wb": 5.2
+  },
+  "TWN": {
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100
+  },
+  "TZA": {
+   "en_l1": 0.67,
+   "en_native": true,
+   "en_pct": 21.67,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 20.2
+  },
+  "UGA": {
+   "en_native": true,
+   "en_pct": 44.73,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 31.2
+  },
+  "UKR": {
+   "en_pct": 51.0,
+   "lgbt_rights": "YYNNYYY",
+   "lgbt_wiki": 71,
+   "pm25_wb": 14.9
+  },
+  "URY": {
+   "en_pct": 24.0,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 10.9
+  },
+  "USA": {
+   "en_l1": 78.19,
+   "en_native": true,
+   "en_pct": 95.88,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 7.0
+  },
+  "UZB": {
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 32.8
+  },
+  "VAT": {
+   "lgbt_rights": "YNNNANN",
+   "lgbt_wiki": 21
+  },
+  "VCT": {
+   "en_native": true,
+   "en_pct": 95.0,
+   "lgbt_rights": "NNNNAYA",
+   "lgbt_wiki": 29,
+   "pm25_wb": 10.6
+  },
+  "VEN": {
+   "lgbt_rights": "YNNNYYN",
+   "lgbt_wiki": 43,
+   "pm25_wb": 19.2
+  },
+  "VNM": {
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57,
+   "pm25_wb": 24.8
+  },
+  "VUT": {
+   "en_l1": 2.07,
+   "en_native": true,
+   "en_pct": 57.47,
+   "lgbt_rights": "YNNNAYN",
+   "lgbt_wiki": 36,
+   "pm25_wb": 7.0
+  },
+  "WSM": {
+   "en_l1": 0.53,
+   "en_native": true,
+   "en_pct": 49.86,
+   "lgbt_rights": "NNNNAYA",
+   "lgbt_wiki": 29,
+   "pm25_wb": 4.6
+  },
+  "XKX": {
+   "lgbt_rights": "YNNNYYY",
+   "lgbt_wiki": 57
+  },
+  "YEM": {
+   "en_pct": 9.0,
+   "lgbt_rights": "NNNNNNN",
+   "lgbt_wiki": 0,
+   "pm25_wb": 46.8
+  },
+  "ZAF": {
+   "en_l1": 8.73,
+   "en_native": true,
+   "en_pct": 50.7,
+   "lgbt_rights": "YYYYYYY",
+   "lgbt_wiki": 100,
+   "pm25_wb": 27.7
+  },
+  "ZMB": {
+   "en_l1": 0.92,
+   "en_native": true,
+   "en_pct": 16.02,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 20.2
+  },
+  "ZWE": {
+   "en_l1": 3.5,
+   "en_native": true,
+   "en_pct": 82.07,
+   "lgbt_rights": "NNNNNYN",
+   "lgbt_wiki": 14,
+   "pm25_wb": 15.0
+  }
+ },
+ "meta": {
+  "asOf": "2026-12-13",
+  "source": "Wikipedia: LGBTQ rights by country, English-speaking population (CC BY-SA 4.0); World Bank PM2.5 exposure 2023 (GBD 2023, CC BY 4.0)",
+  "topic": "open"
+ }
+}

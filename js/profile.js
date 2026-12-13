@@ -10,9 +10,52 @@ window.PROFILE = (() => {
   p = { passports: [], home: null, visited: [], wonders: [], ...p };
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch { /* private mode */ } };
 
-  // Not shown here: data whose licence doesn't allow public/commercial reuse (Global Peace Index, EF English).
-  const DROP_MODES = ["peace", "english"], DROP_FIELDS = ["gpi", "gpi_rank", "english", "english_score", "english_official"];
+  // Public version: only data whose licence allows public (and commercial) reuse.
+  // Dropped: Global Peace Index. Swapped: Equaldex -> Wikipedia LGBTQ+ laws, IQAir -> World Bank PM2.5,
+  // EF English -> Wikipedia English-speaking population (fields from data/parts/open.json).
+  const DROP_MODES = ["peace"];
+  const DROP_FIELDS = ["gpi", "gpi_rank", "english", "english_score", "english_official", "lgbt", "lgbt_legal", "lgbt_opinion", "lgbt_borrowed", "pm25"];
   for (let i = MODES.length - 1; i >= 0; i--) if (DROP_MODES.includes(MODES[i].id)) MODES.splice(i, 1);
+  const RIGHTS = ["Same-sex relations legal", "Partnerships recognised", "Marriage", "Adoption", "Can serve in the military", "Anti-discrimination law", "Gender identity laws"];
+  const EN_KEY = c => c.en_pct >= 80 || (c.en_native && c.en_pct == null) ? "native" : c.en_pct == null ? null
+    : c.en_pct >= 50 ? "e50" : c.en_pct >= 25 ? "e25" : c.en_pct >= 10 ? "e10" : "e0";
+  const EN_LABEL = { native: "English-speaking country", e50: "Most people (50–80%)", e25: "Many (25–50%)", e10: "Some (10–25%)", e0: "Few (under 10%)" };
+  const enText = c => c.english == null ? null : EN_LABEL[c.english] + (c.en_pct != null ? ` · ${Math.round(c.en_pct)}% speak English` : " · official language");
+  const swap = (id, patch) => { const m = MODES.find(x => x.id === id); if (m) Object.assign(m, patch); };
+  swap("lgbt", {
+    label: "LGBTQ+ laws", title: "LGBTQ+ rights in law · Wikipedia",
+    legend: [
+      { key: "0", label: "75–100: broad rights", color: "var(--div-pos-2)" },
+      { key: "1", label: "55–74", color: "var(--div-pos-1)" },
+      { key: "2", label: "35–54", color: "var(--div-mid)" },
+      { key: "3", label: "15–34", color: "var(--div-neg-1)" },
+      { key: "4", label: "Under 15: criminalised", color: "var(--div-neg-3)" },
+    ],
+    value: c => (c.lgbt == null ? null : `${c.lgbt}/100 · ${[...c.lgbt_rights].filter(x => x === "Y").length} of 7 rights`),
+    note: "Wikipedia, LGBTQ rights by country (CC BY-SA 4.0): share of 7 rights in law (legal relations, partnerships, marriage, adoption, military, anti-discrimination, gender identity). Laws only, not public attitudes.",
+  });
+  swap("air", {
+    label: "Air quality", title: "Air pollution (PM2.5) 2023 · World Bank",
+    value: c => (c.pm25 == null ? null : `${c.pm25.toFixed(1)} µg/m³ · ${(c.pm25 / 5).toFixed(1)}× the WHO guideline`),
+    note: "World Bank, PM2.5 mean annual exposure 2023 (Global Burden of Disease 2023, CC BY 4.0): average for the whole country, including desert dust. Cities and burning seasons can be much worse.",
+  });
+  swap("english", {
+    title: "Share of people who speak English · Wikipedia",
+    legend: [
+      { key: "native", label: EN_LABEL.native, color: "var(--div-pos-3)" },
+      { key: "e50", label: EN_LABEL.e50, color: "var(--div-pos-1)" },
+      { key: "e25", label: EN_LABEL.e25, color: "var(--div-mid)" },
+      { key: "e10", label: EN_LABEL.e10, color: "var(--div-neg-1)" },
+      { key: "e0", label: EN_LABEL.e0, color: "var(--div-neg-3)" },
+    ],
+    value: enText,
+    note: "Wikipedia, List of countries by English-speaking population (CC BY-SA 4.0). Survey years differ a lot by country; treat as rough. English-speaking country = 80%+ speak it, or it's the main/official language.",
+  });
+  window.CARD_FMT = {
+    lgbt: c => `${c.lgbt}/100 <span class="small">${RIGHTS.filter((_, i) => c.lgbt_rights[i] === "Y").join(", ") || "none of the 7 rights"}</span>`,
+    air: c => `${c.pm25.toFixed(1)} µg/m³ <span class="small">${(c.pm25 / 5).toFixed(1)}× WHO guideline, World Bank 2023</span>`,
+    english: c => (c.english ? enText(c) : null),
+  };
 
   let C = {}, VISA_ALL = null, WONDERS = [];
   const EXTRA = { HKG: "Hong Kong", MAC: "Macao" };   // passports/destinations that aren't separate countries
@@ -50,7 +93,12 @@ window.PROFILE = (() => {
 
   function apply(COUNTRIES, wonders, BASE) {
     C = COUNTRIES; WONDERS = wonders;
-    Object.values(C).forEach(c => DROP_FIELDS.forEach(f => delete c[f]));
+    Object.values(C).forEach(c => {
+      DROP_FIELDS.forEach(f => delete c[f]);
+      if (c.lgbt_wiki != null) c.lgbt = c.lgbt_wiki;
+      if (c.pm25_wb != null) c.pm25 = c.pm25_wb;
+      const k = EN_KEY(c); if (k) c.english = k;
+    });
     const visitedW = new Set(p.wonders);
     WONDERS.forEach(w => { w.visited = visitedW.has(w.name); });
     return Promise.all([d3.json(BASE + "data/visa-all.json").catch(() => null), d3.json(BASE + "data/demonyms.json").catch(() => ({}))]).then(([v, dm]) => {
@@ -286,7 +334,7 @@ window.PROFILE = (() => {
   // after app.js has drawn the map
   function ready() {
     (window.DATA_META?.sources || []).forEach(src => {
-      src.source = src.source.split("; ").filter(x => !/^(EF EPI|Global Peace Index)/.test(x)).join("; ");
+      src.source = src.source.split("; ").filter(x => !/^(EF EPI|Global Peace Index|Equaldex|IQAir)/.test(x)).join("; ");
     });
     updateYou();
     document.getElementById("you")?.addEventListener("click", () => openSettings());
