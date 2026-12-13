@@ -10,6 +10,10 @@ window.PROFILE = (() => {
   p = { passports: [], home: null, visited: [], wonders: [], ...p };
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch { /* private mode */ } };
 
+  // Not shown here: data whose licence doesn't allow public/commercial reuse (Global Peace Index, EF English).
+  const DROP_MODES = ["peace", "english"], DROP_FIELDS = ["gpi", "gpi_rank", "english", "english_score", "english_official"];
+  for (let i = MODES.length - 1; i >= 0; i--) if (DROP_MODES.includes(MODES[i].id)) MODES.splice(i, 1);
+
   let C = {}, VISA_ALL = null, WONDERS = [];
   const EXTRA = { HKG: "Hong Kong", MAC: "Macao" };   // passports/destinations that aren't separate countries
   const TOKEN = { F: "visa free", T: "eta", A: "visa on arrival", E: "e-visa", V: "visa required", N: "no admission", H: "home" };
@@ -46,6 +50,7 @@ window.PROFILE = (() => {
 
   function apply(COUNTRIES, wonders, BASE) {
     C = COUNTRIES; WONDERS = wonders;
+    Object.values(C).forEach(c => DROP_FIELDS.forEach(f => delete c[f]));
     const visitedW = new Set(p.wonders);
     WONDERS.forEach(w => { w.visited = visitedW.has(w.name); });
     return Promise.all([d3.json(BASE + "data/visa-all.json").catch(() => null), d3.json(BASE + "data/demonyms.json").catch(() => ({}))]).then(([v, dm]) => {
@@ -159,7 +164,7 @@ window.PROFILE = (() => {
     return GROUPS.map(([g, ids]) => {
       if (g === "My travels") return ["Your travels", ids];
       if (g === "Entry") return [g, MODES.filter(m => m.id.startsWith("visa-p")).map(m => m.id)];
-      return [g, ids.filter(i => i !== "moto")];
+      return [g, ids.filter(i => i !== "moto" && !DROP_MODES.includes(i))];
     });
   }
 
@@ -280,6 +285,9 @@ window.PROFILE = (() => {
 
   // after app.js has drawn the map
   function ready() {
+    (window.DATA_META?.sources || []).forEach(src => {
+      src.source = src.source.split("; ").filter(x => !/^(EF EPI|Global Peace Index)/.test(x)).join("; ");
+    });
     updateYou();
     document.getElementById("you")?.addEventListener("click", () => openSettings());
     checkImport();
