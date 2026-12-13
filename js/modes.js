@@ -34,10 +34,10 @@ window.VISA = {
     return v.days ? `${t} · ${v.days} days` : t;
   },
   legend: [
-    { key: "free", label: "Visa-free", color: "var(--seq-1)" },
-    { key: "easy", label: "ETA or visa on arrival", color: "var(--seq-3)" },
-    { key: "evisa", label: "e-Visa", color: "var(--seq-4)" },
-    { key: "required", label: "Visa required / no entry", color: "var(--seq-5)" },
+    { key: "free", label: "Visa-free", color: "var(--visa-free)" },
+    { key: "easy", label: "ETA or visa on arrival", color: "var(--visa-easy)" },
+    { key: "evisa", label: "e-Visa", color: "var(--visa-evisa)" },
+    { key: "required", label: "Visa required / no entry", color: "var(--visa-req)" },
     { key: "home", label: "Own passport", color: "var(--land-empty)" },
   ],
 };
@@ -85,8 +85,8 @@ window.FMT = {
   usd: n => "US$" + Math.round(n).toLocaleString("en-US"),
   pct: n => (Math.abs(n) < 10 ? n.toFixed(1) : Math.round(n)) + "%",
 };
-function bandMode({ id, label, title, field, cuts, labels, fmt, note }) {
-  const colors = ["var(--seq-1)", "var(--seq-2)", "var(--seq-3)", "var(--seq-4)", "var(--seq-5)"];
+function bandMode({ id, label, title, field, cuts, labels, fmt, note, ramp = "seq" }) {
+  const colors = [1, 2, 3, 4, 5].map(i => `var(--${ramp}-${i})`);
   return {
     id, label, title, note, filterable: true,
     legend: labels.map((l, i) => ({ key: String(i), label: l, color: colors[i] })),
@@ -101,32 +101,32 @@ function bandMode({ id, label, title, field, cuts, labels, fmt, note }) {
   };
 }
 MODES.push(bandMode({
-  id: "gdp", label: "GDP per capita", title: "GDP per capita (US$)", field: "gdp_pc_usd",
+  id: "gdp", ramp: "dev", label: "GDP per capita", title: "GDP per capita (US$)", field: "gdp_pc_usd",
   cuts: [1500, 5000, 15000, 40000],
   labels: ["Under $1,500", "$1,500 – 5,000", "$5,000 – 15,000", "$15,000 – 40,000", "Over $40,000"],
   fmt: FMT.usd, note: "World Bank, latest year (mostly 2025).",
 }));
 MODES.push(bandMode({
-  id: "population", label: "Population", title: "Population", field: "population",
+  id: "population", ramp: "ppl", label: "Population", title: "Population", field: "population",
   cuts: [1e6, 1e7, 5e7, 1.5e8],
   labels: ["Under 1 million", "1 – 10 million", "10 – 50 million", "50 – 150 million", "Over 150 million"],
   fmt: FMT.pop, note: "World Bank, 2025.",
 }));
 MODES.push(bandMode({
-  id: "inflation", label: "Inflation", title: "Inflation (consumer prices)", field: "inflation_pct",
+  id: "inflation", ramp: "cost", label: "Inflation", title: "Inflation (consumer prices)", field: "inflation_pct",
   cuts: [2, 5, 10, 30],
   labels: ["Under 2%", "2 – 5%", "5 – 10%", "10 – 30%", "Over 30%"],
   fmt: FMT.pct, note: "Yearly change, World Bank (mostly 2025).",
 }));
 MODES.push(bandMode({
-  id: "hdi", label: "Development (HDI)", title: "Human Development Index 2025", field: "hdi",
+  id: "hdi", ramp: "dev", label: "Development (HDI)", title: "Human Development Index 2025", field: "hdi",
   cuts: [0.55, 0.7, 0.8, 0.9],
   labels: ["Low (under 0.550)", "Medium (0.550–0.699)", "High (0.700–0.799)", "Very high (0.800–0.899)", "Very high, top (0.900+)"],
   fmt: v => `${v.toFixed(3)} · ${v >= 0.8 ? "very high" : v >= 0.7 ? "high" : v >= 0.55 ? "medium" : "low"} human development`,
   note: "UNDP Human Development Report 2026: health, education and income in one number. UNDP's top tier is 0.800+, split here at 0.900 because most of Europe sits above it. Not rated: Taiwan, Kosovo, North Korea, Monaco, Vatican, N. Cyprus.",
 }));
 MODES.push(bandMode({
-  id: "gini", label: "Inequality (Gini)", title: "Income inequality · Gini index", field: "gini",
+  id: "gini", ramp: "cost", label: "Inequality (Gini)", title: "Income inequality · Gini index", field: "gini",
   cuts: [30, 35, 40, 45],
   labels: ["Under 30 (very equal)", "30–35", "35–40", "40–45", "Over 45 (very unequal)"],
   fmt: v => `${v.toFixed(1)}`,
@@ -160,7 +160,7 @@ MODES.push({
   note: "Transparency International, 2025: how corrupt the public sector is seen to be by experts and business people. 0 = highly corrupt, 100 = very clean. Global average 42.",
 });
 MODES.push(bandMode({
-  id: "urban", label: "Urbanisation", title: "Share of people living in cities and towns", field: "urban_pct",
+  id: "urban", ramp: "ppl", label: "Urbanisation", title: "Share of people living in cities and towns", field: "urban_pct",
   cuts: [30, 50, 70, 85],
   labels: ["Under 30%", "30–50%", "50–70%", "70–85%", "Over 85%"],
   fmt: FMT.pct, note: "World Bank (UN World Urbanization Prospects), latest year. Each country defines 'urban' its own way, so compare loosely.",
@@ -291,8 +291,7 @@ window.budgetText = c => {
   if (c.budget_eur == null) return null;
   return c.budget_local ? `${money(c.budget_local.amount, c.budget_local.code)} (€${c.budget_eur})` : `€${c.budget_eur}`;
 };
-function categoricalMode({ id, label, title, field, top, note }) {
-  const colors = ["var(--cat-1)", "var(--cat-2)", "var(--cat-3)"];
+function categoricalMode({ id, label, title, field, hues, note }) {
   const counts = {};
   const mode = {
     id, label, title, note, filterable: true,
@@ -302,7 +301,7 @@ function categoricalMode({ id, label, title, field, top, note }) {
       if (!this._legend) {
         for (const c of Object.values(window.COUNTRIES || {})) if (c[field]) counts[c[field]] = (counts[c[field]] || 0) + 1;
         const keys = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
-        this._legend = keys.map(k => ({ key: k, label: k, color: top.includes(k) ? colors[top.indexOf(k)] : "var(--cat-other)" }));
+        this._legend = keys.map(k => ({ key: k, label: k, color: hues[k] ? `var(--hue-${hues[k]})` : "var(--cat-other)" }));
       }
       return this._legend;
     },
@@ -310,7 +309,7 @@ function categoricalMode({ id, label, title, field, top, note }) {
   return mode;
 }
 MODES.push(bandMode({
-  id: "budget", label: "Daily budget (estimate)", title: "Daily budget · mid-range, per person", field: "budget_eur",
+  id: "budget", ramp: "cost", label: "Daily budget (estimate)", title: "Daily budget · mid-range, per person", field: "budget_eur",
   cuts: [45, 65, 100, 150],
   labels: ["Under €45", "€45 – 65", "€65 – 100", "€100 – 150", "Over €150"],
   fmt: v => `€${v} per day`, note: "Estimate: simple hotel (shared double), local restaurants, transport, one sight.",
@@ -329,7 +328,7 @@ MODES.push({
 });
 MODES.push(categoricalMode({
   id: "langfamily", label: "Language family", title: "Language family (most spoken language)",
-  field: "lang_family", top: ["Indo-European", "Afro-Asiatic", "Niger-Congo"],
+  field: "lang_family", hues: { "Indo-European": "blue", "Afro-Asiatic": "orange", "Niger-Congo": "aqua", Austronesian: "magenta", Turkic: "violet", "Sino-Tibetan": "red", Uralic: "saffron" },
   note: "Grey = smaller families.",
 }));
 window.BRANCH_OF = {
@@ -346,7 +345,7 @@ window.mainBranch = c => {
 (() => {
   const m = categoricalMode({
     id: "religion", label: "Religion (largest group)", title: "Largest religious group",
-    field: "religion", top: ["Christianity", "Islam", "Buddhism"],
+    field: "religion", hues: { Christianity: "blue", Islam: "green", Buddhism: "saffron", Hinduism: "magenta", Judaism: "violet", "Folk religion": "aqua", Unaffiliated: "slate" },
     note: "Pew Research Center 2020. Click ▸ to split a religion into its branches.",
   });
   m.expandable = true;
@@ -370,7 +369,7 @@ window.mainBranch = c => {
   MODES.push(m);
 })();
 MODES.push(bandMode({
-  id: "friendly", label: "Friendliness (estimate)", title: "Friendliness towards visitors", field: "friendly",
+  id: "friendly", ramp: "dev", label: "Friendliness (estimate)", title: "Friendliness towards visitors", field: "friendly",
   cuts: [2, 3, 4, 5],
   labels: ["1 · Reserved", "2", "3 · Polite but reserved", "4 · Friendly", "5 · Very warm"],
   fmt: v => `${v} / 5`, note: "Subjective estimate from expat surveys and travel reports.",
@@ -380,10 +379,10 @@ MODES.push(bandMode({
 MODES.push({
   id: "vaccines", label: "Vaccines", title: "Travel vaccines (beyond routine)", filterable: true,
   legend: [
-    { key: "few", label: "Optional ones only", color: "var(--seq-1)" },
-    { key: "hepa", label: "Hepatitis A advised", color: "var(--seq-2)" },
-    { key: "high", label: "Several advised (e.g. typhoid)", color: "var(--seq-4)" },
-    { key: "req", label: "Yellow fever required", color: "var(--seq-5)" },
+    { key: "few", label: "Optional ones only", color: "var(--div-mid)" },
+    { key: "hepa", label: "Hepatitis A advised", color: "var(--cost-1)" },
+    { key: "high", label: "Several advised (e.g. typhoid)", color: "var(--cost-3)" },
+    { key: "req", label: "Yellow fever required", color: "var(--cost-5)" },
   ],
   classify: c => {
     if (!c.vax_high && !c.vax_rec) return null;
@@ -404,9 +403,9 @@ MODES.push({
 MODES.push({
   id: "malaria", label: "Malaria risk", title: "Malaria (CDC: medicine advised)", filterable: true,
   legend: [
-    { key: "no", label: "No preventive medicine needed", color: "var(--seq-1)" },
-    { key: "some", label: "In some areas", color: "var(--seq-3)" },
-    { key: "all", label: "Throughout the country", color: "var(--seq-5)" },
+    { key: "no", label: "No preventive medicine needed", color: "var(--div-mid)" },
+    { key: "some", label: "In some areas", color: "var(--cost-2)" },
+    { key: "all", label: "Throughout the country", color: "var(--cost-4)" },
   ],
   classify: c => (c.vax_high || c.vax_rec ? (c.malaria || "no") : null),
   value: c => ({ all: "Malaria medicine advised everywhere", some: "Malaria medicine advised in some areas" }[c.malaria] || "No malaria medicine needed"),
@@ -428,12 +427,12 @@ MODES.push({
   label: "Weather by month (temperature)",
   get title() { return `Average temperature · ${MONTHS[MONTH]}`; },
   legend: [
-    { key: "0", label: "Below 0 °C", color: "var(--div-pos-3)" },
-    { key: "1", label: "0–10 °C", color: "var(--div-pos-2)" },
-    { key: "2", label: "10–18 °C", color: "var(--div-pos-1)" },
+    { key: "0", label: "Below 0 °C", color: "var(--cold-3)" },
+    { key: "1", label: "0–10 °C", color: "var(--cold-2)" },
+    { key: "2", label: "10–18 °C", color: "var(--cold-1)" },
     { key: "3", label: "18–24 °C", color: "var(--div-mid)" },
-    { key: "4", label: "24–28 °C", color: "var(--div-neg-1)" },
-    { key: "5", label: "Above 28 °C", color: "var(--div-neg-3)" },
+    { key: "4", label: "24–28 °C", color: "var(--hot-1)" },
+    { key: "5", label: "Above 28 °C", color: "var(--hot-3)" },
   ],
   classify: c => { const t = CLIMATE.temp(c); return t == null ? null : cutIndex(t, [0, 10, 18, 24, 28]); },
   value: c => { const t = CLIMATE.temp(c); return t == null ? null : `${t.toFixed(1)} °C in ${MONTHS[MONTH]} (${c.climate.city})`; },
@@ -525,13 +524,13 @@ MODES.push({
   label: "Time difference to Germany",
   title: "Time difference to Germany (winter)",
   legend: [
-    { key: "0", label: "9 h or more behind", color: "var(--div-pos-3)" },
-    { key: "1", label: "4–8 h behind", color: "var(--div-pos-2)" },
-    { key: "2", label: "1–3 h behind", color: "var(--div-pos-1)" },
+    { key: "0", label: "9 h or more behind", color: "var(--behind-3)" },
+    { key: "1", label: "4–8 h behind", color: "var(--behind-2)" },
+    { key: "2", label: "1–3 h behind", color: "var(--behind-1)" },
     { key: "3", label: "Same time", color: "var(--div-mid)" },
-    { key: "4", label: "1–4 h ahead", color: "var(--div-neg-1)" },
-    { key: "5", label: "4.5–7 h ahead", color: "var(--div-neg-2)" },
-    { key: "6", label: "7.5 h or more ahead", color: "var(--div-neg-3)" },
+    { key: "4", label: "1–4 h ahead", color: "var(--ahead-1)" },
+    { key: "5", label: "4.5–7 h ahead", color: "var(--ahead-2)" },
+    { key: "6", label: "7.5 h or more ahead", color: "var(--ahead-3)" },
   ],
   classify: c => {
     if (c.utc_jan == null) return null;
@@ -562,14 +561,14 @@ MODES.push({
 });
 
 MODES.push(bandMode({
-  id: "life", label: "Life expectancy", title: "Life expectancy at birth", field: "life_expectancy",
+  id: "life", ramp: "dev", label: "Life expectancy", title: "Life expectancy at birth", field: "life_expectancy",
   cuts: [65, 70, 75, 80],
   labels: ["Under 65 years", "65–70", "70–75", "75–80", "Over 80"],
   fmt: v => `${v.toFixed(1)} years`, note: "World Bank, latest year (mostly 2023).",
 }));
 
 MODES.push(bandMode({
-  id: "age", label: "Median age", title: "Median age (half the people are younger)", field: "median_age",
+  id: "age", ramp: "ppl", label: "Median age", title: "Median age (half the people are younger)", field: "median_age",
   cuts: [20, 30, 38, 44],
   labels: ["Under 20 years", "20–30", "30–38", "38–44", "Over 44"],
   fmt: v => `${v.toFixed(1)} years`,
