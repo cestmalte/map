@@ -47,15 +47,19 @@
   }
   const clean = el => (el?.textContent || "").replace(/\s+/g, " ").trim();
 
+  // Articles whose current revision is broken: read this revision instead.
+  // Tunisia: the table was blanked on 13 Dec 2026; 5 Dec 2026 is the last full version.
+  const OLDID = { TUN: 1389718656 };
+
   async function one(pp) {
-    const j = await fetch("/w/api.php?action=parse&format=json&redirects=1&prop=text|revid&formatversion=2&page=" + encodeURIComponent(title(pp))).then(r => r.json());
+    const q = OLDID[pp] ? "oldid=" + OLDID[pp] : "redirects=1&page=" + encodeURIComponent(title(pp));
+    const j = await fetch("/w/api.php?action=parse&format=json&prop=text|revid&formatversion=2&" + q).then(r => r.json());
     if (!j.parse) return null;
     const doc = new DOMParser().parseFromString(j.parse.text, "text/html");
     doc.querySelectorAll("sup.reference, .reference, style").forEach(e => e.remove());
     const found = {};
     const tables = [...doc.querySelectorAll("table.wikitable")];
-    let main = tables.filter(t => /(Visa|Entry) requirement/i.test(clean(t.rows[0])));
-    if (!main.length) main = tables.filter(t => /Conditions of access/i.test(clean(t.rows[0])));  // Tunisia's layout
+    const main = tables.filter(t => /(Visa|Entry) requirement/i.test(clean(t.rows[0])));
     for (const t of main) for (const r of [...t.rows].slice(1)) {
       const id = NAMES[clean(r.cells[0])];
       if (!id || found[id] || r.cells.length < 2) continue;
@@ -78,7 +82,7 @@
   }
 
   const out = { asOf: new Date().toISOString().slice(0, 10), revisions: {}, dest: DEST, p: {} };
-  const ids = Object.keys(TITLE);
+  const ids = window.VISA_ONLY || Object.keys(TITLE);   // set VISA_ONLY = ["TUN"] to redo a few
   let i = 0;
   async function worker() {
     while (i < ids.length) {
