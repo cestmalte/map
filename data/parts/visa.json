@@ -2,10 +2,10 @@
  "countries": {
   "AFG": {
    "visa_de": {
-    "status": "visa required"
+    "status": "e-visa"
    },
    "visa_pl": {
-    "status": "visa required"
+    "status": "e-visa"
    }
   },
   "AGO": {
@@ -30,9 +30,11 @@
   },
   "AND": {
    "visa_de": {
+    "days": 90,
     "status": "visa free"
    },
    "visa_pl": {
+    "days": 90,
     "status": "visa free"
    }
   },
@@ -182,15 +184,17 @@
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 30,
+    "days": 90,
     "status": "visa free"
    }
   },
   "BLZ": {
    "visa_de": {
+    "days": 30,
     "status": "visa free"
    },
    "visa_pl": {
+    "days": 30,
     "status": "visa free"
    }
   },
@@ -262,10 +266,12 @@
   },
   "CAN": {
    "visa_de": {
-    "status": "eta"
+    "days": 180,
+    "status": "visa free"
    },
    "visa_pl": {
-    "status": "eta"
+    "days": 180,
+    "status": "visa free"
    }
   },
   "CHE": {
@@ -322,10 +328,10 @@
   },
   "CIV": {
    "visa_de": {
-    "status": "eta"
+    "status": "e-visa"
    },
    "visa_pl": {
-    "status": "eta"
+    "status": "e-visa"
    }
   },
   "CMR": {
@@ -376,8 +382,7 @@
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 30,
-    "status": "visa free"
+    "status": "eta"
    }
   },
   "CRI": {
@@ -386,7 +391,7 @@
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 180,
+    "days": 90,
     "status": "visa free"
    }
   },
@@ -437,7 +442,7 @@
     "status": "visa on arrival"
    },
    "visa_pl": {
-    "status": "visa on arrival"
+    "status": "e-visa"
    }
   },
   "DMA": {
@@ -446,7 +451,7 @@
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 180,
+    "days": 90,
     "status": "visa free"
    }
   },
@@ -464,7 +469,7 @@
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 30,
+    "days": 90,
     "status": "visa free"
    }
   },
@@ -584,13 +589,13 @@
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 360,
+    "days": 365,
     "status": "visa free"
    }
   },
   "GHA": {
    "visa_de": {
-    "status": "visa required"
+    "status": "e-visa"
    },
    "visa_pl": {
     "status": "visa required"
@@ -729,10 +734,10 @@
   },
   "IRN": {
    "visa_de": {
-    "status": "visa on arrival"
+    "status": "e-visa"
    },
    "visa_pl": {
-    "status": "visa on arrival"
+    "status": "e-visa"
    }
   },
   "IRQ": {
@@ -815,7 +820,7 @@
   },
   "KGZ": {
    "visa_de": {
-    "days": 60,
+    "days": 30,
     "status": "visa free"
    },
    "visa_pl": {
@@ -855,8 +860,7 @@
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 90,
-    "status": "visa free"
+    "status": "eta"
    }
   },
   "KWT": {
@@ -888,7 +892,7 @@
     "status": "visa required"
    },
    "visa_pl": {
-    "status": "e-visa"
+    "status": "visa on arrival"
    }
   },
   "LBY": {
@@ -919,10 +923,10 @@
   },
   "LKA": {
    "visa_de": {
-    "status": "visa on arrival"
+    "status": "eta"
    },
    "visa_pl": {
-    "status": "visa on arrival"
+    "status": "eta"
    }
   },
   "LSO": {
@@ -971,9 +975,11 @@
   },
   "MCO": {
    "visa_de": {
+    "days": 90,
     "status": "visa free"
    },
    "visa_pl": {
+    "days": 90,
     "status": "visa free"
    }
   },
@@ -1079,8 +1085,7 @@
   },
   "MOZ": {
    "visa_de": {
-    "days": 30,
-    "status": "visa free"
+    "status": "eta"
    },
    "visa_pl": {
     "status": "visa on arrival"
@@ -1106,12 +1111,10 @@
   },
   "MWI": {
    "visa_de": {
-    "days": 30,
-    "status": "visa free"
+    "status": "visa on arrival"
    },
    "visa_pl": {
-    "days": 30,
-    "status": "visa free"
+    "status": "visa on arrival"
    }
   },
   "MYS": {
@@ -1200,10 +1203,12 @@
   },
   "OMN": {
    "visa_de": {
-    "status": "visa on arrival"
+    "days": 14,
+    "status": "visa free"
    },
    "visa_pl": {
-    "status": "visa on arrival"
+    "days": 14,
+    "status": "visa free"
    }
   },
   "PAK": {
@@ -1256,10 +1261,10 @@
   },
   "PNG": {
    "visa_de": {
-    "status": "eta"
+    "status": "e-visa"
    },
    "visa_pl": {
-    "status": "eta"
+    "status": "e-visa"
    }
   },
   "POL": {
@@ -1306,10 +1311,12 @@
   },
   "QAT": {
    "visa_de": {
-    "status": "visa on arrival"
+    "days": 90,
+    "status": "visa free"
    },
    "visa_pl": {
-    "status": "visa on arrival"
+    "days": 90,
+    "status": "visa free"
    }
   },
   "ROU": {
@@ -1392,19 +1399,21 @@
   },
   "SLV": {
    "visa_de": {
-    "days": 180,
+    "days": 90,
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 180,
+    "days": 90,
     "status": "visa free"
    }
   },
   "SMR": {
    "visa_de": {
+    "days": 90,
     "status": "visa free"
    },
    "visa_pl": {
+    "days": 90,
     "status": "visa free"
    }
   },
@@ -1446,10 +1455,12 @@
   },
   "SUR": {
    "visa_de": {
-    "status": "eta"
+    "days": 90,
+    "status": "visa free"
    },
    "visa_pl": {
-    "status": "eta"
+    "days": 90,
+    "status": "visa free"
    }
   },
   "SVK": {
@@ -1488,8 +1499,7 @@
   },
   "SYC": {
    "visa_de": {
-    "days": 90,
-    "status": "visa free"
+    "status": "eta"
    },
    "visa_pl": {
     "days": 90,
@@ -1498,7 +1508,7 @@
   },
   "SYR": {
    "visa_de": {
-    "status": "e-visa"
+    "status": "visa on arrival"
    },
    "visa_pl": {
     "status": "e-visa"
@@ -1688,7 +1698,7 @@
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 90,
+    "days": 30,
     "status": "visa free"
    }
   },
@@ -1714,11 +1724,11 @@
   },
   "VUT": {
    "visa_de": {
-    "days": 120,
+    "days": 90,
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 120,
+    "days": 90,
     "status": "visa free"
    }
   },
@@ -1762,11 +1772,11 @@
   },
   "ZMB": {
    "visa_de": {
-    "days": 90,
+    "days": 30,
     "status": "visa free"
    },
    "visa_pl": {
-    "days": 90,
+    "days": 30,
     "status": "visa free"
    }
   },
@@ -1780,8 +1790,8 @@
   }
  },
  "meta": {
-  "asOf": "2026-02-17",
-  "source": "Passport Index dataset (imorte/passport-index-data)",
+  "asOf": "2026-12-13",
+  "source": "Wikipedia, “Visa requirements for … citizens” articles (CC BY-SA 4.0)",
   "topic": "visa"
  }
 }

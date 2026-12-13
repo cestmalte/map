@@ -133,7 +133,7 @@ window.PROFILE = (() => {
       classify: c => VISA.key(c[`visa_p${i}`]),
       value: c => (pp ? VISA.text(c[`visa_p${i}`]) : "Choose your passport in Settings"),
       filterable: true,
-      note: "Tourist stays, Passport Index data. Check official sources before travel.",
+      note: "Tourist stays, from Wikipedia (CC BY-SA). Check official sources before travel.",
     }));
     MODES.splice(0, 0, ...visaModes);  // visa first: the default view
 
