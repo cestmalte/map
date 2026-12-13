@@ -133,18 +133,20 @@ MODES.push(bandMode({
   note: "World Bank, latest survey (years vary; see the card). 0 = everyone has the same income, 100 = one person has all of it. Many poorer countries measure consumption, which reads a bit more equal.",
 }));
 MODES.at(-1).value = c => (c.gini == null ? null : `${c.gini.toFixed(1)} (${c.gini_year}${c.gini_year < 2010 ? ", old survey" : ""})`);
-window.REGIME = v => (v > 8 ? "Full democracy" : v > 6 ? "Flawed democracy" : v > 4 ? "Hybrid regime" : "Authoritarian");
+// V-Dem Liberal Democracy Index (0-1). Bands: this map's cut-offs, chosen so the tiers line up with the
+// familiar four-tier scheme (full / flawed / hybrid / authoritarian).
+window.REGIME = v => (v > 0.68 ? "Full democracy" : v > 0.46 ? "Flawed democracy" : v > 0.18 ? "Hybrid regime" : "Authoritarian");
 MODES.push({
-  id: "democracy", label: "Democracy", title: "Democracy Index 2025 · EIU", filterable: true,
+  id: "democracy", label: "Democracy", title: "Liberal Democracy Index 2025 · V-Dem", filterable: true,
   legend: [
-    { key: "0", label: "Full democracy (over 8)", color: "var(--div-pos-2)" },
-    { key: "1", label: "Flawed democracy (6–8)", color: "var(--div-pos-1)" },
-    { key: "2", label: "Hybrid regime (4–6)", color: "var(--div-neg-1)" },
-    { key: "3", label: "Authoritarian (4 or less)", color: "var(--div-neg-3)" },
+    { key: "0", label: "Full democracy (over 0.68)", color: "var(--div-pos-2)" },
+    { key: "1", label: "Flawed democracy (0.46–0.68)", color: "var(--div-pos-1)" },
+    { key: "2", label: "Hybrid regime (0.18–0.46)", color: "var(--div-neg-1)" },
+    { key: "3", label: "Authoritarian (0.18 or less)", color: "var(--div-neg-3)" },
   ],
-  classify: c => (c.democracy == null ? null : c.democracy > 8 ? "0" : c.democracy > 6 ? "1" : c.democracy > 4 ? "2" : "3"),
-  value: c => (c.democracy == null ? null : `${c.democracy.toFixed(2)} / 10 · ${REGIME(c.democracy)}`),
-  note: "Economist Intelligence Unit, 2025: elections, civil liberties, how government works, participation and political culture. Small states like Andorra or the Caribbean islands aren't covered.",
+  classify: c => (c.democracy == null ? null : c.democracy > 0.68 ? "0" : c.democracy > 0.46 ? "1" : c.democracy > 0.18 ? "2" : "3"),
+  value: c => (c.democracy == null ? null : `${c.democracy.toFixed(2)} / 1 · ${REGIME(c.democracy)}`),
+  note: "V-Dem (Varieties of Democracy) v16, 2025 data, CC BY-SA 4.0, via Our World in Data: free and fair elections plus press freedom, courts and checks on power, rated by about 4,000 experts. 0 = least, 1 = most democratic. Band names and cut-offs are this map's. Small states like Andorra or most Caribbean islands aren't covered.",
 });
 MODES.push({
   id: "corruption", label: "Corruption", title: "Corruption Perceptions Index 2025", filterable: true,

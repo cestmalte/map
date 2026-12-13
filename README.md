@@ -55,3 +55,6 @@ The URL hash holds the whole view (mode, month, country, legend highlight), so t
 
 cestmalte.eu/explore is a version for anyone, installable as a phone app (PWA). Its page, manifest, service worker and icons live in the website repo (`explore/`); it loads code and data from /map/ like map2.
 `js/profile.js` (loaded only there) swaps the personal bits for the visitor's own: passport(s) from `data/visa-all.json` (every passport, built by `scripts/build_visa_all.py`), home country for plugs, time difference and currency, and visited countries and wonders kept in localStorage. The scooter mode is left out because it assumes a German licence.
+
+### Democracy (V-Dem)
+`data/input/vdem-ldi.csv`: V-Dem Liberal Democracy Index 2006-2025 (v16, CC BY-SA 4.0), taken from Our World in Data's `liberal-democracy-index` grapher CSV, rows keyed by ISO3. Used by `build_indices.py` (latest year) and `build_history.py` (trend). Map bands: over 0.68 full, 0.46-0.68 flawed, 0.18-0.46 hybrid, 0.18 or less authoritarian (chosen to line up with the old EIU tiers). Replaced the EIU Democracy Index, which can't be redistributed. Next V-Dem release: March 2027.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Yearly series for the trend charts (card + hover): data/history.json.
 
-- democracy: EIU Democracy Index 2006-2025 (data/input/eiu-democracy-history.csv)
+- democracy: V-Dem Liberal Democracy Index 2006-2025 (data/input/vdem-ldi.csv)
 - cpi: Corruption Perceptions Index 2012-2025 (data/input/cpi-history.csv)
 - gdp_pc, population: World Bank 2000-2025 (data/input/wb-history.csv)
 Format: {"series": {key: {cid: [[year, value], ...]}}, "meta": {...}}
@@ -24,11 +24,21 @@ def wide(name, years, cast):
     return out
 
 
+def by_iso(name, years, cast):
+    """Like wide(), but rows are keyed by ISO3 code."""
+    out = {}
+    for x in read_pipe(name):
+        pts = sorted([y, cast(v)] for y, v in zip(years, x[1:]) if v not in ("", "-"))
+        if len(pts) >= 2:
+            out[x[0]] = pts
+    return out
+
+
 def main():
-    eiu_years = [2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013, 2012, 2011, 2010, 2008, 2006]
+    vdem_years = list(range(2025, 2005, -1))
     cpi_years = list(range(2025, 2011, -1))
     series = {
-        "democracy": wide("eiu-democracy-history.csv", eiu_years, float),
+        "democracy": by_iso("vdem-ldi.csv", vdem_years, float),
         "cpi": wide("cpi-history.csv", cpi_years, int),
         "gdp_pc": {},
         "population": {},
@@ -38,7 +48,7 @@ def main():
             series["gdp_pc"].setdefault(cid, []).append([int(y), int(g)])
         series["population"].setdefault(cid, []).append([int(y), int(p)])
     meta = {
-        "democracy": "EIU Democracy Index (0-10)",
+        "democracy": "V-Dem Liberal Democracy Index (0-1), v16",
         "cpi": "Transparency International CPI (0-100)",
         "gdp_pc": "World Bank, GDP per capita (current US$)",
         "population": "World Bank, population",

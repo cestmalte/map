@@ -108,7 +108,7 @@ window.Card = (() => {
       ];
     } },
     { title: "Politics & society", rows: c => [
-        ["Democracy (EIU)", c.democracy == null ? null : esc(c.democracy.toFixed(2) + " / 10") + ` <span class="small">${REGIME(c.democracy)}</span>`],
+        ["Democracy (V-Dem)", c.democracy == null ? null : esc(c.democracy.toFixed(2) + " / 1") + ` <span class="small">${REGIME(c.democracy)}</span>`],
         ["Democracy over time", trendHtml("democracy", c) || null],
         ["Corruption (CPI)", c.cpi == null ? null : esc(c.cpi + " / 100") + ` <span class="small">100 = very clean</span>`],
         ["Corruption over time", trendHtml("cpi", c) || null],
@@ -172,8 +172,9 @@ window.Card = (() => {
   // ---- Trend charts (card + hover tooltip) -------------------------------
   // Series live in data/history.json (window.HISTORY); TRENDS says how to draw each.
   const TRENDS = {
-    democracy: { title: "Democracy", min: 0, max: 10, guides: [4, 6, 8], fmt: v => v.toFixed(2),
-      guideNote: "dotted lines: hybrid (4), flawed (6), full democracy (8)" },
+    democracy: { title: "Democracy", min: 0, max: 1, guides: [0.18, 0.46, 0.68], fmt: v => v.toFixed(2),
+      tick: v => String(v).replace(/^0/, ""),
+      guideNote: "dotted lines: hybrid (0.18), flawed (0.46), full democracy (0.68)" },
     cpi: { title: "Corruption", min: 0, max: 100, guides: [30, 50, 70], fmt: v => String(v),
       guideNote: "higher = cleaner" },
     gdp_pc: { title: "GDP per capita", min: 0, fmt: v => FMT.usd(v), pct: true },
@@ -200,7 +201,7 @@ window.Card = (() => {
     const y = v => T + (max - v) / (max - min) * (H - T - B);
     const guides = (t.guides || []).filter(v => v > min && v < max).map(v =>
       `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" class="trend-guide"/>` +
-      (small ? "" : `<text x="${L - 4}" y="${y(v) + 3}" class="trend-tick" text-anchor="end">${v}</text>`)).join("");
+      (small ? "" : `<text x="${L - 4}" y="${y(v) + 3}" class="trend-tick" text-anchor="end">${t.tick ? t.tick(v) : v}</text>`)).join("");
     const pts = h.map(([yr, v]) => `${x(yr).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
     const dots = h.map(([yr, v]) => `<circle cx="${x(yr).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${yr === y1 ? 3 : small ? 0 : 1.6}" class="trend-dot"><title>${yr}: ${esc(t.fmt(v))}</title></circle>`).join("");
     const axis = small ? "" : `<text x="${L}" y="${H - 3}" class="trend-tick">${y0}</text><text x="${W - R}" y="${H - 3}" class="trend-tick" text-anchor="end">${y1}</text>`;
