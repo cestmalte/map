@@ -44,6 +44,11 @@ def main():
     for pp in EU + ["TUR"]:
         if pp in p:
             p[pp][idx["CYN"]] = 90
+    # Thailand scrapped its 60-day visa exemption on 15 Sep 2026 and went back to 30 days
+    # (nationthailand.com/news/general/40070641). Some nationalities went lower; check before travel.
+    for row in p.values():
+        if row[idx["THA"]] == 60:
+            row[idx["THA"]] = 30
     for pp in p:
         if pp in idx:
             p[pp][idx[pp]] = "H"

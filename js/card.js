@@ -13,7 +13,7 @@ window.Card = (() => {
   const SECTIONS = [
     { title: "Entry", rows: c => {
       const rows = [];
-      for (const [pp, label] of [["de", "🇩🇪 German"], ["pl", "🇵🇱 Polish"]]) {
+      for (const [pp, label] of window.PASSPORT_ROWS || [["de", "🇩🇪 German"], ["pl", "🇵🇱 Polish"]]) {
         const v = c[`visa_${pp}`];
         if (!v) continue;
         let txt = esc(VISA.text(v));
@@ -77,7 +77,7 @@ window.Card = (() => {
       const rows = [];
       if (c.plugs) {
         rows.push(["Plug types", c.plugs.map(t => `<span class="badge plug">${esc(t)}</span>`).join(" ")]);
-        rows.push(["German plug", esc(PLUG.text[c.plug_fit_de]) + (c.plug_note ? `<div class="estimate-note">${esc(c.plug_note)}</div>` : "")]);
+        rows.push([window.PLUG_LABEL || "German plug", esc(PLUG.text[c.plug_fit_de] || "No data") + (c.plug_note ? `<div class="estimate-note">${esc(c.plug_note)}</div>` : "")]);
       }
       if (c.voltage) {
         const low = c.voltage < 200;
@@ -87,7 +87,7 @@ window.Card = (() => {
       if (c.drive) rows.push(["Driving", `On the ${c.drive}`]);
       if (c.utc_jan != null) {
         const summer = c.utc_jul !== c.utc_jan ? ` <span class="small">(summer ${TZ.utc(c.utc_jul)})</span>` : "";
-        rows.push(["Time zone", `${TZ.utc(c.utc_jan)}${summer}<div class="estimate-note">${TZ.diff(c.utc_jan, 1, "Germany")} (winter) · ${TZ.diff(c.utc_jan, 7, "Bangkok")}` +
+        rows.push(["Time zone", `${TZ.utc(c.utc_jan)}${summer}<div class="estimate-note">${(window.TZ_REFS || [[1, "Germany", " (winter)"], [7, "Bangkok", ""]]).map(([h, n, x]) => TZ.diff(c.utc_jan, h, n) + (x || "")).join(" · ")}` +
           `${c.tz_count > 1 ? ` · country spans ${c.tz_count} time zones (capital shown)` : ""}</div>`]);
       }
       if (c.moto) rows.push(["Small scooter", esc(MOTO.text[c.moto]) + ' <span class="estimate">Estimate</span>' +
@@ -138,7 +138,7 @@ window.Card = (() => {
   function render(el, c) {
     if (!c) return empty(el);
     const badges = [
-      c.visited
+      window.PROFILE ? PROFILE.badge(c) : c.visited
         ? `<span class="badge"><span class="sw" style="background:var(--red)"></span>Visited</span>`
         : `<span class="badge">Still to explore</span>`,
     ];

@@ -50,3 +50,8 @@ The homepage-styled variant lives at cestmalte.eu/map2, in the website repo (ces
 ## Shareable links
 
 The URL hash holds the whole view (mode, month, country, legend highlight), so the Share button just copies it.
+
+## Public version (/explore)
+
+cestmalte.eu/explore is a version for anyone, installable as a phone app (PWA). Its page, manifest, service worker and icons live in the website repo (`explore/`); it loads code and data from /map/ like map2.
+`js/profile.js` (loaded only there) swaps the personal bits for the visitor's own: passport(s) from `data/visa-all.json` (every passport, built by `scripts/build_visa_all.py`), home country for plugs, time difference and currency, and visited countries and wonders kept in localStorage. The scooter mode is left out because it assumes a German licence.

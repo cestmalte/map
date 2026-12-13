@@ -5,7 +5,7 @@
   const [topo, entities, visited, countryData, WONDERS] = await Promise.all([
     d3.json(BASE + "data/world.topo.json"),
     d3.json(BASE + "data/entities.json"),
-    d3.json(BASE + "data/visited.json"),
+    window.PROFILE ? PROFILE.visited() : d3.json(BASE + "data/visited.json"),
     d3.json(BASE + "data/countries.json").catch(() => ({})),
     d3.json(BASE + "data/wonders.json").catch(() => []),
   ]);
@@ -17,6 +17,8 @@
     COUNTRIES[e.id] = { ...e, ...(countryData.countries?.[e.id] || {}), visited: visitedSet.has(e.id) };
   }
   window.COUNTRIES = COUNTRIES;
+  // public version (/explore): the visitor's passports, home country and wonders
+  if (window.PROFILE) await PROFILE.apply(COUNTRIES, WONDERS, BASE);
   window.DATA_META = countryData.meta || null;
   // yearly series for trend charts; loaded in the background so the map shows at once
   d3.json(BASE + "data/history.json").then(h => {
@@ -63,9 +65,13 @@
     .attr("class", d => "country" + (d.properties.id ? " clickable" : " inactive"))
     .attr("data-id", d => d.properties.id);
 
-  const hatchPaths = hatchLayer.selectAll("path")
-    .data(shapes.filter(d => d.properties.id && COUNTRIES[d.properties.id].visited)).join("path")
-    .attr("fill", "url(#hatch-visited)");
+  let hatchPaths;
+  function drawHatch() {
+    hatchPaths = hatchLayer.selectAll("path")
+      .data(shapes.filter(d => d.properties.id && COUNTRIES[d.properties.id].visited)).join("path")
+      .attr("fill", "url(#hatch-visited)").attr("d", path);
+  }
+  drawHatch();
 
   function layout() {
     const { width, height } = svg.node().getBoundingClientRect();
@@ -128,7 +134,11 @@
         setHover(null);
       })
       .on("mouseleave", () => { tooltip.hidden = true; })
-      .on("click", (ev, d) => { ev.stopPropagation(); select(d.country); });
+      .on("click", (ev, d) => {
+        ev.stopPropagation();
+        if (window.PROFILE) { PROFILE.toggleWonder(d); placeWonders(); toggleWonders(true); }
+        select(d.country);
+      });
     sizeDots();
   }
   const wonderNote = document.getElementById("wonder-note");
@@ -268,7 +278,7 @@
   svg.on("click", ev => { if (ev.target === svg.node() || ev.target.classList.contains("sphere")) select(null); });
 
   // Mode picker
-  const GROUPS = [
+  const GROUPS = (window.PROFILE ? PROFILE.groups : g => g)([
     ["My travels", ["visited"]],
     ["Getting in", ["visa-de", "visa-pl"]],
     ["Safety & health", ["risk", "peace", "lgbt", "vaccines", "malaria", "air"]],
@@ -279,7 +289,7 @@
     ["Politics & society", ["democracy", "corruption", "gini"]],
     ["Economy & development", ["hdi", "gdp", "urban"]],
     ["Population", ["population", "age", "life"]],
-  ];
+  ]);
   // modes with a yearly series get a small trend chart in the tooltip
   const TREND_OF = { democracy: "democracy", corruption: "cpi", gdp: "gdp_pc", population: "population" };
   MODES.forEach(m => { if (TREND_OF[m.id]) m.trend = TREND_OF[m.id]; });
@@ -353,8 +363,20 @@
     setTimeout(() => { shareBtn.textContent = "Share"; }, 1800);
   };
 
+  // the public version changes visited countries from the card
+  window.APP = {
+    refresh() {
+      drawHatch();
+      paint();
+      if (state.selected) Card.render(cardEl, COUNTRIES[state.selected]);
+      else if (!cardEl.hidden) Card.render(cardEl, null);
+    },
+    select,
+  };
+
   window.addEventListener("hashchange", readHash);
   window.addEventListener("resize", layout);
   layout();
   readHash();
+  if (window.PROFILE) PROFILE.ready();
 })();
