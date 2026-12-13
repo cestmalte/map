@@ -280,15 +280,16 @@
   // Mode picker
   const GROUPS = (window.PROFILE ? PROFILE.groups : g => g)([
     ["My travels", ["visited"]],
-    ["Getting in", ["visa-de", "visa-pl"]],
-    ["Safety & health", ["risk", "peace", "lgbt", "vaccines", "malaria", "air"]],
+    ["Entry", ["visa-de", "visa-pl"]],
+    ["Safety", ["risk", "peace", "lgbt"]],
+    ["Health", ["vaccines", "malaria", "air"]],
     ["Weather", ["weather", "sun"]],
-    ["Money & costs", ["budget", "fx", "tipping", "inflation"]],
-    ["On the ground", ["plugs", "drive", "moto", "english", "timezone"]],
+    ["Money", ["budget", "fx", "tipping", "inflation"]],
+    ["On the ground", ["plugs", "drive", "english", "timezone", "moto"]],
     ["People & culture", ["religion", "langfamily", "friendly"]],
-    ["Politics & society", ["democracy", "corruption", "gini"]],
-    ["Economy & development", ["hdi", "gdp", "urban"]],
-    ["Population", ["population", "age", "life"]],
+    ["Politics", ["democracy", "corruption", "gini"]],
+    ["Economy", ["hdi", "gdp"]],
+    ["Population", ["population", "age", "life", "urban"]],
   ]);
   // modes with a yearly series get a small trend chart in the tooltip
   const TREND_OF = { democracy: "democracy", corruption: "cpi", gdp: "gdp_pc", population: "population" };
@@ -299,12 +300,47 @@
     .map(i => `<option value="${i}">${Card.esc(byId.get(i).label)}</option>`).join("")}</optgroup>`).join("") +
     MODES.filter(m => !grouped.has(m.id)).map(m => `<option value="${m.id}">${Card.esc(m.label)}</option>`).join("");
   modeSelect.onchange = () => setMode(modeSelect.value);
+
+  // Mode picker: a button + panel listing every group, replacing the long dropdown
+  const groupOf = new Map(GROUPS.flatMap(([g, ids]) => ids.map(i => [i, g])));
+  const pickBtn = document.createElement("button");
+  pickBtn.type = "button"; pickBtn.className = "mode-btn"; pickBtn.setAttribute("aria-haspopup", "true");
+  const panel = document.createElement("div");
+  panel.className = "mode-panel"; panel.hidden = true;
+  panel.innerHTML = GROUPS.filter(([, ids]) => ids.some(i => byId.has(i))).map(([g, ids]) => `<section><h3>${Card.esc(g)}</h3>` +
+    ids.filter(i => byId.has(i)).map(i => `<button type="button" data-id="${i}">${Card.esc(byId.get(i).label)}</button>`).join("") + `</section>`).join("");
+  modeSelect.classList.add("visually-hidden");
+  modeSelect.after(pickBtn);
+  document.body.appendChild(panel);
+  function openPanel(open) {
+    panel.hidden = !open;
+    pickBtn.setAttribute("aria-expanded", open);
+    if (open) {
+      const r = pickBtn.getBoundingClientRect();
+      panel.style.setProperty("--top", r.bottom + 6 + "px");
+      panel.style.setProperty("--left", Math.max(8, Math.min(r.left, innerWidth - panel.offsetWidth - 8)) + "px");
+      panel.querySelector("button.on")?.focus();
+    }
+  }
+  pickBtn.onclick = ev => { ev.stopPropagation(); openPanel(panel.hidden); };
+  panel.onclick = ev => {
+    const b = ev.target.closest("button[data-id]");
+    if (b) { setMode(b.dataset.id); openPanel(false); }
+  };
+  document.addEventListener("click", ev => { if (!panel.hidden && !panel.contains(ev.target)) openPanel(false); });
+  document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !panel.hidden) { openPanel(false); pickBtn.focus(); } });
+  function updatePicker() {
+    const g = groupOf.get(state.mode.id);
+    pickBtn.innerHTML = `${g ? `<span class="mode-group">${Card.esc(g)}</span>` : ""}<span class="mode-name">${Card.esc(state.mode.label)}</span><span class="caret" aria-hidden="true">▾</span>`;
+    panel.querySelectorAll("button[data-id]").forEach(b => b.classList.toggle("on", b.dataset.id === state.mode.id));
+  }
   function setMode(id) {
     state.mode = MODES.find(m => m.id === id) || MODES[0];
     state.highlight = null;
     modeSelect.value = state.mode.id;
     document.getElementById("visited-toggle-wrap").classList.toggle("disabled", state.mode.showVisitedToggle === false);
     monthWrap.hidden = !state.mode.monthly;
+    updatePicker();
     paint();
     writeHash();
   }

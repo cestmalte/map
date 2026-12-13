@@ -14,6 +14,8 @@ window.PROFILE = (() => {
   const EXTRA = { HKG: "Hong Kong", MAC: "Macao" };   // passports/destinations that aren't separate countries
   const TOKEN = { F: "visa free", T: "eta", A: "visa on arrival", E: "e-visa", V: "visa required", N: "no admission", H: "home" };
   const nameOf = id => C[id]?.name || EXTRA[id] || id;
+  let DEMONYM = {};
+  const ppName = id => `${DEMONYM[id] || nameOf(id)} passport`;
   const flagOf = id => C[id]?.flag || (id === "HKG" ? "🇭🇰" : id === "MAC" ? "🇲🇴" : "");
 
   // ---- visa --------------------------------------------------------------
@@ -46,7 +48,8 @@ window.PROFILE = (() => {
     C = COUNTRIES; WONDERS = wonders;
     const visitedW = new Set(p.wonders);
     WONDERS.forEach(w => { w.visited = visitedW.has(w.name); });
-    return d3.json(BASE + "data/visa-all.json").catch(() => null).then(v => {
+    return Promise.all([d3.json(BASE + "data/visa-all.json").catch(() => null), d3.json(BASE + "data/demonyms.json").catch(() => ({}))]).then(([v, dm]) => {
+      DEMONYM = dm || {};
       if (v) { VISA_ALL = v; v.idx = Object.fromEntries(v.dest.map((d, i) => [d, i])); }
       configure();
     });
@@ -65,14 +68,14 @@ window.PROFILE = (() => {
         if (c.id === "CHN") c[`visa_p${i}_sub`] = ["HKG", "MAC"].map(d => ({ name: EXTRA[d], ...(visaFor(pp, d) || { status: "unknown" }) }));
       });
     }
-    window.PASSPORT_ROWS = pps.map((pp, i) => [`p${i}`, `${flagOf(pp)} ${nameOf(pp)}`]);
+    window.PASSPORT_ROWS = pps.map((pp, i) => [`p${i}`, `${flagOf(pp)} ${ppName(pp).replace(/ passport$/, "")}`]);
 
     // Modes: replace Malte's passports with the visitor's, drop the German-licence scooter mode
     for (let i = MODES.length - 1; i >= 0; i--) if (/^visa-|^moto$/.test(MODES[i].id)) MODES.splice(i, 1);
     const visaModes = (pps.length ? pps : [null]).map((pp, i) => ({
       id: `visa-p${i}`,
-      label: pp ? `Visa: ${nameOf(pp)} passport` : "Visa: choose your passport",
-      title: pp ? `Visa · ${flagOf(pp)} ${nameOf(pp)} passport` : "Visa · choose your passport in Settings",
+      label: pp ? ppName(pp) : "Choose your passport",
+      title: pp ? `Visa · ${flagOf(pp)} ${ppName(pp)}` : "Visa · choose your passport in Settings",
       legend: VISA.legend,
       classify: c => VISA.key(c[`visa_p${i}`]),
       value: c => (pp ? VISA.text(c[`visa_p${i}`]) : "Choose your passport in Settings"),
@@ -98,14 +101,14 @@ window.PROFILE = (() => {
       plugs.legend = plugs.legend.filter(l => l.key !== "mostly");
       plugs.note = `Your plug: type ${plug} (from ${nameOf(home.id)}). Estimate from the socket types each country uses (IEC list). Low voltage (100–127 V) is flagged on the card.`;
     }
-    plugs.label = "Plugs: does your plug fit?";
+    plugs.label = "Plugs";
     plugs.title = home ? `Do plugs from ${nameOf(home.id)} fit?` : "Do your plugs fit?";
     window.PLUG_LABEL = plug ? `Your plug (${plug})` : "Your plug";
 
     // Time zone vs. home
     const tz = MODES.find(m => m.id === "timezone");
     const ref = home?.utc_jan ?? 0, refName = home ? nameOf(home.id) : "UTC";
-    tz.label = `Time difference to ${refName}`;
+    tz.label = "Time difference";
     tz.title = `Time difference to ${refName} (January)`;
     const base = tz.classify;
     tz.classify = c => (c.utc_jan == null ? null : base({ utc_jan: c.utc_jan - ref + 1 }));
@@ -155,7 +158,7 @@ window.PROFILE = (() => {
   function groups(GROUPS) {
     return GROUPS.map(([g, ids]) => {
       if (g === "My travels") return ["Your travels", ids];
-      if (g === "Getting in") return [g, MODES.filter(m => m.id.startsWith("visa-p")).map(m => m.id)];
+      if (g === "Entry") return [g, MODES.filter(m => m.id.startsWith("visa-p")).map(m => m.id)];
       return [g, ids.filter(i => i !== "moto")];
     });
   }

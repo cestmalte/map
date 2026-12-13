@@ -44,7 +44,7 @@ window.VISA = {
 for (const [pp, flag, who] of [["de", "🇩🇪", "German"], ["pl", "🇵🇱", "Polish"]]) {
   MODES.push({
     id: `visa-${pp}`,
-    label: `Visa: ${who} passport`,
+    label: `${who} passport`,
     title: `Visa · ${flag} ${who} passport`,
     legend: VISA.legend,
     classify: c => VISA.key(c[`visa_${pp}`]),
@@ -65,7 +65,7 @@ window.RISK = {
 };
 MODES.push({
   id: "risk",
-  label: "Risk level (Auswärtiges Amt)",
+  label: "Travel warnings",
   title: "Risk · Auswärtiges Amt",
   legend: ["warning", "partial", "none"].map(k => ({ key: k, label: `${RISK.info[k].icon} ${RISK.info[k].label}`.trim(), color: RISK.info[k].color })),
   classify: c => (c.risk === "home" ? "none" : c.risk ?? null),
@@ -101,7 +101,7 @@ function bandMode({ id, label, title, field, cuts, labels, fmt, note, ramp = "se
   };
 }
 MODES.push(bandMode({
-  id: "gdp", ramp: "dev", label: "GDP per capita", title: "GDP per capita (US$)", field: "gdp_pc_usd",
+  id: "gdp", ramp: "dev", label: "GDP per person", title: "GDP per person (US$)", field: "gdp_pc_usd",
   cuts: [1500, 5000, 15000, 40000],
   labels: ["Under $1,500", "$1,500 – 5,000", "$5,000 – 15,000", "$15,000 – 40,000", "Over $40,000"],
   fmt: FMT.usd, note: "World Bank, latest year (mostly 2025).",
@@ -113,20 +113,20 @@ MODES.push(bandMode({
   fmt: FMT.pop, note: "World Bank, 2025.",
 }));
 MODES.push(bandMode({
-  id: "inflation", ramp: "cost", label: "Inflation", title: "Inflation (consumer prices)", field: "inflation_pct",
+  id: "inflation", ramp: "cost", label: "Inflation", title: "Inflation · consumer prices", field: "inflation_pct",
   cuts: [2, 5, 10, 30],
   labels: ["Under 2%", "2 – 5%", "5 – 10%", "10 – 30%", "Over 30%"],
   fmt: FMT.pct, note: "Yearly change, World Bank (mostly 2025).",
 }));
 MODES.push(bandMode({
-  id: "hdi", ramp: "dev", label: "Development (HDI)", title: "Human Development Index 2025", field: "hdi",
+  id: "hdi", ramp: "dev", label: "Human development", title: "Human Development Index 2025", field: "hdi",
   cuts: [0.55, 0.7, 0.8, 0.9],
   labels: ["Low (under 0.550)", "Medium (0.550–0.699)", "High (0.700–0.799)", "Very high (0.800–0.899)", "Very high, top (0.900+)"],
   fmt: v => `${v.toFixed(3)} · ${v >= 0.8 ? "very high" : v >= 0.7 ? "high" : v >= 0.55 ? "medium" : "low"} human development`,
   note: "UNDP Human Development Report 2026: health, education and income in one number. UNDP's top tier is 0.800+, split here at 0.900 because most of Europe sits above it. Not rated: Taiwan, Kosovo, North Korea, Monaco, Vatican, N. Cyprus.",
 }));
 MODES.push(bandMode({
-  id: "gini", ramp: "cost", label: "Inequality (Gini)", title: "Income inequality · Gini index", field: "gini",
+  id: "gini", ramp: "cost", label: "Inequality", title: "Income inequality · Gini index", field: "gini",
   cuts: [30, 35, 40, 45],
   labels: ["Under 30 (very equal)", "30–35", "35–40", "40–45", "Over 45 (very unequal)"],
   fmt: v => `${v.toFixed(1)}`,
@@ -135,7 +135,7 @@ MODES.push(bandMode({
 MODES.at(-1).value = c => (c.gini == null ? null : `${c.gini.toFixed(1)} (${c.gini_year}${c.gini_year < 2010 ? ", old survey" : ""})`);
 window.REGIME = v => (v > 8 ? "Full democracy" : v > 6 ? "Flawed democracy" : v > 4 ? "Hybrid regime" : "Authoritarian");
 MODES.push({
-  id: "democracy", label: "Democracy (EIU)", title: "Democracy Index 2025 · EIU", filterable: true,
+  id: "democracy", label: "Democracy", title: "Democracy Index 2025 · EIU", filterable: true,
   legend: [
     { key: "0", label: "Full democracy (over 8)", color: "var(--div-pos-2)" },
     { key: "1", label: "Flawed democracy (6–8)", color: "var(--div-pos-1)" },
@@ -147,7 +147,7 @@ MODES.push({
   note: "Economist Intelligence Unit, 2025: elections, civil liberties, how government works, participation and political culture. Small states like Andorra or the Caribbean islands aren't covered.",
 });
 MODES.push({
-  id: "corruption", label: "Corruption (CPI)", title: "Corruption Perceptions Index 2025", filterable: true,
+  id: "corruption", label: "Corruption", title: "Corruption Perceptions Index 2025", filterable: true,
   legend: [
     { key: "0", label: "75–100 · very clean", color: "var(--div-pos-2)" },
     { key: "1", label: "60–74", color: "var(--div-pos-1)" },
@@ -160,7 +160,7 @@ MODES.push({
   note: "Transparency International, 2025: how corrupt the public sector is seen to be by experts and business people. 0 = highly corrupt, 100 = very clean. Global average 42.",
 });
 MODES.push(bandMode({
-  id: "urban", ramp: "ppl", label: "Urbanisation", title: "Share of people living in cities and towns", field: "urban_pct",
+  id: "urban", ramp: "ppl", label: "City dwellers", title: "Share of people living in cities and towns", field: "urban_pct",
   cuts: [30, 50, 70, 85],
   labels: ["Under 30%", "30–50%", "50–70%", "70–85%", "Over 85%"],
   fmt: FMT.pct, note: "World Bank (UN World Urbanization Prospects), latest year. Each country defines 'urban' its own way, so compare loosely.",
@@ -192,7 +192,7 @@ window.FX = {
 };
 MODES.push({
   id: "fx",
-  label: "Exchange rate: favourable?",
+  label: "Exchange rate",
   title: "Euro vs. usual rate",
   legend: [
     { key: "p3", label: "Very favourable (+15% or more)", color: "var(--div-pos-3)" },
@@ -222,7 +222,7 @@ window.PLUG = {
 };
 MODES.push({
   id: "plugs",
-  label: "Plugs: do German plugs fit?",
+  label: "Plugs",
   title: "Do German plugs fit?",
   legend: [
     { key: "yes", label: "Fits", color: "var(--div-pos-2)" },
@@ -260,7 +260,7 @@ window.MOTO = {
 };
 MODES.push({
   id: "moto",
-  label: "Scooters: licence needed?",
+  label: "Scooter licence",
   title: "Small scooters: do I need a licence?",
   legend: [
     { key: "none", label: MOTO.label.none, color: "var(--div-pos-3)" },
@@ -309,13 +309,13 @@ function categoricalMode({ id, label, title, field, hues, note }) {
   return mode;
 }
 MODES.push(bandMode({
-  id: "budget", ramp: "cost", label: "Daily budget (estimate)", title: "Daily budget · mid-range, per person", field: "budget_eur",
+  id: "budget", ramp: "cost", label: "Daily budget", title: "Daily budget · mid-range, per person", field: "budget_eur",
   cuts: [45, 65, 100, 150],
   labels: ["Under €45", "€45 – 65", "€65 – 100", "€100 – 150", "Over €150"],
   fmt: v => `€${v} per day`, note: "Estimate: simple hotel (shared double), local restaurants, transport, one sight.",
 }));
 MODES.push({
-  id: "tipping", label: "Tipping culture (estimate)", title: "Tipping in restaurants", filterable: true,
+  id: "tipping", label: "Tipping", title: "Tipping in restaurants", filterable: true,
   legend: [
     { key: "0", label: "Not expected", color: "var(--seq-1)" },
     { key: "1", label: "Round up", color: "var(--seq-2)" },
@@ -344,7 +344,7 @@ window.mainBranch = c => {
 };
 (() => {
   const m = categoricalMode({
-    id: "religion", label: "Religion (largest group)", title: "Largest religious group",
+    id: "religion", label: "Religion", title: "Largest religious group",
     field: "religion", hues: { Christianity: "blue", Islam: "green", Buddhism: "saffron", Hinduism: "magenta", Judaism: "violet", "Folk religion": "aqua", Unaffiliated: "slate" },
     note: "Pew Research Center 2020. Click ▸ to split a religion into its branches.",
   });
@@ -369,7 +369,7 @@ window.mainBranch = c => {
   MODES.push(m);
 })();
 MODES.push(bandMode({
-  id: "friendly", ramp: "dev", label: "Friendliness (estimate)", title: "Friendliness towards visitors", field: "friendly",
+  id: "friendly", ramp: "dev", label: "Friendliness", title: "Friendliness towards visitors", field: "friendly",
   cuts: [2, 3, 4, 5],
   labels: ["1 · Reserved", "2", "3 · Polite but reserved", "4 · Friendly", "5 · Very warm"],
   fmt: v => `${v} / 5`, note: "Subjective estimate from expat surveys and travel reports.",
@@ -377,7 +377,7 @@ MODES.push(bandMode({
 
 /* ---- Health: vaccines & malaria --------------------------------------- */
 MODES.push({
-  id: "vaccines", label: "Vaccines", title: "Travel vaccines (beyond routine)", filterable: true,
+  id: "vaccines", label: "Vaccines", title: "Travel vaccines beyond routine", filterable: true,
   legend: [
     { key: "few", label: "Optional ones only", color: "var(--div-mid)" },
     { key: "hepa", label: "Hepatitis A advised", color: "var(--cost-1)" },
@@ -401,7 +401,7 @@ MODES.push({
   note: "CDC Travelers' Health. See a travel doctor 4–6 weeks before you go.",
 });
 MODES.push({
-  id: "malaria", label: "Malaria risk", title: "Malaria (CDC: medicine advised)", filterable: true,
+  id: "malaria", label: "Malaria", title: "Malaria · where CDC advises medicine", filterable: true,
   legend: [
     { key: "no", label: "No preventive medicine needed", color: "var(--div-mid)" },
     { key: "some", label: "In some areas", color: "var(--cost-2)" },
@@ -424,7 +424,7 @@ function cutIndex(v, cuts) { let i = 0; while (i < cuts.length && v >= cuts[i]) 
 
 MODES.push({
   id: "weather", monthly: true,
-  label: "Weather by month (temperature)",
+  label: "Temperature",
   get title() { return `Average temperature · ${MONTHS[MONTH]}`; },
   legend: [
     { key: "0", label: "Below 0 °C", color: "var(--cold-3)" },
@@ -441,7 +441,7 @@ MODES.push({
 });
 MODES.push({
   id: "sun", monthly: true,
-  label: "Sunshine by month",
+  label: "Sunshine",
   get title() { return `Sunshine · ${MONTHS[MONTH]}`; },
   legend: [
     { key: "0", label: "Under 4 h a day", color: "var(--sun-1)" },
@@ -461,7 +461,7 @@ window.ENGLISH = {
 };
 MODES.push({
   id: "english",
-  label: "English level",
+  label: "English",
   title: "How well people speak English",
   legend: [
     { key: "native", label: ENGLISH.native, color: "var(--div-pos-3)" },
@@ -479,7 +479,7 @@ MODES.push({
 
 MODES.push({
   id: "peace",
-  label: "Safety (Global Peace Index)",
+  label: "Peacefulness",
   title: "How peaceful · Global Peace Index 2026",
   legend: [
     { key: "0", label: "Very peaceful (under 1.6)", color: "var(--div-pos-2)" },
@@ -496,7 +496,7 @@ MODES.push({
 
 MODES.push({
   id: "lgbt",
-  label: "LGBTQ+ safety (Equaldex)",
+  label: "LGBTQ+ equality",
   title: "LGBTQ+ equality · Equaldex",
   legend: [
     { key: "0", label: "75–100: very equal", color: "var(--div-pos-2)" },
@@ -521,7 +521,7 @@ window.TZ = {
 };
 MODES.push({
   id: "timezone",
-  label: "Time difference to Germany",
+  label: "Time difference",
   title: "Time difference to Germany (winter)",
   legend: [
     { key: "0", label: "9 h or more behind", color: "var(--behind-3)" },
@@ -544,7 +544,7 @@ MODES.push({
 
 MODES.push({
   id: "air",
-  label: "Air pollution in cities (PM2.5)",
+  label: "Air quality",
   title: "City air pollution · PM2.5 2025",
   legend: [
     { key: "0", label: "Up to 5 µg/m³ (meets WHO)", color: "var(--div-pos-2)" },
@@ -568,7 +568,7 @@ MODES.push(bandMode({
 }));
 
 MODES.push(bandMode({
-  id: "age", ramp: "ppl", label: "Median age", title: "Median age (half the people are younger)", field: "median_age",
+  id: "age", ramp: "ppl", label: "Median age", title: "Median age · half the people are younger", field: "median_age",
   cuts: [20, 30, 38, 44],
   labels: ["Under 20 years", "20–30", "30–38", "38–44", "Over 44"],
   fmt: v => `${v.toFixed(1)} years`,

@@ -229,3 +229,34 @@ button.link { font: inherit; background: none; border: 0; padding: 0; color: inh
 }
 /* touch screens have no hover: the tap opens the card instead of a tooltip */
 @media (hover: none) { .tooltip { display: none !important; } }
+
+/* ---- Mode picker (button + grouped panel; the <select> stays for forms/a11y) ---- */
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.mode-btn {
+  display: inline-flex; align-items: center; gap: var(--s2); height: 36px; min-width: 250px; padding: 0 var(--s3);
+  font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius); cursor: pointer;
+}
+.mode-btn:hover, .mode-btn[aria-expanded="true"] { border-color: var(--ink); }
+.mode-group { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.mode-name { font-weight: 600; white-space: nowrap; }
+.mode-btn .caret { margin-left: auto; color: var(--muted); font-size: 11px; }
+.mode-panel {
+  position: fixed; top: var(--top, 60px); left: var(--left, 8px); z-index: 40;
+  width: min(780px, calc(100vw - 16px)); max-height: calc(100vh - var(--top, 60px) - 16px); overflow: auto;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: var(--s4) var(--s4);
+  padding: var(--s4); background: var(--panel); border: 1px solid var(--rule); border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .12); font-size: 14px;
+}
+.mode-panel[hidden] { display: none; }
+.mode-panel h3 { margin: 0 0 var(--s1); padding: 0 var(--s2); font: 600 11px/1.6 var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.mode-panel button {
+  display: block; width: 100%; text-align: left; font: inherit; color: var(--ink);
+  background: none; border: 0; border-radius: 6px; padding: 4px var(--s2); cursor: pointer;
+}
+.mode-panel button:hover { background: var(--paper); }
+.mode-panel button.on { background: var(--ink); color: var(--panel); }
+@media (max-width: 760px) {
+  .mode-btn { width: 100%; min-width: 0; }
+  .mode-panel { top: auto; bottom: 8px; left: 8px !important; right: 8px; width: auto; max-height: 72dvh;
+    grid-template-columns: repeat(2, 1fr); gap: var(--s3); }
+}
