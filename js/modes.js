@@ -146,7 +146,7 @@ MODES.push({
   ],
   classify: c => (c.democracy == null ? null : c.democracy > 0.68 ? "0" : c.democracy > 0.46 ? "1" : c.democracy > 0.18 ? "2" : "3"),
   value: c => (c.democracy == null ? null : `${c.democracy.toFixed(2)} / 1 · ${REGIME(c.democracy)}`),
-  note: "V-Dem (Varieties of Democracy) v16, 2025 data, CC BY-SA 4.0, via Our World in Data: free and fair elections plus press freedom, courts and checks on power, rated by about 4,000 experts. 0 = least, 1 = most democratic. Band names and cut-offs are this map's. Small states like Andorra or most Caribbean islands aren't covered.",
+  note: "V-Dem 2025 (CC BY-SA 4.0, via Our World in Data). Elections, press freedom, courts and checks on power. 0 = least, 1 = most democratic. Some small states not covered.",
 });
 MODES.push({
   id: "corruption", label: "Corruption", title: "Corruption Perceptions Index 2025", filterable: true,
