@@ -332,7 +332,22 @@ window.PROFILE = (() => {
   window.addEventListener("hashchange", () => { if (Object.keys(C).length) checkImport(); });
 
   // after app.js has drawn the map
+  // Easter egg (New 7 Wonders) on phones: no "7" key, so press and hold the Travel Atlas logo.
+  function eggOnLogo() {
+    const logo = document.querySelector(".topbar .logo"), egg = document.getElementById("egg");
+    if (!logo || !egg) return;
+    let timer = null, fired = false;
+    const stop = () => { clearTimeout(timer); timer = null; };
+    logo.addEventListener("pointerdown", () => { fired = false; timer = setTimeout(() => { fired = true; egg.click(); navigator.vibrate?.(30); }, 700); });
+    ["pointerup", "pointerleave", "pointercancel"].forEach(t => logo.addEventListener(t, stop));
+    logo.addEventListener("click", ev => { if (fired) { ev.preventDefault(); fired = false; } });
+    logo.addEventListener("contextmenu", ev => ev.preventDefault());
+    logo.style.webkitTouchCallout = "none";
+    logo.style.userSelect = "none";
+  }
+
   function ready() {
+    eggOnLogo();
     (window.DATA_META?.sources || []).forEach(src => {
       src.source = src.source.split("; ").filter(x => !/^(EF EPI|Global Peace Index|Equaldex|IQAir)/.test(x)).join("; ");
     });
