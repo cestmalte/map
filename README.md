@@ -11,7 +11,8 @@ Colour the world by visa needs, risk, budget and more; click a country for its c
 |---|---|
 | `build_geo.py` | `data/world.topo.json`, `data/entities.json` (198 countries) |
 | `build_visited.py` | `data/visited.json` from `data/input/my-countries.txt` |
-| `build_visa.py` | Visa for German + Polish passports (Passport Index; corrections in `data/input/visa-overrides.csv`) |
+| `build_visa_all.py` | Visa for every passport, `data/visa-all.json`, from Wikipedia (see below; corrections in `data/input/visa-overrides.csv`) |
+| `build_visa.py` | German + Polish passports for /map, taken from `data/visa-all.json` (run `build_visa_all.py` first) |
 | `build_risk.py` | Auswärtiges Amt travel warnings (open data API) |
 | `build_basics.py` | Capital, currency, flag, languages (mledoze/countries) + World Bank economy/population snapshot (`--refresh-wb`) |
 | `build_money.py` | Exchange rate vs. long-run average (`data/input/exchange-snapshot.csv`) |
@@ -28,6 +29,9 @@ with a header saying where they came from, so they can be refreshed by hand.
 To update the countries you've visited, edit `data/input/my-countries.txt` and run `python3 scripts/build_visited.py`.
 
 Map shapes: Natural Earth (public domain).
+
+### Visa (`visa_wikipedia_scraper.js`, `build_visa_all.py`)
+Source: Wikipedia's "Visa requirements for <X> citizens" articles, CC BY-SA 4.0. `data/visa-all.json` and `data/input/visa-wikipedia.json` are derived from them, so they are CC BY-SA 4.0 too (credit Wikipedia, share alike). Wikipedia blocks the build container, so the scrape runs in a browser: open en.wikipedia.org, paste `scripts/visa_wikipedia_scraper.js` into the console, save the printed JSON as `data/input/visa-wikipedia.json`, then run `build_visa_all.py`, `build_visa.py` and `merge.py`. Where a cell offers several ways in, the easiest wins. Known gaps: Tunisia's article has no requirement table; Northern Cyprus has almost none.
 
 ### Motorbike on a car licence (`build_motorbike.py`)
 Researched estimate in `data/input/motorbike.csv` (overrides with notes); other countries get a regional default (Europe, North America, Australia/NZ: mopeds only; elsewhere: licence needed, rarely checked). Rerun after editing the CSV, then `merge.py`.
