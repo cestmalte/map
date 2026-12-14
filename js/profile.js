@@ -346,8 +346,21 @@ window.PROFILE = (() => {
     logo.style.userSelect = "none";
   }
 
+  // ...or search for the wonders: "7 wonders", "seven wonders", "wonders".
+  function eggInSearch() {
+    const search = document.getElementById("search"), egg = document.getElementById("egg");
+    if (!search || !egg) return;
+    search.addEventListener("input", () => {
+      if (/^\s*(7|seven)?\s*wonders?\s*$/i.test(search.value)) {
+        search.value = ""; search.blur();
+        if (document.querySelector(".wonders")?.style.display === "none") egg.click();
+      }
+    });
+  }
+
   function ready() {
     eggOnLogo();
+    eggInSearch();
     (window.DATA_META?.sources || []).forEach(src => {
       src.source = src.source.split("; ").filter(x => !/^(EF EPI|Global Peace Index|Equaldex|IQAir)/.test(x)).join("; ");
     });
