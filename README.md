@@ -1,6 +1,8 @@
 # Travel world map
 
-Personal interactive world map, live at **https://cestmalte.eu/map**.
+Personal interactive world map, live at **https://cestmalte.eu/v0.2** (old address /map forwards there).
+
+Version addresses: v0.2 = personal map (page in the website repo `v0.2/`), v0.3 = homepage-styled map (`v0.3/`), v0.4 = Travel Atlas (`v0.4/`), v0.6 = Explore 2 (`v0.6/`). Old addresses /map, /map2, /explore, /explore2 forward to them. This repo still serves the shared code and data at /map/ (css/, js/, data/, vendor/), so those paths must not move.
 Colour the world by visa needs, risk, budget and more; click a country for its card.
 
 - Static site: plain HTML/CSS/JS with D3, no build step. Open `index.html` via any static server.
@@ -49,7 +51,7 @@ Researched estimate in `data/input/motorbike.csv` (overrides with notes); other 
 
 ## map2
 
-The homepage-styled variant lives at cestmalte.eu/map2, in the website repo (cestmalte/cestmalte.github.io, folder `map2/`). It loads JS, CSS and data from /map/, so data changes here show up in both. `map2/index.html` here only redirects to /map2/.
+The homepage-styled variant lives at cestmalte.eu/v0.3, in the website repo (cestmalte/cestmalte.github.io, folder `v0.3/`). It loads JS, CSS and data from /map/, so data changes here show up in both. `map2/index.html` here only redirects to /v0.3/.
 
 ## Shareable links
 
@@ -57,7 +59,7 @@ The URL hash holds the whole view (mode, month, country, legend highlight), so t
 
 ## Public version (/explore)
 
-cestmalte.eu/explore is a version for anyone, installable as a phone app (PWA). Its page, manifest, service worker and icons live in the website repo (`explore/`); it loads code and data from /map/ like map2.
+cestmalte.eu/v0.4 (was /explore) is a version for anyone, installable as a phone app (PWA). Its page, manifest, service worker and icons live in the website repo (`v0.4/`); it loads code and data from /map/ like map2.
 `js/profile.js` (loaded only there) swaps the personal bits for the visitor's own: passport(s) from `data/visa-all.json` (every passport, built by `scripts/build_visa_all.py`), home country for plugs, time difference and currency, and visited countries and wonders kept in localStorage. The scooter mode is left out because it assumes a German licence.
 
 ### Democracy (V-Dem)
