@@ -1,9 +1,24 @@
-# Travel world map
+# Travel Atlas (interactive world map)
 
-Personal interactive world map, live at **https://cestmalte.eu/v0.2** (old address /map forwards there).
+Colour the world by visa needs, travel warnings, budget, plugs, climate and more; click a country for its card.
+The newest version is **v0.10**, live at **https://cestmalte.eu/explore** (that fixed address always forwards to the newest version, now `/v0.10/`).
 
-Version addresses: v0.2 = personal map (page in the website repo `v0.2/`), v0.3 = homepage-styled map (`v0.3/`), v0.4 = Travel Atlas (`v0.4/`), v0.6 = Explore 2 (`v0.6/`). Old addresses /map, /map2, /explore, /explore2 forward to them. This repo still serves the shared code and data at /map/ (css/, js/, data/, vendor/), so those paths must not move.
-Colour the world by visa needs, risk, budget and more; click a country for its card.
+## Where things live
+
+| Version | Address | What it is | Code |
+|---|---|---|---|
+| 0.2 | /v0.2 | Personal map (Malte's passports and visited countries) | page in the website repo, code and data here |
+| 0.3 | /v0.3 | Homepage-styled personal map | page in the website repo, code and data here |
+| 0.4 | /v0.4 | Travel Atlas, public version for anyone (PWA) | page in the website repo, code and data here |
+| 0.6 to 0.9 | /v0.6 ... /v0.9 | Explore 2 rounds: new maps, dark mode (0.8), Android app (0.8) | website repo, folder per version |
+| **0.10** | **/v0.10** | Smooth movement, endless sideways map, start maps (political, plain, physical), Borders in history, climate zone overlay, phone pull-up card | website repo, `v0.10/` |
+
+- **This repo** (cestmalte/map) serves /map/ and holds the original data pipeline (`scripts/`, `data/`). Versions 0.2 to 0.4 load their code and data from /map/ (css/, js/, data/, vendor/), so those paths must not move. Old addresses /map, /map2, /explore2 forward to the version addresses.
+- **Website repo** (cestmalte/cestmalte.github.io) holds every version page from 0.6 on, the `/explore/` redirect (change `/v0.X/` in `explore/index.html`, 3 places, on each release), the Android app (`android/`, see its README) and the exchange-rate workflow (`.github/workflows/v0.6-fx.yml`, every 3 days).
+- **v0.10 is self-contained**: it no longer loads anything from /map/. Its core data lives in `v0.10/data/core/`, copied from here with `python3 v0.10/scripts/copy_core_data.py ../map` (run in the website repo with this repo cloned next to it). The copy leaves out fields whose licence blocks commercial use (Global Peace Index, Equaldex, EF English, IQAir), so after rebuilding data here, rerun the copy to bring it into the app.
+- v0.10 also builds its own extra layers: `v0.10/scripts/build_physical.sh` (Natural Earth relief), `build_history_climate.sh` (historical borders from historical-basemaps, GPL-3.0; Köppen climate zones from Beck et al. 2018, CC BY 4.0).
+
+## Data pipeline (this repo)
 
 - Static site: plain HTML/CSS/JS with D3, no build step. Open `index.html` via any static server.
 - Design rules: [DESIGN.md](DESIGN.md)
@@ -49,18 +64,13 @@ Researched estimate in `data/input/motorbike.csv` (overrides with notes); other 
 - Air pollution: IQAir 2025 country PM2.5 (`iqair-2025.csv`), built in `build_indices.py`.
 - Median age: CIA World Factbook 2024 via Wikipedia (`median-age-2024.csv`), built in `build_indices.py`.
 
-## map2
-
-The homepage-styled variant lives at cestmalte.eu/v0.3, in the website repo (cestmalte/cestmalte.github.io, folder `v0.3/`). It loads JS, CSS and data from /map/, so data changes here show up in both. `map2/index.html` here only redirects to /v0.3/.
-
 ## Shareable links
 
 The URL hash holds the whole view (mode, month, country, legend highlight), so the Share button just copies it.
 
-## Public version (/explore)
+## Public version (`js/profile.js`)
 
-cestmalte.eu/v0.4 (was /explore) is a version for anyone, installable as a phone app (PWA). Its page, manifest, service worker and icons live in the website repo (`v0.4/`); it loads code and data from /map/ like map2.
-`js/profile.js` (loaded only there) swaps the personal bits for the visitor's own: passport(s) from `data/visa-all.json` (every passport, built by `scripts/build_visa_all.py`), home country for plugs, time difference and currency, and visited countries and wonders kept in localStorage. The scooter mode is left out because it assumes a German licence.
+Loaded only by the public versions. It swaps the personal bits for the visitor's own: passport(s) from `data/visa-all.json` (every passport, built by `scripts/build_visa_all.py`), home country for plugs, time difference and currency, and visited countries and wonders kept in localStorage. The scooter mode is left out because it assumes a German licence.
 
 ### Democracy (V-Dem)
 `data/input/vdem-ldi.csv`: V-Dem Liberal Democracy Index 2006-2025 (v16, CC BY-SA 4.0), taken from Our World in Data's `liberal-democracy-index` grapher CSV, rows keyed by ISO3. Used by `build_indices.py` (latest year) and `build_history.py` (trend). Map bands: over 0.68 full, 0.46-0.68 flawed, 0.18-0.46 hybrid, 0.18 or less authoritarian (chosen to line up with the old EIU tiers). Replaced the EIU Democracy Index, which can't be redistributed. Next V-Dem release: March 2027.
