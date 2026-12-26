@@ -459,58 +459,40 @@ MODES.push({
 });
 
 window.ENGLISH = {
-  native: "English-speaking country", veryhigh: "Very high", high: "High", moderate: "Moderate", low: "Low", verylow: "Very low",
+  native: "English-speaking country", e50: "Most people (50–80%)", e25: "A quarter to half (25–50%)", e10: "Some (10–25%)", e0: "Few (under 10%)",
 };
 MODES.push({
   id: "english",
   label: "English",
-  title: "How well people speak English",
+  title: "Share of people who speak English · Wikipedia",
   legend: [
     { key: "native", label: ENGLISH.native, color: "var(--div-pos-3)" },
-    { key: "veryhigh", label: "Very high", color: "var(--div-pos-2)" },
-    { key: "high", label: "High", color: "var(--div-pos-1)" },
-    { key: "moderate", label: "Moderate", color: "var(--div-mid)" },
-    { key: "low", label: "Low", color: "var(--div-neg-1)" },
-    { key: "verylow", label: "Very low", color: "var(--div-neg-3)" },
+    { key: "e50", label: ENGLISH.e50, color: "var(--div-pos-1)" },
+    { key: "e25", label: ENGLISH.e25, color: "var(--div-mid)" },
+    { key: "e10", label: ENGLISH.e10, color: "var(--div-neg-1)" },
+    { key: "e0", label: ENGLISH.e0, color: "var(--div-neg-3)" },
   ],
   classify: c => c.english ?? null,
-  value: c => (c.english ? ENGLISH[c.english] + (c.english_score ? ` (EF score ${c.english_score})` : "") : null),
+  value: c => (c.english ? ENGLISH[c.english] + (c.en_pct != null ? ` · ${Math.round(c.en_pct)}% speak English` : " · official language") : null),
   filterable: true,
-  note: "EF English Proficiency Index 2025 (adults who took the EF test, so city-biased). English-speaking = English is the main or an official language.",
-});
-
-MODES.push({
-  id: "peace",
-  label: "Peacefulness",
-  title: "How peaceful · Global Peace Index 2026",
-  legend: [
-    { key: "0", label: "Very peaceful (under 1.6)", color: "var(--div-pos-2)" },
-    { key: "1", label: "Peaceful (1.6–1.9)", color: "var(--div-pos-1)" },
-    { key: "2", label: "Medium (1.9–2.2)", color: "var(--div-mid)" },
-    { key: "3", label: "Low (2.2–2.6)", color: "var(--div-neg-1)" },
-    { key: "4", label: "Very low (over 2.6)", color: "var(--div-neg-3)" },
-  ],
-  classify: c => (c.gpi == null ? null : cutIndex(c.gpi, [1.6, 1.9, 2.2, 2.6])),
-  value: c => (c.gpi == null ? null : `Rank ${c.gpi_rank} of 163 · score ${c.gpi.toFixed(2)}`),
-  filterable: true,
-  note: "Institute for Economics & Peace: crime, violence, conflict and militarisation (1 = most peaceful). Not a travel warning: check the Auswärtiges Amt mode for that.",
+  note: "Wikipedia, List of countries by English-speaking population (CC BY-SA 4.0). Survey years differ a lot by country; treat as rough. English-speaking country = 80%+ speak it, or it's the main/official language.",
 });
 
 MODES.push({
   id: "lgbt",
-  label: "LGBTQ+ equality",
-  title: "LGBTQ+ equality · Equaldex",
+  label: "LGBTQ+ laws",
+  title: "LGBTQ+ rights in law · Wikipedia",
   legend: [
-    { key: "0", label: "75–100: very equal", color: "var(--div-pos-2)" },
+    { key: "0", label: "75–100: broad rights", color: "var(--div-pos-2)" },
     { key: "1", label: "55–74", color: "var(--div-pos-1)" },
     { key: "2", label: "35–54", color: "var(--div-mid)" },
     { key: "3", label: "15–34", color: "var(--div-neg-1)" },
-    { key: "4", label: "Under 15: hostile", color: "var(--div-neg-3)" },
+    { key: "4", label: "Under 15: criminalised", color: "var(--div-neg-3)" },
   ],
   classify: c => (c.lgbt == null ? null : String(4 - Number(cutIndex(c.lgbt, [15, 35, 55, 75])))),
-  value: c => (c.lgbt == null ? null : `Equality index ${c.lgbt}/100 (laws ${c.lgbt_legal}, public opinion ${c.lgbt_opinion ?? "n/a"})`),
+  value: c => (c.lgbt == null ? null : `${c.lgbt}/100 · ${[...c.lgbt_rights].filter(x => x === "Y").length} of 7 rights`),
   filterable: true,
-  note: "Equaldex Equality Index: average of laws (marriage, discrimination, criminalisation…) and public opinion surveys.",
+  note: "Wikipedia, LGBTQ rights by country (CC BY-SA 4.0): share of 7 rights in law (legal relations, partnerships, marriage, adoption, military, anti-discrimination, gender identity). Laws only, not public attitudes.",
 });
 
 window.TZ = {
@@ -547,7 +529,7 @@ MODES.push({
 MODES.push({
   id: "air",
   label: "Air quality",
-  title: "City air pollution · PM2.5 2025",
+  title: "Air pollution (PM2.5) 2023 · World Bank",
   legend: [
     { key: "0", label: "Up to 5 µg/m³ (meets WHO)", color: "var(--div-pos-2)" },
     { key: "1", label: "5–10", color: "var(--div-pos-1)" },
@@ -559,7 +541,7 @@ MODES.push({
   classify: c => (c.pm25 == null ? null : cutIndex(c.pm25, [5.05, 10.05, 15.05, 25.05, 50.05])),
   value: c => (c.pm25 == null ? null : `${c.pm25.toFixed(1)} µg/m³ · ${(c.pm25 / 5).toFixed(1)}× the WHO guideline`),
   filterable: true,
-  note: "IQAir World Air Quality Report 2025: yearly average of the country's monitored cities. Winter and burning season are often much worse (e.g. northern Thailand in March).",
+  note: "World Bank, PM2.5 mean annual exposure 2023 (Global Burden of Disease 2023, CC BY 4.0): average for the whole country, including desert dust. Cities and burning seasons can be much worse.",
 });
 
 MODES.push(bandMode({

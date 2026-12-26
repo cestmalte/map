@@ -31,9 +31,8 @@ window.Card = (() => {
         rows.push(["Auswärtiges Amt", `${r.icon ? r.icon + " " : ""}${esc(r.long)}`]);
         rows.push(["Details", `<a href="${esc(meta?.note || "https://www.auswaertiges-amt.de")}" target="_blank" rel="noopener">Reise- und Sicherheitshinweise ↗</a>`]);
       }
-      if (c.gpi != null) rows.push(["Global Peace Index", `Rank ${c.gpi_rank} of 163 <span class="small">(score ${c.gpi.toFixed(2)}, 1 = most peaceful)</span>`]);
       if (window.CARD_FMT?.lgbt) { if (c.lgbt != null) rows.push(["LGBTQ+ laws", CARD_FMT.lgbt(c)]); }
-      else if (c.lgbt != null) rows.push(["LGBTQ+ equality", `${c.lgbt}/100 <span class="small">laws ${c.lgbt_legal}, opinion ${c.lgbt_opinion ?? "n/a"}${c.lgbt_borrowed ? ", Cyprus value" : ""}</span>`]);
+      else if (c.lgbt != null) rows.push(["LGBTQ+ laws", `${c.lgbt}/100 <span class="small">${[...c.lgbt_rights].filter(x => x === "Y").length} of 7 rights</span>`]);
       return rows;
     } },
     { title: "Weather", rows: c => {
@@ -70,7 +69,7 @@ window.Card = (() => {
         ["Recommended", list(c.vax_rec)],
       ];
       if (window.CARD_FMT?.air) { if (c.pm25 != null) rows.push(["Air (PM2.5)", CARD_FMT.air(c)]); }
-      else if (c.pm25 != null) rows.push(["City air (PM2.5)", `${c.pm25.toFixed(1)} µg/m³ <span class="small">${(c.pm25 / 5).toFixed(1)}× WHO guideline, IQAir 2025</span>`]);
+      else if (c.pm25 != null) rows.push(["Air (PM2.5)", `${c.pm25.toFixed(1)} µg/m³ <span class="small">${(c.pm25 / 5).toFixed(1)}× WHO guideline, World Bank 2023</span>`]);
       if (c.malaria) rows.push(["Malaria", c.malaria === "all" ? "Preventive medicine advised throughout" : "Preventive medicine advised in some areas"]);
       rows.push(["", `<span class="small">${c.vax_note ? esc(c.vax_note) + ". " : ""}Routine vaccines (MMR, tetanus, hepatitis B) assumed. Check with a travel doctor.</span>`]);
       return rows;
@@ -105,7 +104,7 @@ window.Card = (() => {
         ["Official languages", shown ? esc(shown) : null],
         ["Language family", c.lang_family ? esc(c.lang_family) + (c.lang_branch && c.lang_branch !== c.lang_family ? ` <span class="small">(${esc(c.lang_branch)})</span>` : "") : null],
         ["Religion", c.religion ? religionHtml(c) : null],
-        ["English", window.CARD_FMT?.english ? CARD_FMT.english(c) : c.english ? esc(ENGLISH[c.english]) + (c.english_score ? ` <span class="small">EF score ${c.english_score}</span>` : c.english_official ? ` <span class="small">official language</span>` : "") : null],
+        ["English", window.CARD_FMT?.english ? CARD_FMT.english(c) : c.english ? esc(ENGLISH[c.english]) + (c.en_pct != null ? ` <span class="small">${Math.round(c.en_pct)}% speak English</span>` : "") : null],
         ["Friendliness", c.friendly ? `<span title="${c.friendly} of 5">${dots(c.friendly)}</span><span class="estimate">Estimate</span>` : null],
       ];
     } },
