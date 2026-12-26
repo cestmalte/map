@@ -281,7 +281,7 @@
   const GROUPS = (window.PROFILE ? PROFILE.groups : g => g)([
     ["My travels", ["visited"]],
     ["Entry", ["visa-de", "visa-pl"]],
-    ["Safety", ["risk", "peace", "lgbt"]],
+    ["Safety", ["risk", "lgbt"]],
     ["Health", ["vaccines", "malaria", "air"]],
     ["Weather", ["weather", "sun"]],
     ["Money", ["budget", "fx", "tipping", "inflation"]],
